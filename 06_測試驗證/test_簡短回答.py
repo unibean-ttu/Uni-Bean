@@ -101,7 +101,7 @@ def test_api_preserves_summary_and_sources(monkeypatch):
     monkeypatch.setattr(m, '_search_unknown', lambda question, role: m.answer_from_sources(question, [document(text)], role))
     result = TestClient(m.app).post('/api/chat', json={'question': '測試文件內容重點'}).json()
     assert result['summary'] == '須備妥申請書及學生證影本，繳至註冊組辦理。'
-    assert result['details'] == result['answer']
+    assert result['details'] == text
     assert len(result['answer']) <= 220 and result['sources']
 
 
@@ -198,3 +198,16 @@ def test_all_semesters_remain_available_when_requested(monkeypatch):
     result = ask_brief('全年休學截止日')
     visible = result['summary'] + ' '.join(result['key_points'])
     assert '115/12/18' in visible and '116/6/4' in visible
+
+
+def test_english_threshold_leads_with_test_requirement_not_registration():
+    text = ('第二條 本校學士班學生，在校期間須通過本校認可之英文能力檢定，始得畢業。'
+            '第三條 本校學士班學生於畢業前須通過多益450分、全民英檢中級初試或其他等同程度之英檢（對照標準另訂，並得依實際情況調整之）。'
+            '凡通過上述校外英文能力檢定者，須持成績單正本及影本至外文教學組辦理登錄手續，經審核認可後，即符合英文畢業規定。'
+            '選修並通過本校開設之EMI課程且取得E1等級證書，持該證書至外文教學組辦理登錄手續，即符合英文畢業規定。')
+    response = m.answer_from_sources('英文畢業門檻怎麼查', [document(text, '大同大學學士班英文畢業規定及輔導辦法')])
+    result = s.present_reply('英文畢業門檻怎麼查', response)
+    assert '多益450分' in result['summary'] and '全民英檢中級初試' in result['summary']
+    assert '其他等同程度' in result['summary']
+    assert '登錄手續' not in result['summary'] and len(result['summary']) <= 110
+    assert '登錄手續' in result['details']

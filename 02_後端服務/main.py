@@ -705,6 +705,8 @@ def answer_from_sources(question: str, matches: list[dict[str, Any]], role: str 
     if not eligible:
         return safe_fallback(question, matches, role)
     sources = public_sources(eligible[:4])
+    brief = None
+    detail_text = ''
     if not assessment['detail_sufficient']:
         message = '找到相關官方公告，但尚無足夠內文確認辦理方式。請開啟官方來源核對。'
         status = 'official_retrieval'
@@ -756,6 +758,9 @@ def answer_from_sources(question: str, matches: list[dict[str, Any]], role: str 
                     'status': 'needs_clarification', 'evidence_status': 'multiple_versions',
                     'verified_by_school': False, 'role': assessment['role']}
         summary = concise_summary(question, body['text'], title=body['title'])
+        detail_text = body['text']
+        if not re.search(r'開館時間|開放時間|幾點', question):
+            brief = concise_summary(question, body['text'], title=body['title'], limit=110, max_sentences=1)
         message = (f'依《{body["title"]}》：{summary}' if summary else
                    '這份資料的條件較多，請開啟官方來源查看完整說明，或補充你想確認的項目。')
         # 摘錄留在來源面板；回答只顯示與本題相關的短句。
@@ -764,6 +769,8 @@ def answer_from_sources(question: str, matches: list[dict[str, Any]], role: str 
         evidence_status = 'body_summary'
     return {
         'answer': message, 'summary': message, 'steps': [],
+        'brief_summary': brief,
+        'details': detail_text,
         'tip': '依公開資料整理，適用條件與最新異動請以官方原文為準。',
         'status': status, 'evidence_status': evidence_status,
         'sources': sources, 'next': [], 'verified_by_school': False,
@@ -1204,6 +1211,7 @@ def _answer(req: ChatRequest) -> dict[str, Any]:
         llm_text = grounded_llm_text(ollama_answer(question, review['supported'][:3]), review['supported'][:3])
         if llm_text and len(llm_text) <= 220:
             response.update({'answer': llm_text, 'summary': llm_text,
+                             'brief_summary': concise_summary(question, llm_text, limit=110, max_sentences=1) or llm_text,
                              'status': 'ai_grounded',
                              'evidence_status': 'ai_unverified',
                              'tip': '這是 AI 依公開文件整理的草稿，未完成逐句人工核實；請查看官方來源。'})

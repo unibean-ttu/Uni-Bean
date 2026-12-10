@@ -5,6 +5,7 @@ import re
 
 
 _FOCUS = (
+    (r'英文.*(?:門檻|檢定|要求)|英檢.*(?:幾分|標準)', r'多益|全民英檢|TOEIC|TOEFL|IELTS'),
     (r'資格|條件|對象|誰能|誰可以', r'資格|條件|對象|適用|限|不得|須為'),
     (r'文件|資料|準備|附件|證件', r'文件|申請書|成績單|檢附|備妥|證件|同意書'),
     (r'期限|截止|何時|什麼時候|日期', r'期限|截止|之前|以前|提出|日期'),
@@ -67,7 +68,9 @@ def concise_summary(question: str, text: str, title: str = '', limit: int = 220,
     q = _FILLER.sub(' ', question)
     terms = {word[i:i+2] for word in re.findall(r'[\u3400-\u9fff]+', q) for i in range(len(word)-1)}
     title_terms = {title[i:i+2] for i in range(len(title)-1)}
-    patterns = [re.compile(target) for ask, target in _FOCUS if re.search(ask, question)]
+    # 「門檻怎麼查」問的是門檻，不能讓「怎麼」把登錄／申請流程排到前面。
+    rules = _FOCUS[:-1] if any(re.search(ask, question) for ask, _ in _FOCUS[:-1]) else _FOCUS[-1:]
+    patterns = [re.compile(target) for ask, target in rules if re.search(ask, question)]
 
     def score(pair):
         index, sentence = pair
@@ -130,6 +133,6 @@ def present_reply(question: str, response: dict) -> dict:
     result['summary'] = lead
     result['key_points'] = points
     result['notice'] = notice
-    result['details'] = original if original != lead else ''
+    result['details'] = result.get('details') or (original if original != lead else '')
     result['presentation_version'] = 2
     return result
