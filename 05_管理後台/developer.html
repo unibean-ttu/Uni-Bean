@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#174832">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Uni-Bean｜開發者診斷</title>
+  <link rel="icon" href="/images/logo-mascot-trim.png">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin-assets/admin.css">
+  <link rel="stylesheet" href="/admin-assets/風格優化.css">
+  <script src="/admin-assets/developer.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand">
+      <img src="/images/logo-mascot-trim.png" alt="">
+      <div><b>Uni-Bean</b><span>開發者診斷</span></div>
+    </div>
+    <div class="side-label">開發者端</div>
+    <nav aria-label="開發者導覽">
+      <a class="nav-link active" href="/developer"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg> <span>系統診斷</span></a>
+    </nav>
+    <div class="side-bottom">
+      <div class="side-information"><span class="dot"></span><div>唯讀模式<b>不會修改任何資料</b></div></div>
+      <a class="side-back" href="/admin">← 返回校務管理中心</a>
+      <a class="side-back" href="/">前往使用者端 ↗</a>
+    </div>
+  </aside>
+  <div class="main-area">
+    <header class="topbar">
+      <div class="crumb">Uni-Bean <span> / </span> <strong>開發者診斷</strong></div>
+      <div class="top-actions"><span class="status-dot"></span><span id="devState">讀取中…</span></div>
+    </header>
+    <main id="workspace">
+      <div class="page-head"><div><div class="eyebrow">DEVELOPER CONSOLE</div><h1>系統診斷</h1><p>版本、模型、資料庫完整性、同步與測試結果；所有資訊皆即時讀取，僅供檢查。</p></div>
+        <button id="devReload" class="btn btn-subtle" type="button">↻ 重新檢查</button></div>
+      <div id="viewContent" aria-live="polite"><div class="loading">資料讀取中…</div></div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

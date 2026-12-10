@@ -1,0 +1,83 @@
+/* Uni-Bean 豆有所應 1.0 後臺：延續使用者端柔和圓潤視覺，保留清晰的資料表。*/
+:root{--forest:#205841;--forest2:#287650;--mint:#e5f5e9;--page:#fffcf7;--text:#294737;--muted:#71867a;--border:#deebe1;--soft:#f4faf4;--shadow:0 10px 28px rgba(30,90,54,.065)}
+html,body{font-family:'Microsoft JhengHei UI','Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;background:radial-gradient(ellipse at 96% 0%,#eaf8e7,transparent 30%),var(--page);font-size:15px}
+.side{background:linear-gradient(165deg,#fffefb,#f2f9f1);border-right:1px solid #dae9db;padding:25px 15px}
+.brand{padding:2px 11px 28px}.brand img{width:52px;height:52px}.brand b{font-size:25px}.brand span{font-size:13px}
+.side-label{font-size:12px;letter-spacing:.08em}.nav-link{font-size:14px;min-height:49px;border-radius:15px;margin-bottom:7px;font-weight:650}
+.nav-link.active{background:#e0f4e6;box-shadow:inset 0 0 0 1px #cbead4}
+.main-area{background:transparent}.topbar{height:79px;background:#fffefa;border-bottom:1px solid #e7eee6;box-shadow:0 3px 12px #28573709}
+#workspace{padding:34px 36px 58px}.page-head h1{font-size:29px;letter-spacing:0;font-weight:750}.page-head p{font-size:14px;line-height:1.8}
+.btn{border-radius:13px;font-size:14px;min-height:43px}.btn-primary{background:#258052;border-color:#258052}.btn-primary:hover{background:#155e3b}
+.metric,.panel{border-radius:22px;border-color:#e1ede3;box-shadow:var(--shadow);background:#fffefa}
+.metric.green{background:linear-gradient(145deg,#e2f5e7,#fffdf8)}.metric strong{color:#1d6545}.metric small{font-size:14px}
+.panel{padding:24px}.panel h2{font-size:18px}.panel > p,.subtext,.callout{font-size:14px;line-height:1.8}
+.callout{background:#f1faf2;border-color:#d7ecd9;border-radius:15px}
+.doc-card,.feedback-card{border-radius:16px;background:#fffefa;border-color:#e1ebe2}
+.doc-card h3,.feedback-card h3{font-size:16px}.doc-card p,.feedback-card p{font-size:14px}
+.table-scroll{border-radius:17px;border-color:#e0ebdf}.data-table{font-size:13.5px}.data-table th{font-size:13px;background:#f1f8f2}.data-table td{line-height:1.65}
+.badge{font-size:12px;padding:6px 11px}
+.login-shell{background:radial-gradient(circle at 18% 9%,#d8f1e1,transparent 42%),radial-gradient(circle at 94% 90%,#fff0df,transparent 40%),#fdfcf7}
+.login-card{border-radius:30px;border-color:#d2e8d9;box-shadow:0 24px 60px #184b3023;padding:35px 38px}
+.login-card h1{font-size:27px}.login-card p{font-size:14px}.login-logo{width:125px;height:125px}
+.login-card input{font-size:15px;border-radius:14px;min-height:49px}.login-card label{font-size:14px}
+@media(max-width:750px){.topbar{height:65px}#workspace{padding:24px 15px 55px}.page-head h1{font-size:25px}.metric,.panel{border-radius:18px}.metric{padding:17px}.panel{padding:17px}.login-card{padding:25px 22px}.data-table{font-size:13px}}
+
+/* v1.0 管理端：统一无衬线繁体中文、清晰的 SVG 图标与舒适字号。 */
+:root {--ui-font:'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei UI','Microsoft JhengHei',system-ui,sans-serif;}
+html,body,button,input,select,textarea {font-family:var(--ui-font);font-size:16px;line-height:1.65;}
+.side {width:auto;}.shell {grid-template-columns:260px minmax(0,1fr);}
+.brand b{font-size:23px}.brand span{font-size:14px}.side-label{font-size:13px;}
+.nav-link{font-family:var(--ui-font);font-size:16px;font-weight:650;min-height:55px;gap:14px;padding:13px 16px;}
+.nav-link.active {outline:0;box-shadow:inset 0 0 0 1px #b7dec4;}
+.nav-icon {width:22px;height:22px;flex-shrink:0;color:#287b53;display:block;stroke-width:1.8;}
+.nav-link:hover .nav-icon,.nav-link.active .nav-icon{color:#166e45;}
+.inline-icon {width:18px;height:18px;flex-shrink:0;vertical-align:middle;}
+.hamburger .inline-icon{width:24px;height:24px;}
+.side-information,.side-back{font-size:14px;}.crumb,.top-actions,.text-button{font-size:14px;}
+.btn,.btn-small {font-size:15px;min-height:46px;gap:8px;}
+.btn-small {min-height:39px;}.page-head p{font-size:15px;}.page-head h1{font-size:30px;}
+.metric small{font-size:14px;}.metric em{font-size:13px;}.metric strong{font-size:34px;}
+.panel h2{font-size:19px;}.panel>p,.subtext,.callout{font-size:15px;line-height:1.8;}
+.bar-line,.bar-label,.bar-num,.filters label,.filters input,.filters select{font-size:15px;}
+.data-table,.data-table th,.data-table td{font-size:14.5px;line-height:1.65;}
+.data-table td .subtext{font-size:13px;}
+.doc-card h3,.feedback-card h3 {font-size:17px;}
+.doc-card p,.feedback-card p,.doc-card .details{font-size:15px;line-height:1.8;}
+.doc-card small,.feedback-card small{font-size:13px;}
+.doc-card .review-row select,.doc-card .review-row input,.feedback-card textarea,.feedback-card select{font-size:15px;min-height:44px;}
+.badge{font-size:13px;}.login-card h1{font-size:29px;}.login-card p{font-size:15px;}.login-card label{font-size:15px;}.login-card input{font-size:16px;}
+#viewContent .loading,#viewContent .empty{font-size:15px;}
+@media(max-width:750px){.shell{display:block;}.side{width:min(290px,84vw);}.topbar{height:67px;}.page-head h1{font-size:26px}.nav-link{font-size:16px}.metric small{font-size:13px}.metric em{font-size:12px}.data-table{font-size:14px}}
+
+/* 一鍵自動初審：不代表官方已核實。 */
+.batch-screen{margin:20px 0;background:#f7fbf7!important;border:1px solid #cbe5d3!important}
+.batch-stats{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+.batch-stats span{border:1px solid #daeade;border-radius:12px;background:white;padding:11px 15px;font-size:14px}
+.batch-stats b{color:#1e7950;font-size:21px;padding-left:4px}
+.screen-list{display:grid;gap:8px;max-height:400px;overflow:auto;margin:15px 0}
+.screen-item{padding:12px 15px;background:#fff;border:1px solid #e1ebe3;border-radius:12px;display:grid;gap:8px}
+.screen-item>label{display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-size:15px;line-height:1.5}
+.screen-item>label input{margin-top:5px;accent-color:#208253;width:17px;height:17px}
+.screen-item small{display:block;font-size:13px;color:#718878}
+.screen-item>div{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.screen-item a{font-size:14px}.screen-reasons{color:#936a35;font-size:13px;line-height:1.5;margin:0}
+.batch-footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between;padding-top:14px;border-top:1px solid #dce9df}
+.batch-footer .ack{display:flex;gap:9px;align-items:flex-start;flex:1;min-width:240px;font-size:14px;line-height:1.6}
+.batch-footer .ack input{accent-color:#208253;width:19px;height:19px;margin-top:3px;flex-shrink:0}
+@media(max-width:750px){.batch-stats{gap:7px}.batch-stats span{flex:1 1 125px;padding:9px;font-size:13px}.batch-stats b{font-size:18px}.batch-footer .btn{width:100%}}
+
+/* 使用數據分析（2026-12-08 接手補強）。 */
+.analytics-toolbar .filters{margin:0}.analytics-toolbar .count{margin-left:auto}
+.trend{display:flex;align-items:flex-end;gap:3px;height:210px;padding:8px 4px 0;border-bottom:1px solid #e3ede5}
+.trend-col{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px}
+.trend-bar{width:100%;max-width:26px;background:linear-gradient(180deg,#46a477,#2a8257);border-radius:6px 6px 2px 2px}
+.trend-num{font-size:12px;color:#2a6d4b;font-weight:750;min-height:16px}
+.trend-col small{font-size:11px;color:#7d9384;white-space:nowrap;min-height:16px}
+.bar-fill.warn{background:linear-gradient(90deg,#d98a32,#f0c58a)}
+.side-back+.side-back{margin-top:9px}
+@media(max-width:750px){.trend{height:160px;gap:2px}.trend-num{font-size:10px}.analytics-toolbar .count{margin-left:0}}
+
+.spaced{margin-top:18px}
+.dev-table{min-width:0}.dev-table th{width:38%;background:#f6fbf7;color:#4f6c5b;font-weight:700;white-space:normal}
+.dev-table code{font-size:13px;word-break:break-all}
+a.nav-link{text-decoration:none}

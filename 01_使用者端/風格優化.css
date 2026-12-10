@@ -1,0 +1,679 @@
+/* Uni-Bean 豆有所應 v1.0 — 圓潤、溫柔、有親和力的品牌風格。
+   此檔只覆寫外觀，不更動頁面功能；需要回退時，可暫時移除 HTML 引用。 */
+/* Noto Sans TC 由 index.html 選擇性載入；離線時使用系統繁體中文黑體。 */
+:root{
+  --forest:#205841;--deep:#154631;--green:#278155;
+  --mint:#e5f5e9;--pale:#f8fcf8;--line:#dfebe2;
+  --text:#284637;--muted:#728a7c;--bg:#fffcf7;
+  --shadow:0 10px 32px rgba(32,90,51,.075);
+  --bean-title:'LXGW WenKai TC','DFKai-SB','BiauKai',serif;
+  --bean-body:'Noto Sans TC','Microsoft JhengHei UI','Microsoft JhengHei',system-ui,sans-serif;
+}
+html,body{font-family:var(--bean-body);font-size:15px;color:var(--text)}
+body{background:var(--bg)}
+button,input,textarea,select{font-family:var(--bean-body)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #67b991;outline-offset:3px}
+.sidebar{background:linear-gradient(165deg,#fbfdf9 0%,#f3faf5 64%,#f0f8eb 100%);border-right:1px solid #dae9dc;width:256px}
+.side-brand{padding:12px 15px 18px}
+.side-brand-row{height:105px}
+.brand-wordmark-crop{max-width:218px;height:94px}
+.side-brand small{font-size:12px;line-height:1.65;color:#678371;letter-spacing:.025em;margin-top:7px}
+.side-menu{gap:4px;padding:7px 13px 6px}
+.nav-link{min-height:46px;border-radius:15px;font-size:14px;font-weight:680;padding:10px 14px;transition:transform .18s,background .18s,box-shadow .18s}
+.nav-link:hover{background:#eaf7ed;transform:translateX(2px)}
+.nav-link.active{background:#ddf3e5;color:#175c3c;box-shadow:inset 0 0 0 1px #c6e6d1,0 4px 14px #145e3410}
+.nav-link.active .ico{color:#1b8450}
+.nav-rule{background:#dcebe2;margin:8px 9px}
+.side-footer span{font-size:11px;color:#32724d}.side-footer small{font-size:10px}
+.topbar{height:78px;background:#fffdf9;border-bottom:1px solid #e8eee7;padding:0 25px;box-shadow:0 2px 10px #214a2808}
+.header-name b{font-family:var(--bean-title);font-size:22px;font-weight:700;letter-spacing:-.015em;color:#164b37}
+.header-name small{font-size:12px}
+.header-avatar-crop{width:59px;height:59px}
+.header-avatar-crop img{width:100px;height:100px}
+.role-picker{background:#fff;border:1px solid #d3e7d8;box-shadow:0 3px 10px #315d3210;padding:9px 14px}
+.role-picker select{font-size:13px}
+.demo-pill{font-size:12px;padding:7px 12px}
+.main{background:radial-gradient(ellipse 440px 290px at 91% 0%,#edf9e9aa,transparent 75%),radial-gradient(ellipse 490px 310px at 10% 92%,#fff0e3aa,transparent 72%),#fffcf9}
+.page{padding:23px 26px 95px}
+.hero{height:226px;border-radius:26px;border-color:#cee7d7;background:linear-gradient(105deg,#eaf9ef 0%,#e0f2e5 60%,#cff0df 100%);box-shadow:0 12px 28px #296f4320}
+.hero::after{background:linear-gradient(90deg,#e8f9f0fa 0%,#ecfaf2dd 43%,transparent 80%)}
+.hero::before{content:'✦';position:absolute;top:14px;left:53%;font-size:25px;color:#84c7a5;opacity:.55;z-index:1;pointer-events:none}
+.hero-copy{padding:23px 33px;width:min(67%,710px)}
+.hero-copy > span{font-family:var(--bean-title);font-size:16px;color:#286d4d}
+.hero h1{font-family:var(--bean-title);font-size:31px;letter-spacing:.01em;margin:7px 0 8px;line-height:1.5;color:#154f37}
+.hero-copy > p{font-size:14px;color:#477660;line-height:1.7;margin-bottom:12px}
+.hero-search{height:51px;border:1px solid #cae4d3;border-radius:19px;box-shadow:0 6px 15px #174e3011;max-width:610px}
+.hero-search input{font-size:15px}.hero-search button{border-radius:15px;font-size:14px;padding:11px 22px;background:#258256}
+.hero-character{right:4%;bottom:-13px;width:250px;height:226px}
+.hero-character img{width:288px;height:288px;filter:drop-shadow(0 9px 8px #2f654527)}
+.home-grid{gap:15px}
+.tile{border-radius:21px;border:1px solid #e3ede3;background:#fffefa;padding:17px 18px;box-shadow:0 5px 22px #315e3210;transition:box-shadow .18s}
+.tile:hover{box-shadow:0 8px 25px #315e3216}
+.tile-heading{margin-bottom:14px}
+.tile-heading h2{font-size:17px;font-weight:700;color:#21543f;letter-spacing:.01em}
+.tile-heading h2 .ico{color:#268359}
+.service{min-height:85px;border-radius:15px;background:linear-gradient(145deg,#fbfffc,#eef8ed);border:1px solid #d9ecde;padding:12px;transition:transform .2s,background .2s,border-color .2s}
+.service:hover{background:#ecfaef;border-color:#a9d8b8;transform:translateY(-2px)}
+.service b{font-size:15px}.service small{font-size:12px;line-height:1.45;white-space:normal}
+.service .ico:first-child{color:#248156}
+.faq-list button,.notice-list button,.official-notice{font-size:14px;line-height:1.6}
+.faq-list button{border-radius:12px;min-height:47px}
+.official-notice .notice-name{font-size:13px}
+.extras-page{padding:28px 30px 95px}.extras-header h1,.route-heading h1{font-family:var(--bean-title);font-size:30px;line-height:1.5;color:#154f39}
+.extras-header p,.route-heading p{font-size:14px;line-height:1.8}
+.office-card{border-radius:20px;box-shadow:0 5px 16px #275c3210;border:1px solid #deece2;background:#fffefa}
+.office-card strong{font-size:16px}
+.office-card p{font-size:13px;line-height:1.75}
+.office-actions a,.office-actions button{border-radius:12px;font-size:13px}
+.chat-page{padding-top:15px}
+.reply{border-radius:20px;box-shadow:0 5px 20px #1b64350b;border-color:#e0eae2;background:#fffefa}
+.reply-summary{font-size:15.5px;line-height:1.85}
+.steps li,.reply-tip{font-size:14.5px;line-height:1.8}
+.reply .reply-subtitle{font-size:15px}
+.source-document,.source-preview{border-radius:14px}
+.source-content p,.source-note{font-size:13px;line-height:1.8}
+.chat-compose textarea,.chat-compose input,.hero-search input{font-family:var(--bean-body)}
+.chat-empty h2{font-family:var(--bean-title);font-size:25px}
+.quick-button{border-radius:28px;box-shadow:0 10px 22px #135b3633}
+/* 校園導航：延續單一目的地與 Google Maps，避免空蕩的假地圖。 */
+.route-page{padding-top:22px!important}
+.route-heading{margin-bottom:15px}
+.route-heading h1{margin:5px 0 5px}
+.route-eyebrow,.route-card-kicker{letter-spacing:.065em;color:#317d55}
+.route-banner{min-height:157px;border-radius:23px;background:linear-gradient(110deg,#dff4e5 5%,#c9ecd6 78%,#fbefdf);border:1px solid #cce8d4;box-shadow:0 8px 25px #2c62431b;overflow:hidden}
+.route-banner-copy{padding:18px 33px}
+.route-banner h2{font-family:var(--bean-title);font-size:27px;line-height:1.5}
+.route-banner p{font-size:14px;line-height:1.7}
+.route-banner-mascot{width:194px;height:194px;right:5%;bottom:-25px;filter:drop-shadow(0 7px 4px #2b5d3c22)}
+.route-cards{gap:16px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)}
+.route-card{border:1px solid #dcebe0;border-radius:23px;background:#fffefa;padding:21px 25px;box-shadow:0 5px 21px #29674110}
+.route-card h2{font-family:var(--bean-title);font-size:20px}
+.route-form-card{background:linear-gradient(180deg,#fffefa,#fffcf7)}
+.route-arrival-card{background:linear-gradient(160deg,#f4fbf4,#eaf7eb)}
+.route-card-desc{line-height:1.7;font-size:14px}
+.route-origin-input{font-size:15px;border-radius:14px}
+.route-samples button{border-radius:999px;font-size:13px}
+.route-cta{border-radius:16px;font-size:15px;min-height:52px;box-shadow:0 9px 18px #287d5030}
+.route-cta:hover{transform:translateY(-1px)}
+.route-university-display{border-radius:21px;background:linear-gradient(135deg,#e8f7ec,#d8efe0)}
+.route-university-display h3{font-family:var(--bean-title);font-size:27px}
+.route-guide{font-size:14px}
+.route-bottom-note{font-size:13px;line-height:1.7}
+/* Mobile: readable fonts and compact hero, without clipping the mascots. */
+@media (max-width:1100px){.sidebar{width:240px}.hero h1{font-size:28px}.hero-character{right:1%;width:216px}.hero-character img{width:265px;height:265px}}
+@media (max-width:820px){
+  .topbar{height:67px;padding:0 12px}.page{padding:14px 14px 85px}
+  .header-name b{font-size:18px}.header-avatar-crop{width:44px;height:44px}.header-avatar-crop img{width:75px;height:75px}
+  .hero{min-height:236px;height:auto;border-radius:22px}.hero-copy{width:77%;padding:20px 18px}
+  .hero h1{font-size:24px}.hero-copy > span{font-size:14px}.hero-copy > p{font-size:13px}
+  .hero-character{right:-12px;bottom:-12px;width:174px;height:195px}.hero-character img{width:225px;height:225px}
+  .tile{border-radius:18px;padding:15px}.reply-summary{font-size:15px}.steps li,.reply-tip{font-size:14px}
+  .extras-page{padding:20px 15px 95px}.route-cards{grid-template-columns:1fr}.route-banner{min-height:150px}
+}
+@media(max-width:540px){
+  .hero{min-height:250px}.hero-copy{width:100%;padding:18px 15px 105px;align-items:flex-start}
+  .hero h1{font-size:23px;line-height:1.5;max-width:100%}.hero-copy > p{max-width:83%;line-height:1.5}
+  .hero-character{width:143px;height:132px;right:-11px;bottom:-18px;opacity:.92}
+  .hero-character img{width:177px;height:177px}
+  .hero-search{height:48px;width:100%;z-index:2;position:relative}
+  .hero-search button{padding:8px 14px;font-size:13px}
+  .services-grid{gap:8px}.service{min-height:83px;padding:10px}.service b{font-size:14px}.service small{font-size:12px}
+  .tile-heading h2{font-size:16px}.office-card strong{font-size:15px}
+  .route-heading h1,.extras-header h1{font-size:26px}.route-banner h2{font-size:22px}
+  .route-banner-copy{max-width:78%;padding:17px 16px}.route-banner-mascot{right:-10px;width:130px;height:145px}
+  .route-card{padding:16px;border-radius:19px}.route-university-display h3{font-size:24px}
+  .chat-empty h2{font-size:21px}.reply-summary{font-size:14.5px;line-height:1.85}
+  .faq-list button{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.nav-link,.service,.route-cta,.tile{transition:none!important}}
+/* v1.0 mobile polish: compact brand header, readable headline, mascot fully visible. */
+@media(max-width:540px){
+  .topbar-brand{gap:7px}
+  .header-avatar-crop{width:43px;height:43px;overflow:hidden;flex-shrink:0}
+  .header-avatar-crop img{width:43px;height:43px;max-width:43px;object-fit:contain;position:static;transform:none}
+  .header-name b{font-size:16px;white-space:nowrap;letter-spacing:-.03em}
+  .header-name small{font-size:10px}
+  .hero{min-height:266px}
+  .hero-copy{padding:17px 14px 80px}
+  .hero h1{font-size:21px;letter-spacing:-.02em;line-height:1.45;margin:5px 0 7px}
+  .hero-copy > p{font-size:12.5px;max-width:90%;margin-bottom:11px}
+  .hero-character{width:145px;height:131px;right:1px;bottom:0;overflow:hidden}
+  .hero-character img{width:145px;height:auto;object-fit:contain;left:0;bottom:0;top:auto;transform:none}
+  .hero-search{width:100%}
+  .quick-button{width:52px;height:52px;font-size:0;padding:2px;border-radius:50%;justify-content:center;gap:0}
+  .quick-button img{width:43px;height:43px;object-fit:contain}
+  .quick-wrap{bottom:82px;right:14px}
+}
+@media(max-width:540px){
+  .hero-character{width:108px;height:102px;right:6px;bottom:0}
+  .hero-character img{width:108px;height:auto;bottom:0;left:0;top:auto}
+}
+
+/* =========== 1.0 易讀性/一致性修復 ===========
+ * 標準內文 16px、輔助文字 13-14px、操作項目 15-16px。
+ * 不再混用楷書標題與黑體內文；所有 UI 都採統一繁體中文黑體。
+ */
+:root {
+  --bean-title: 'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei UI','Microsoft JhengHei',system-ui,sans-serif;
+  --bean-body: 'Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei UI','Microsoft JhengHei',system-ui,sans-serif;
+}
+html,body { font-family:var(--bean-body);font-size:16px;line-height:1.65; }
+button,input,select,textarea {font-family:var(--bean-body);font-size:15px;}
+button {min-height:42px;}
+.sidebar {width:248px;}
+.side-brand-row {height:97px;}
+.side-brand small {font-size:13px;margin-top:9px;}
+.nav-link {font-size:16px;min-height:49px;font-weight:650;gap:12px;}
+.nav-link .ico {width:21px;height:21px;}
+.side-footer span {font-size:12px;}.side-footer small {font-size:11px;}
+.topbar {height:77px;}
+.header-avatar-crop {width:50px;height:50px;display:flex;align-items:center;justify-content:center;overflow:visible;}
+.header-avatar-crop img {position:static;max-width:100%;width:50px;height:50px;transform:none;object-fit:contain;}
+.header-name b {font-family:var(--bean-title);font-weight:750;font-size:20px;line-height:1.3;letter-spacing:-.025em;}
+.header-name small {font-size:13px;line-height:1.45;}
+.header-controls {gap:12px;}.role-picker select {font-size:15px;max-width:132px;}
+.demo-pill,.tiny-pill {font-size:13px;}
+.page {padding:20px 22px 90px;}
+.hero {height:234px;}
+.hero-copy {padding:23px 30px;width:min(68%,740px);}
+.hero-copy > span {font-family:var(--bean-body);font-weight:650;font-size:15px;}
+.hero h1 {font-family:var(--bean-body);font-size:31px;font-weight:800;line-height:1.4;letter-spacing:-.025em;}
+.hero-copy>p {font-size:15px;line-height:1.65;}
+.hero-character {width:244px;height:224px;right:3%;bottom:-9px;}
+.hero-character img {width:275px;height:275px;}
+.hero-search {height:54px;}.hero-search input {font-size:16px;}.hero-search button {font-size:15px;min-height:44px;}
+.tile-heading h2 {font-size:18px;font-weight:750;}
+.tile p, .tile small, .subtle, .campus-status, .campus-info p {font-size:14px;line-height:1.75;}
+.service {min-height:94px;padding:13px;}.service b {font-size:16px;}.service small {font-size:13px;line-height:1.6;}
+.notice-list button,.official-notice,.faq-list button {font-size:15px;min-height:44px;}
+.official-notice .notice-name {font-size:14.5px;line-height:1.65;}
+.official-notice time,.tag, .news-date {font-size:13px;}
+.text-btn {font-size:14px;}
+.extras-header h1,.route-heading h1 {font-family:var(--bean-body);font-weight:800;font-size:30px;line-height:1.4;}
+.extras-header p,.route-heading p {font-size:15px;}
+.office-card strong {font-size:17px;}.office-card p {font-size:15px;}.office-actions a,.office-actions button {font-size:15px;}
+.filters button,.filters select,.search-field input {font-size:15px;}
+.history-panel,.source-panel {font-family:var(--bean-body);}
+.history-top h2,.source-header b {font-size:16px;}
+.history-item {font-size:14.5px;min-height:42px;}
+.chat-empty h2 {font-family:var(--bean-body);font-weight:800;font-size:25px;}
+.chat-empty p,.chat-note,.chat-mode {font-size:14.5px;}
+.chat-compose textarea,.chat-compose input {font-size:16px;line-height:1.7;}
+.user-line p,.reply-summary {font-size:16px;line-height:1.85;}
+.assistant-identity,.reply-heading {font-size:15px;}
+.verify {font-size:13px;}
+.reply .reply-subtitle {font-size:17px;}
+.steps li,.reply-tip {font-size:15.5px;line-height:1.9;}
+.reply-actions button,.follow-chips button,.source-preview b,.source-preview small {font-size:14px;}
+.source-preview,.source-document {font-size:14.5px;}
+.source-document h3 {font-size:15px;}
+.source-content p,.source-note {font-size:14px;line-height:1.8;}
+.source-document a {font-size:15px;}
+.saved-item,.feedback-record,.feedback-record p {font-size:15px;}
+#feedbackText, #feedbackType,.field-input {font-size:16px;}
+.route-banner h2,.route-card h2,.route-university-display h3 {font-family:var(--bean-body);font-weight:800;}
+.route-card-kicker,.route-eyebrow,.route-banner-label {font-size:13px;}
+.route-banner p,.route-card-desc,.route-guide p,.route-bottom-note,.route-privacy {font-size:14px;}
+.route-fields>label,.route-origin-row>span,.route-destination-mini small,.route-address {font-size:14px;}
+.route-origin-input {font-size:16px;}.route-samples button {font-size:14px;}
+.route-cta {font-size:16px;}
+.settings-card {display:flex;flex-direction:column;gap:11px;padding:25px;}
+.settings-card h2 {display:flex;align-items:center;gap:8px;font-size:19px;margin:0 0 7px;}
+.settings-card .field-label {font-weight:700;font-size:15px;}
+.settings-card .field-input {width:100%;border:1px solid #cde1d2;padding:11px 14px;border-radius:12px;min-height:49px;background:#fff;}
+.settings-card p {font-size:15px;}
+.setting-toggle {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;border:1px solid #d8eadd;border-radius:13px;}
+.setting-toggle span {display:flex;flex-direction:column;gap:4px;}.setting-toggle strong {font-size:15px;}.setting-toggle small {font-size:13px;}
+.setting-toggle input {width:22px;height:22px;accent-color:#278155;}
+.settings-danger {background:#fff8f5;color:#9c4336;border:1px solid #efcac1;border-radius:12px;padding:11px 14px;text-align:left;}
+.settings-admin-link {display:inline-block;color:#1b6f48;font-weight:700;font-size:15px;}
+.notification-panel {position:absolute;right:117px;top:70px;z-index:100;background:#fffdfa;border:1px solid #d4e7d9;box-shadow:0 14px 34px #12482b2b;border-radius:17px;width:min(400px,calc(100vw - 30px));padding:15px;}
+.notice-pop-title {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;margin-bottom:7px;}
+.notice-close {background:transparent;border:0;color:#50715e;font-size:23px;min-height:34px;width:34px;}
+.notice-pop-list {max-height:330px;overflow:auto;display:grid;gap:7px;}
+.notice-pop-item {display:grid;gap:5px;padding:10px 12px;text-decoration:none;border:1px solid #e3efe6;border-radius:10px;background:#f8fcf9;color:#1d6141;}
+.notice-pop-item:hover {background:#e7f5eb;}.notice-pop-item strong {font-size:14.5px;line-height:1.5;}.notice-pop-item small {font-size:13px;color:#687d71;}
+.notice-pop-empty {font-size:14px;color:#758a7b;line-height:1.7;}
+.notice-pop-foot {display:block;text-align:right;font-size:14px;margin-top:9px;color:#1b7047;}
+.reduced-motion *, .reduced-motion *::before,.reduced-motion *::after {animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}
+/* 大字體模式：加大所有重要欄位，而不是只改 body 字號。 */
+html[data-font-size="large"] .nav-link {font-size:18px;}
+html[data-font-size="medium"] .nav-link {font-size:17px;}
+html[data-font-size="large"] .hero h1 {font-size:35px;}
+html[data-font-size="medium"] .hero h1 {font-size:33px;}
+html[data-font-size="large"] .tile-heading h2 {font-size:20px;}
+html[data-font-size="medium"] .tile-heading h2 {font-size:19px;}
+html[data-font-size="large"] .hero-copy>p,
+html[data-font-size="large"] .service b,
+html[data-font-size="large"] .office-card p,
+html[data-font-size="large"] .user-line p,
+html[data-font-size="large"] .reply-summary,
+html[data-font-size="large"] .steps li,
+html[data-font-size="large"] .reply-tip {font-size:20px;}
+html[data-font-size="medium"] .hero-copy>p,
+html[data-font-size="medium"] .service b,
+html[data-font-size="medium"] .office-card p,
+html[data-font-size="medium"] .user-line p,
+html[data-font-size="medium"] .reply-summary,
+html[data-font-size="medium"] .steps li,
+html[data-font-size="medium"] .reply-tip {font-size:18px;}
+html[data-font-size="large"] .service small,
+html[data-font-size="large"] .official-notice .notice-name,
+html[data-font-size="large"] .source-content p,
+html[data-font-size="large"] .source-note,
+html[data-font-size="large"] .history-item,
+html[data-font-size="large"] .extras-header p {font-size:16px;}
+html[data-font-size="medium"] .service small,
+html[data-font-size="medium"] .official-notice .notice-name,
+html[data-font-size="medium"] .source-content p,
+html[data-font-size="medium"] .source-note,
+html[data-font-size="medium"] .history-item,
+html[data-font-size="medium"] .extras-header p {font-size:15px;}
+@media(max-width:1100px) {.sidebar{width:238px;}.hero-copy{width:73%;}.hero-character{right:0;}}
+@media(max-width:820px) {
+  .topbar{height:68px;padding:0 13px;}.page{padding:16px 15px 90px;}
+  .header-name b{font-size:18px;}.header-name small{font-size:12px;}
+  .header-avatar-crop,.header-avatar-crop img {width:44px;height:44px;}
+  .hero{min-height:240px;height:auto;}.hero h1{font-size:26px;}.hero-copy{width:78%;padding:21px 18px;}
+  .hero-character{width:158px;height:172px;right:0;bottom:-8px;}.hero-character img{width:190px;height:190px;}
+  .notification-panel {right:12px;top:63px;}
+  .settings-card{padding:18px;}
+}
+@media(max-width:540px) {
+  .sidebar {width:min(310px,85vw)}
+  .hero{min-height:280px;}
+  .hero-copy{padding:18px 16px 109px;width:100%;}
+  .hero h1 {font-size:25px;line-height:1.36;}
+  .hero-copy>p {font-size:14px;max-width:92%;}
+  .hero-character {width:112px;height:110px;right:4px;bottom:0;}
+  .hero-character img {width:112px;height:auto;top:auto;bottom:0;left:0;transform:none;}
+  .hero-search {height:52px;}.hero-search button {font-size:14px;padding:8px 12px;}
+  .tile-heading h2{font-size:17px;}
+  .service{min-height:97px;}.service b {font-size:15px;}.service small {font-size:13px;}
+  .route-banner h2{font-size:23px;}.route-card h2{font-size:20px;}
+  .reply-summary {font-size:16px;}.steps li,.reply-tip {font-size:15px;}
+  .header-name b{font-size:16px;}.header-name small{font-size:11.5px;}
+  html[data-font-size="large"] .hero h1 {font-size:27px;}
+html[data-font-size="medium"] .hero h1 {font-size:25px;}
+  html[data-font-size="large"] .reply-summary,html[data-font-size="large"] .steps li {font-size:17px;}
+html[data-font-size="medium"] .reply-summary,html[data-font-size="medium"] .steps li {font-size:16px;}
+}
+
+/* 手機輸入框和動作按鈕必須保有完整文字顯示空間。 */
+.hero-search button {flex-shrink:0;white-space:nowrap;min-width:86px;justify-content:center;}
+.hero-search input {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+@media(max-width:540px){
+  .hero-search button {min-width:73px;padding:8px 12px;}
+  .hero-search input {font-size:14px;}
+  .quick-menu button {font-size:15px;}
+}
+
+/* 正式 v1.0 介面修復：不再出現浮動「豆豆快捷」 */
+.quick-wrap,.quick-button,.quick-menu{display:none!important;}
+/* 保持中央聊天可閱讀、右側來源清晰，避免截圖中三欄擠壓 */
+@media(min-width:1101px){
+ .chat-layout{grid-template-columns:minmax(184px,205px) minmax(410px,1fr) minmax(284px,310px);}
+ .chat-center{min-width:0;}
+ .source-panel{min-width:0;}
+}
+.source-preview{cursor:pointer;min-height:68px;display:flex;align-items:center;gap:12px;}
+.source-preview:hover,.source-preview:focus-visible{background:#ddf2e6;border-color:#75ae89;}
+.source-preview:focus-visible,.reply-actions button:focus-visible{outline:3px solid #6bb88b;outline-offset:2px;}
+.reply-actions button{min-height:40px;cursor:pointer;}
+.source-document a{display:inline-flex;align-items:center;min-height:42px;padding:8px 4px;}
+.source-content{overflow-wrap:anywhere;}
+@media(max-width:820px){.chat-layout{display:block;} .source-preview{width:100%;}}
+
+/* 回答卡片來源按鈕點擊後，讓右側來源卡有清楚回饋。 */
+@keyframes sourceSelectedPulse { 0% {box-shadow:inset 0 0 0 3px #84c7a1;} 100% {box-shadow:inset 0 0 0 0 transparent;} }
+.source-panel.source-emphasis {animation:sourceSelectedPulse .95s ease-out 1;}
+
+
+/* ===== 正式 v1.0：聊天頁不再繼承一般頁面的底部 90px 留白 ===== */
+body.chat-active .main {
+  overflow: hidden;
+  min-height: 0;
+}
+body.chat-active .main #page-chat,
+#page-chat.chat-page.active {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-width: none;
+  margin: 0;
+  padding: 0 !important;
+  box-sizing: border-box;
+  display: flex;
+}
+#chatLayout.chat-layout {
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+#chatLayout .chat-center {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+#chatLayout .chat-feed { flex: 1 1 auto; min-height: 0; }
+#chatLayout .chat-compose { flex-shrink: 0; }
+/* 桌面關閉官方來源後，中間對話佔用原本的來源欄空間。 */
+@media (min-width: 1101px) {
+  #chatLayout.sources-hidden {
+    grid-template-columns: minmax(184px,205px) minmax(0,1fr);
+  }
+  #chatLayout.sources-hidden #sourcePanel {
+    display: none;
+  }
+}
+/* 平板與手機沿用右側抽屜／底部抽屜的進出方式。 */
+#toggleSources[aria-expanded="true"] {
+  background: #e6f5eb;
+  color: #176d42;
+}
+#closeSources { min-width: 42px; min-height: 42px; cursor: pointer; }
+#closeSources:hover { background: #dff2e7; }
+
+/* ===== v1.0 接手補強（2026-12-08）：身分推薦、語音輸入、交通方式、字級 16/20px ===== */
+/* 字級：一般內文 16px，大字體 20px（偏好設定可切換）。 */
+.user-line p,.reply-summary,.steps li,.reply-tip,.chat-compose textarea,.hero-search input {font-size:16px;}
+html[data-font-size="large"] .user-line p,html[data-font-size="large"] .reply-summary,
+html[data-font-size="large"] .steps li,html[data-font-size="large"] .reply-tip,
+html[data-font-size="large"] .chat-compose textarea,html[data-font-size="large"] .hero-search input,
+html[data-font-size="large"] .role-recommend-list button,html[data-font-size="large"] .faq-list button,
+html[data-font-size="large"] .office-card p,html[data-font-size="large"] .route-card-desc {font-size:20px;}
+html[data-font-size="medium"] .user-line p,html[data-font-size="medium"] .reply-summary,
+html[data-font-size="medium"] .steps li,html[data-font-size="medium"] .reply-tip,
+html[data-font-size="medium"] .chat-compose textarea,html[data-font-size="medium"] .hero-search input,
+html[data-font-size="medium"] .role-recommend-list button,html[data-font-size="medium"] .faq-list button,
+html[data-font-size="medium"] .office-card p,html[data-font-size="medium"] .route-card-desc {font-size:18px;}
+
+/* 依身分推薦問題：位於主視覺下方、熱門問題之上，整列顯示，不使用內部捲軸。 */
+.role-tile {grid-column:1 / -1;display:flex;flex-direction:column;gap:12px;padding:16px 20px;}
+.role-tile-head {display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;}
+.role-tile-head h2 {display:flex;align-items:center;gap:8px;margin:0;font-size:18px;font-weight:750;color:#164b37;}
+.role-tile-head h2 .ico {color:#1e7c43;}
+.role-tile-hint {font-size:14px;color:#5f7a69;}
+.role-recommend-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px;}
+.role-recommend-list button {display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;
+  min-height:48px;padding:10px 14px;border:1px solid #cfe5d6;border-radius:14px;background:#f6fcf8;color:#1d5a3d;
+  font-size:15px;font-weight:650;line-height:1.5;cursor:pointer;transition:background .18s,transform .18s,box-shadow .18s;}
+.role-recommend-list button::after {content:'›';font-size:20px;color:#3f8a62;flex-shrink:0;}
+.role-recommend-list button:hover {background:#e8f6ed;transform:translateY(-1px);box-shadow:0 6px 14px #17512f14;}
+.role-free-ask {align-self:flex-end;background:transparent;border:1px dashed #9ccbb0;border-radius:999px;color:#1d6b46;
+  font-size:14.5px;font-weight:700;padding:8px 16px;cursor:pointer;}
+.role-free-ask:hover {background:#eef8f2;}
+.hero-search.focus-ring {box-shadow:0 0 0 4px #5fbf8b55,0 6px 15px #174e3011;border-color:#4aa676;}
+
+/* 麥克風：常駐在發送鍵左側。 */
+.hero-search button.mic-btn,.composer button.mic-btn {background:transparent;color:#2b7a52;min-width:40px;width:40px;height:40px;
+  padding:0;border-radius:50%;display:grid;place-items:center;flex-shrink:0;border:1px solid transparent;}
+.hero-search button.mic-btn:hover,.composer button.mic-btn:hover {background:#e9f6ee;border-color:#cfe5d6;}
+.mic-btn .ico {width:20px;height:20px;}
+.mic-btn.listening {background:#fdecea!important;color:#c2412f!important;border-color:#f3b8ae!important;animation:micPulse 1.2s ease-in-out infinite;}
+@keyframes micPulse {0%,100%{box-shadow:0 0 0 0 #e0533d55}50%{box-shadow:0 0 0 7px #e0533d00}}
+
+/* 聊天工具列：書本（來源）與垃圾桶（清除）分隔，避免誤觸。 */
+.toolbar-controls {display:flex;align-items:center;gap:6px;}
+.toolbar-divider {width:1px;height:22px;background:#d6e6db;margin:0 6px;}
+.danger-btn:hover {background:#fff1ee;color:#b23b2a;}
+
+/* 交通方式四選一。 */
+.route-modes {display:flex;flex-direction:column;gap:8px;margin:14px 0 4px;}
+.route-mode-label {font-size:14px;font-weight:700;color:#2e5c45;}
+.route-mode-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+.route-mode {display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 6px;min-height:64px;border:1px solid #cfe5d6;
+  border-radius:14px;background:#fff;color:#2b6247;font-size:14.5px;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s;}
+.route-mode .ico {width:22px;height:22px;}
+.route-mode:hover {background:#f1faf4;}
+.route-mode.active {background:#1f7a4d;border-color:#1f7a4d;color:#fff;box-shadow:0 6px 14px #1f7a4d33;}
+.route-origin-hint {color:#b23b2a;font-size:14px;font-weight:650;}
+.route-origin-input.invalid {outline:2px solid #e0533d;}
+@media(max-width:520px) {.route-mode-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .role-tile {padding:14px;}.role-recommend-list {grid-template-columns:1fr;}
+  .hero-search button.mic-btn {width:36px;min-width:36px;height:36px;}}
+
+
+/* ========== 首次進入：六大身分選擇 ========== */
+.role-onboard {position:fixed;inset:0;z-index:900;display:grid;place-items:center;padding:20px;background:rgba(16,61,44,.42);backdrop-filter:blur(3px);}
+.role-onboard[hidden] {display:none;}
+.role-onboard-panel {width:min(640px,100%);max-height:calc(100vh - 40px);overflow:auto;background:#fff;border-radius:22px;padding:26px 28px 24px;box-shadow:0 18px 48px rgba(16,61,44,.22);}
+.role-onboard-head {display:flex;align-items:center;gap:14px;}
+.role-onboard-head img {width:64px;height:auto;flex:none;}
+.role-onboard-eyebrow {margin:0;color:var(--muted);font-size:.86rem;font-weight:600;}
+.role-onboard-head h2 {margin:2px 0 0;color:var(--deep);font-size:1.6rem;font-weight:800;letter-spacing:.02em;}
+.role-onboard-desc {margin:14px 0 16px;color:var(--text);font-size:.95rem;}
+.role-onboard-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.role-onboard-grid button {position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 10px 16px;border:1.5px solid var(--line);border-radius:16px;background:#fff;color:var(--deep);cursor:pointer;font:inherit;transition:border-color .15s,background .15s,box-shadow .15s;}
+.role-onboard-grid button:hover {border-color:#9fd1b2;background:var(--pale);}
+.role-onboard-grid button:focus-visible {outline:3px solid #9fd1b2;outline-offset:2px;}
+.role-onboard-grid button[aria-checked="true"] {border-color:var(--green);background:var(--pale);box-shadow:0 0 0 2px rgba(36,122,80,.14);}
+.role-onboard-grid button[aria-checked="true"]::after {content:"";position:absolute;top:12px;right:14px;width:12px;height:7px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg);}
+.role-onboard-grid svg {width:30px;height:30px;fill:none;stroke:var(--green);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.role-onboard-grid strong {font-size:1.05rem;font-weight:800;}
+.role-onboard-grid small {color:var(--muted);font-size:.82rem;}
+.role-onboard-note {display:flex;gap:10px;align-items:flex-start;margin:16px 0;padding:12px 14px;border-radius:14px;background:var(--pale);color:var(--text);font-size:.9rem;line-height:1.6;}
+.role-onboard-note svg {width:20px;height:20px;flex:none;margin-top:2px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;}
+.role-onboard-note strong {color:var(--deep);}
+.role-onboard-start {width:100%;padding:14px;border:0;border-radius:14px;background:var(--green);color:#fff;font:inherit;font-size:1.05rem;font-weight:800;cursor:pointer;}
+.role-onboard-start:hover {background:var(--forest);}
+.role-onboard-start:focus-visible {outline:3px solid #9fd1b2;outline-offset:2px;}
+.role-onboard-start:disabled {background:#c9d8cf;color:#55705f;cursor:not-allowed;}
+body.onboard-open {overflow:hidden;}
+@media(max-width:520px) {.role-onboard {padding:12px;align-items:end;}
+  .role-onboard-panel {padding:20px 16px 16px;border-radius:20px;}
+  .role-onboard-head h2 {font-size:1.3rem;}
+  .role-onboard-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .role-onboard-grid button {padding:14px 8px 12px;}}
+
+/* ========== 月曆：校方行事曆標記 ========== */
+/* ===== 月曆（2026-12-08 改版）：日期可點、清單精簡、長期間不逐日標點 ===== */
+.month-grid {gap:2px 0;}
+.month-grid > * {height:auto;}
+.month-grid .weekday {font-size:12px;color:#7a9584;font-weight:700;padding-bottom:2px;}
+.calendar-day {appearance:none;border:0;background:transparent;font:inherit;font-size:13px;color:#2f4a39;
+  justify-self:center;width:32px;height:32px;min-height:32px;padding:0;border-radius:50%;position:relative;
+  display:grid;place-items:center;cursor:pointer;transition:background-color .15s,color .15s,box-shadow .15s;}
+.calendar-day:hover {background:#e6f4ea;}
+.calendar-day:focus-visible {outline:2px solid #1b8450;outline-offset:1px;}
+.calendar-day.has-event {font-weight:700;color:var(--green);}
+.calendar-day.has-event::after {content:"";position:absolute;bottom:3px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--green);}
+.calendar-day.holiday {color:#c2410c;}
+.calendar-day.holiday::after {background:#ea580c;}
+.month-grid .calendar-day.today {background:#2f8b56;color:#fff;font-weight:800;}
+.calendar-day.today::after {background:#fff;}
+.calendar-day.selected {box-shadow:inset 0 0 0 2px #2f8b56;background:#eaf6ee;}
+.month-grid .calendar-day.today.selected {background:#2f8b56;box-shadow:0 0 0 3px #bfe3cb;}
+#calendarEvents:has(.cal-head) {display:block;font-size:inherit;color:var(--text);}
+.cal-head {display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px;}
+.cal-head b {font-size:.9rem;color:#1d5a3c;}
+.cal-hint {font-size:.75rem;color:var(--muted);}
+.cal-reset, .cal-more {appearance:none;border:0;background:none;padding:2px 0;min-height:0;font:inherit;font-size:.8rem;
+  color:#1b7a48;font-weight:700;cursor:pointer;}
+.cal-reset:hover, .cal-more:hover {text-decoration:underline;}
+.cal-more {display:block;margin-top:4px;}
+.calendar-events {list-style:none;margin:0;padding:0;display:grid;gap:2px;}
+.calendar-events li {display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px;align-items:center;font-size:.86rem;line-height:1.5;}
+.cal-when {appearance:none;border:0;background:#eef7f1;border-radius:8px;padding:2px 6px;min-height:0;font:inherit;font-size:.8rem;
+  font-weight:700;color:#1d6b43;text-align:center;white-space:nowrap;cursor:pointer;}
+.cal-when:hover {background:#dcefe3;}
+.calendar-events li.holiday .cal-when {background:#fdeee4;color:#b4430f;}
+.cal-title {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text);}
+.cal-empty {margin:2px 0 0;font-size:.85rem;color:var(--muted);}
+.calendar-source {margin:8px 0 0;font-size:.75rem;color:var(--muted);}
+html[data-font-size="large"] .calendar-day {width:38px;height:38px;min-height:38px;font-size:16px;}
+html[data-font-size="medium"] .calendar-day {width:38px;height:38px;min-height:38px;font-size:15px;}
+html[data-font-size="large"] .calendar-events li {grid-template-columns:6.6em minmax(0,1fr);}
+html[data-font-size="medium"] .calendar-events li {grid-template-columns:6.6em minmax(0,1fr);}
+
+
+/* ===== 側欄底部（2026-12-08）：導覽選單優先，空間不足時收起底部插圖，不再與「偏好設定」重疊 ===== */
+.sidebar .side-menu {flex:0 1 auto;overflow-y:auto;}
+.sidebar .side-footer {flex:1 1 0;height:auto;min-height:0;max-height:83px;container-type:size;}
+@container (max-height: 62px) {
+  .side-footer > * {display:none;}
+}
+
+/* ===== 介面整理（2026-12-08）：減少雜訊、修正版面瑕疵 ===== */
+
+/* 5 連線狀態只在斷線時出現 */
+#liveBadge[hidden] {display:none !important;}
+
+/* 8 頂列：桌面顯示目前頁面（側欄已有品牌）；手機側欄收起時顯示品牌 */
+.header-name .page-title, .header-name .page-sub {display:none;}
+@media (min-width:821px) {
+  .header-name .brand-title, .header-name .brand-sub {display:none;}
+  .header-name .page-title {display:block;}
+  .header-name .page-sub {display:block;}
+  /* 有頁首大標的頁面，內容區不再重複同一個標題 */
+  .extras-header h1 {display:none;}
+  .extras-header p {margin-top:0;}
+  /* 問答頁：頂列已有「AI 校務問答」，工具列不重複 */
+  .chat-title > b, .chat-title > .ico {display:none;}
+}
+
+/* 1 問答工具列：技術標籤不給使用者看；標題不換行 */
+#chatMode {display:none;}
+.chat-title b {white-space:nowrap;}
+
+/* 2 輸入框焦點：整個圓角框亮起，不在裡面出現方形外框 */
+.composer textarea:focus, .composer textarea:focus-visible,
+.hero-search input:focus, .hero-search input:focus-visible {outline:none; box-shadow:none;}
+.composer:focus-within, .hero-search:focus-within {border-color:#3f9a68; box-shadow:0 0 0 3px #cfeadb;}
+
+/* 7 回答附註：免責與適用說明改為底部灰色小字，不搶步驟的視覺 */
+.reply-note {display:flex; gap:6px; align-items:flex-start; margin:10px 2px 2px; font-size:13px; line-height:1.65; color:#6b7f72;}
+.reply-note .ico {width:15px; height:15px; flex-shrink:0; margin-top:3px; color:#8aa596;}
+html[data-font-size="large"] .reply-note {font-size:16px;}
+html[data-font-size="medium"] .reply-note {font-size:15px;}
+
+/* 3 回答下方按鈕：整齊排成一列（手機為圖示在上、文字在下） */
+.reply-actions {display:grid; grid-template-columns:repeat(auto-fit, minmax(0, 1fr)); gap:4px; justify-content:stretch;}
+.reply-actions button {justify-content:center; white-space:nowrap;}
+@media (max-width:600px) {
+  .reply-actions button {flex-direction:column; gap:2px; font-size:12px !important; padding:6px 2px; min-height:52px;}
+  html[data-font-size="large"] .reply-actions button {font-size:13px !important;}
+html[data-font-size="medium"] .reply-actions button {font-size:12px !important;}
+}
+
+/* 6 行政資訊卡片：圖示與名稱同列、卡片較矮，一次看到更多單位 */
+.office-card {display:grid; grid-template-columns:26px minmax(0,1fr); column-gap:10px; row-gap:6px; align-items:center; align-content:start; padding:16px 18px;}
+.office-card > .ico {width:24px; height:24px;}
+.office-card > :not(.ico):not(strong) {grid-column:1 / -1;}
+.office-card p {margin:0; flex:none;}
+.office-card .tag {justify-self:start;}
+.office-card .office-actions {margin-top:4px;}
+
+/* 9 桌面問答：開著官方來源時收起對話紀錄，讓聊天區更寬；紀錄鈕可隨時叫回 */
+@media (min-width:1101px) {
+  #chatLayout.chat-layout:not(.sources-hidden) {grid-template-columns:minmax(0,1fr) minmax(290px,340px);}
+  #chatLayout:not(.sources-hidden) .history-panel {display:none;}
+  #chatLayout:not(.sources-hidden) #historyToggle {display:inline-grid !important;}
+}
+
+/* 4、10 手機首頁主視覺：吉祥物縮小放右上，推薦問題提前進入第一屏 */
+.hero h1 {text-wrap:balance;}
+@media (max-width:540px) {
+  .hero {min-height:0; height:auto;}
+  .hero-copy {width:100%; padding:18px 16px 18px;}
+  .hero-copy > span, .hero h1 {padding-right:96px;}
+  .hero h1 {font-size:22px; line-height:1.45; word-break:keep-all;}
+  .hero-copy > p {max-width:100%; padding-right:0;}
+  .hero-character {top:6px; bottom:auto; right:2px; width:104px; height:104px; opacity:1;}
+  .hero-character img {width:118px; height:118px;}
+}
+
+/* 11 常用官方入口 */
+.quick-links {list-style:none; margin:0; padding:0; display:grid; gap:2px;}
+.quick-links a {display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:8px; padding:9px 10px; border-radius:10px; color:var(--text); text-decoration:none;}
+.quick-links a:hover {background:#eef8f1;}
+.quick-links b {font-size:15px; font-weight:600; color:#1d5a3c;}
+.quick-links small {grid-column:1; font-size:13px; color:var(--muted);}
+.quick-links span {grid-column:2; grid-row:1 / span 2; align-self:center; color:#3f8a62;}
+.news-tile .news-art {display:none;}
+
+/* 12 粗體減量：清單與按鈕用中等字重，只留標題與主要按鈕為粗體 */
+.role-recommend-list button, .faq-list button, .follow-chips button, .reply-actions button,
+.office-actions button, .office-actions a, .filters button, .quick-links small {font-weight:500;}
+.service small, .official-notice .notice-name {font-weight:400;}
+
+/* ===== 聊天紀錄頁（2026-12-08） ===== */
+.history-page-tools {display:flex; gap:10px; align-items:center; margin:4px 0 14px;}
+.history-page-tools .search-field {flex:1; max-width:560px; margin:0;}
+.history-page-new {display:inline-flex; align-items:center; gap:6px; border:1px solid #bfe0cb; background:#e5f5ea; color:#1d6b43;
+  border-radius:12px; padding:9px 16px; font-weight:600; cursor:pointer; white-space:nowrap;}
+.history-page-new:hover {background:#d8efe0;}
+.history-page-list {display:grid; gap:10px; max-width:900px;}
+.history-card {display:flex; align-items:stretch; border:1px solid var(--line); border-radius:14px; background:#fff; overflow:hidden;
+  transition:border-color .15s, box-shadow .15s;}
+.history-card:hover {border-color:#9fd1b2; box-shadow:0 4px 14px #17512f12;}
+.history-card.current {border-color:#7cc29a;}
+.history-card-main {flex:1; min-width:0; display:grid; gap:3px; text-align:left; border:0; background:none; padding:14px 18px; cursor:pointer; font:inherit;}
+.history-card-title {font-size:16px; font-weight:600; color:#174f37; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.history-card-last {font-size:14px; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.history-card-meta {font-size:13px; color:var(--muted);}
+.history-card-delete {flex:0 0 52px; border:0; border-left:1px solid var(--line); background:none; color:#8a9a90; cursor:pointer; display:grid; place-items:center;}
+.history-card-delete:hover {background:#fdf0ec; color:#b4430f;}
+.history-card-delete .ico {width:18px; height:18px;}
+.history-page-empty {text-align:center; padding:40px 16px; color:var(--muted); max-width:900px;}
+.history-page-empty img {width:96px; height:auto; opacity:.9;}
+.history-page-empty p {margin:10px 0 16px;}
+.history-page-foot {max-width:900px; margin-top:18px; text-align:right;}
+.text-danger {border:0; background:none; color:#b4430f; font-size:14px; cursor:pointer; padding:6px 4px;}
+.text-danger:hover {text-decoration:underline;}
+.text-danger[hidden] {display:none;}
+html[data-font-size="large"] .history-card-title {font-size:19px;}
+html[data-font-size="medium"] .history-card-title {font-size:17px;}
+html[data-font-size="large"] .history-card-last, html[data-font-size="large"] .history-card-meta {font-size:16px;}
+html[data-font-size="medium"] .history-card-last, html[data-font-size="medium"] .history-card-meta {font-size:15px;}
+@media (max-width:540px) {
+  .history-page-tools {flex-wrap:wrap;}
+  .history-page-tools .search-field {max-width:none; flex-basis:100%;}
+  .history-card-main {padding:12px 14px;}
+}
+
+
+/* ===== 細節修正（2026-12-08 第二輪） ===== */
+/* 校園導航：桌機頂列已有頁名，不再重複大標 */
+@media (min-width:821px) {
+  .route-heading .route-eyebrow, .route-heading h1, .route-heading-chip {display:none;}
+  .route-heading p {margin-top:0;}
+}
+/* 表單標籤、按鈕、空狀態字級 */
+.field-label {font-size:15px; font-weight:600;}
+#feedbackForm button[type="submit"] {font-size:15px; padding:10px 22px; min-height:44px;}
+.empty {font-size:14px;}
+.follow-title {font-size:13px; font-weight:600;}
+html[data-font-size="large"] .field-label, html[data-font-size="large"] .empty {font-size:17px;}
+html[data-font-size="medium"] .field-label, html[data-font-size="medium"] .empty {font-size:16px;}
+/* 偏好設定：警示說明用中性灰色，不用綠色資訊框 */
+.settings-warning {font-size:14px; color:#8a5a3c; margin:8px 0 0;}
+/* 我的空間：最近對話 */
+.space-recent {display:grid; gap:6px;}
+.space-recent-item {display:grid; grid-template-columns:20px minmax(0,1fr) auto; gap:8px; align-items:center; text-align:left;
+  border:1px solid var(--line); background:#fff; border-radius:10px; padding:10px 12px; font:inherit; font-size:15px; cursor:pointer;}
+.space-recent-item:hover {border-color:#9fd1b2; background:#f6fbf7;}
+.space-recent-item .ico {width:18px; height:18px; color:#3f8a62;}
+.space-recent-item span {overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.space-recent-item small {color:var(--muted); font-size:13px;}
+.space-more {margin-top:10px;}
+/* 關於 */
+.about-grid {display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; margin-top:16px;}
+.about-list {list-style:none; margin:8px 0 0; padding:0; display:grid; gap:10px;}
+.about-list li {display:grid; gap:2px; font-size:14px; color:var(--muted); line-height:1.6;}
+.about-list b {font-size:15px; font-weight:600; color:#1d5a3c;}
+.about-admin-entry {margin-top:18px; font-size:13px;}
+@media (max-width:820px) {.about-grid {grid-template-columns:1fr;}}
+/* 聊天紀錄頁：手機上搜尋框與新對話同一列 */
+@media (max-width:540px) {
+  .history-page-tools {flex-wrap:nowrap;}
+  .history-page-tools .search-field {flex-basis:auto; min-width:0;}
+  .history-page-new {padding:9px 12px;}
+}
+
+/* 身分卡圖示：沿用線上舊版（v11）的表情符號 */
+.role-onboard-grid .role-emoji {display:block;font-size:30px;line-height:1;margin-bottom:6px;
+  font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;}
+
+.role-onboard-panel:focus {outline:none;}

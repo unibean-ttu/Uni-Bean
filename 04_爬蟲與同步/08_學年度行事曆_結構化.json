@@ -1,0 +1,656 @@
+{
+ "academic_year": 115,
+ "source": {
+  "title": "大同大學115學年度行事曆（定稿 115.6.1）",
+  "page": "https://reg.ttu.edu.tw/p/405-1032-42221,c910.php",
+  "pdf_url": "https://reg.ttu.edu.tw/var/file/32/1032/attach/26/pta_44221_4926720_04474.pdf",
+  "pdf_name": "大同大學115學年度行事曆(定稿)115.6.1.pdf",
+  "origin": "官方網站",
+  "version_date": "115.6.1",
+  "sha256": "f948230813e9f657b5ea1098355acc6dcd418f2e41f415b73c46d65e3bb2c5d3",
+  "note": "註冊課務組公告；行事曆各項活動時間若有變動，將公告於學校網站。"
+ },
+ "fetched_at": "2026-12-08T02:04:46+00:00",
+ "verification": "每筆日程的星期皆與日期推算一致（程式自動核對），非校方另行核定。",
+ "events": [
+  {
+   "title": "115學年度第一學期開始",
+   "start": "2026-08-01",
+   "end": "2026-08-01",
+   "weekday": "六",
+   "category": "term",
+   "semester": 1,
+   "id": "AC115-001"
+  },
+  {
+   "title": "第一學期選課初選開始",
+   "start": "2026-08-06",
+   "end": "2026-08-06",
+   "weekday": "四",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-002"
+  },
+  {
+   "title": "新生家長座談會",
+   "start": "2026-08-29",
+   "end": "2026-08-29",
+   "weekday": "六",
+   "category": "ceremony",
+   "semester": 1,
+   "id": "AC115-003"
+  },
+  {
+   "title": "新生入學輔導",
+   "start": "2026-09-01",
+   "end": "2026-09-02",
+   "weekday": "二~三",
+   "category": "ceremony",
+   "semester": 1,
+   "id": "AC115-004"
+  },
+  {
+   "title": "116年度基礎案申請",
+   "start": "2026-09-01",
+   "end": "2026-09-30",
+   "weekday": "二~三",
+   "category": "application",
+   "semester": 1,
+   "id": "AC115-005"
+  },
+  {
+   "title": "第一學期選課初選結束",
+   "start": "2026-09-04",
+   "end": "2026-09-04",
+   "weekday": "五",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-006"
+  },
+  {
+   "title": "第一學期註冊繳費截止日",
+   "start": "2026-09-04",
+   "end": "2026-09-04",
+   "weekday": "五",
+   "category": "registration",
+   "semester": 1,
+   "id": "AC115-007"
+  },
+  {
+   "title": "第一學期開學日(上課開始)",
+   "start": "2026-09-07",
+   "end": "2026-09-07",
+   "weekday": "一",
+   "category": "term",
+   "semester": 1,
+   "id": "AC115-008"
+  },
+  {
+   "title": "期初加退選(新、舊生)",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "weekday": "一~五",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-009"
+  },
+  {
+   "title": "中秋節放假",
+   "start": "2026-09-25",
+   "end": "2026-09-25",
+   "weekday": "五",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-010"
+  },
+  {
+   "title": "孔子誕辰紀念日/教師節放假",
+   "start": "2026-09-28",
+   "end": "2026-09-28",
+   "weekday": "一",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-011"
+  },
+  {
+   "title": "10月8日校慶活動日及全校運動會之換休日，放假一天，10月10日國慶日放假，因適逢星期六故10月9日補假一日",
+   "start": "2026-10-08",
+   "end": "2026-10-10",
+   "weekday": "四~六",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-012"
+  },
+  {
+   "title": "116學年度碩士班推薦甄試報名",
+   "start": "2026-10-12",
+   "end": "2026-11-09",
+   "weekday": "一~一",
+   "category": "application",
+   "semester": 1,
+   "id": "AC115-013"
+  },
+  {
+   "title": "期中預警名單上網登錄",
+   "start": "2026-10-19",
+   "end": "2026-11-13",
+   "weekday": "一~五",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-014"
+  },
+  {
+   "title": "10月25日臺灣光復暨金門古寧頭大捷紀念日放假，因適逢星期日故10月26日補假一日",
+   "start": "2026-10-25",
+   "end": "2026-10-26",
+   "weekday": "日~一",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-015"
+  },
+  {
+   "title": "期中考週",
+   "start": "2026-10-27",
+   "end": "2026-10-30",
+   "weekday": "二~五",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-016"
+  },
+  {
+   "title": "期中退選申請",
+   "start": "2026-11-03",
+   "end": "2026-11-13",
+   "weekday": "二~五",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-017"
+  },
+  {
+   "title": "校慶活動日及全校運動會(校慶運動日)",
+   "start": "2026-11-07",
+   "end": "2026-11-07",
+   "weekday": "六",
+   "category": "ceremony",
+   "semester": 1,
+   "id": "AC115-018"
+  },
+  {
+   "title": "校慶日",
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "weekday": "三",
+   "category": "ceremony",
+   "semester": 1,
+   "id": "AC115-019"
+  },
+  {
+   "title": "116學年度碩士班推薦甄試考試",
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "weekday": "一",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-020"
+  },
+  {
+   "title": "碩博士班申請學位考試截止",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "weekday": "一",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-021"
+  },
+  {
+   "title": "115年度基礎案及產學合作成果發表會",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "weekday": "五",
+   "category": "ceremony",
+   "semester": 1,
+   "id": "AC115-022"
+  },
+  {
+   "title": "115學年度第二學期寒假轉學考報名",
+   "start": "2026-12-14",
+   "end": "2027-01-18",
+   "weekday": "一~一",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-023"
+  },
+  {
+   "title": "休學申請截止(學士班、碩士班、博士班及碩士在職專班)",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "weekday": "五",
+   "category": "application",
+   "semester": 1,
+   "id": "AC115-024"
+  },
+  {
+   "title": "學期考試(期末考週)",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "weekday": "一~四",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-025"
+  },
+  {
+   "title": "行憲紀念日放假",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "weekday": "五",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-026"
+  },
+  {
+   "title": "彈性教學週",
+   "start": "2026-12-28",
+   "end": "2027-01-10",
+   "weekday": "一~日",
+   "category": "term",
+   "semester": 1,
+   "id": "AC115-027"
+  },
+  {
+   "title": "115年度基礎案繳交結案報告",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "weekday": "四",
+   "category": "application",
+   "semester": 1,
+   "id": "AC115-028"
+  },
+  {
+   "title": "116年度基礎案執行開始",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "weekday": "五",
+   "category": "event",
+   "semester": 1,
+   "id": "AC115-029"
+  },
+  {
+   "title": "元旦放假",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "weekday": "五",
+   "category": "holiday",
+   "semester": 1,
+   "id": "AC115-030"
+  },
+  {
+   "title": "寒假開始",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "weekday": "一",
+   "category": "term",
+   "semester": 1,
+   "id": "AC115-031"
+  },
+  {
+   "title": "116學年度碩士班入學考試報名、116學年度碩士在職專班入學考試報名",
+   "start": "2027-01-11",
+   "end": "2027-02-26",
+   "weekday": "一~五",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-032"
+  },
+  {
+   "title": "送交學期總成績截止",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "weekday": "三",
+   "category": "application",
+   "semester": 1,
+   "id": "AC115-033"
+  },
+  {
+   "title": "第二學期選課初選開始",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "weekday": "二",
+   "category": "course",
+   "semester": 1,
+   "id": "AC115-034"
+  },
+  {
+   "title": "115學年度第二學期寒假轉學考考試",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "weekday": "四",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-035"
+  },
+  {
+   "title": "115學年度第一學期碩博士班學位考試截止",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "weekday": "日",
+   "category": "exam",
+   "semester": 1,
+   "id": "AC115-036"
+  },
+  {
+   "title": "115學年度第一學期結束",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "weekday": "日",
+   "category": "term",
+   "semester": 1,
+   "id": "AC115-037"
+  },
+  {
+   "title": "115學年度第二學期開始",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "weekday": "一",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-038"
+  },
+  {
+   "title": "春節年假，小年夜(2月4日)放假一天，除夕(2月5日)放假一天，春假(2月6日~2月10日)放五天，共放7天(2月4日至2月10日)",
+   "start": "2027-02-04",
+   "end": "2027-02-10",
+   "weekday": "四~三",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-039"
+  },
+  {
+   "title": "寒假結束",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "weekday": "五",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-040"
+  },
+  {
+   "title": "第二學期選課初選結束",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "weekday": "五",
+   "category": "course",
+   "semester": 2,
+   "id": "AC115-041"
+  },
+  {
+   "title": "第二學期註冊繳費截止日",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "weekday": "五",
+   "category": "registration",
+   "semester": 2,
+   "id": "AC115-042"
+  },
+  {
+   "title": "第二學期開學日(上課開始)",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "weekday": "一",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-043"
+  },
+  {
+   "title": "期初加退選",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "weekday": "一~五",
+   "category": "course",
+   "semester": 2,
+   "id": "AC115-044"
+  },
+  {
+   "title": "2月28日和平紀念日放假，因適逢星期日故3月1日補假一日",
+   "start": "2027-02-28",
+   "end": "2027-03-01",
+   "weekday": "日~一",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-045"
+  },
+  {
+   "title": "116學年度博士班入學考試報名",
+   "start": "2027-03-02",
+   "end": "2027-04-12",
+   "weekday": "二~一",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-046"
+  },
+  {
+   "title": "116學年度碩士班入學考試",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "weekday": "五",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-047"
+  },
+  {
+   "title": "116學年度碩士在職專班入學考試",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "weekday": "六",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-048"
+  },
+  {
+   "title": "4月4日婦幼節放假，4月5日清明節放假，婦幼節適逢星期日故4月6日補假一日",
+   "start": "2027-04-03",
+   "end": "2027-04-06",
+   "weekday": "六~二",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-049"
+  },
+  {
+   "title": "期中預警名單上網登錄",
+   "start": "2027-04-07",
+   "end": "2027-04-29",
+   "weekday": "三~四",
+   "category": "course",
+   "semester": 2,
+   "id": "AC115-050"
+  },
+  {
+   "title": "期中考週",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "weekday": "一~五",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-051"
+  },
+  {
+   "title": "116學年度博士班入學考試",
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "weekday": "一",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-052"
+  },
+  {
+   "title": "期中退選申請",
+   "start": "2027-04-19",
+   "end": "2027-04-29",
+   "weekday": "一~四",
+   "category": "course",
+   "semester": 2,
+   "id": "AC115-053"
+  },
+  {
+   "title": "校友大會",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "weekday": "六",
+   "category": "ceremony",
+   "semester": 2,
+   "id": "AC115-054"
+  },
+  {
+   "title": "5月1日勞動節放假，因適逢星期六故4月30日補假一日",
+   "start": "2027-04-30",
+   "end": "2027-05-01",
+   "weekday": "五~六",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-055"
+  },
+  {
+   "title": "轉系申請",
+   "start": "2027-05-03",
+   "end": "2027-05-10",
+   "weekday": "一~一",
+   "category": "application",
+   "semester": 2,
+   "id": "AC115-056"
+  },
+  {
+   "title": "116學年度大學申請入學第二階段面試-全校上班日、不上課",
+   "start": "2027-05-14",
+   "end": "2027-05-15",
+   "weekday": "五~六",
+   "category": "application",
+   "semester": 2,
+   "id": "AC115-057"
+  },
+  {
+   "title": "碩博士班申請學位考試截止",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "weekday": "一",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-058"
+  },
+  {
+   "title": "休學申請截止(學、碩、博士班)",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "weekday": "五",
+   "category": "application",
+   "semester": 2,
+   "id": "AC115-059"
+  },
+  {
+   "title": "學期考試(期末考週)",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "weekday": "一~五",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-060"
+  },
+  {
+   "title": "116學年度第一學期暑假轉學考報名",
+   "start": "2027-06-07",
+   "end": "2027-07-05",
+   "weekday": "一~一",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-061"
+  },
+  {
+   "title": "端午節放假",
+   "start": "2027-06-09",
+   "end": "2027-06-09",
+   "weekday": "三",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-062"
+  },
+  {
+   "title": "畢業典禮-全校上班日",
+   "start": "2027-06-12",
+   "end": "2027-06-12",
+   "weekday": "六",
+   "category": "ceremony",
+   "semester": 2,
+   "id": "AC115-063"
+  },
+  {
+   "title": "彈性教學週",
+   "start": "2027-06-14",
+   "end": "2027-06-27",
+   "weekday": "一~日",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-064"
+  },
+  {
+   "title": "暑假開始",
+   "start": "2027-06-28",
+   "end": "2027-06-28",
+   "weekday": "一",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-065"
+  },
+  {
+   "title": "送交學期總成績截止",
+   "start": "2027-06-30",
+   "end": "2027-06-30",
+   "weekday": "三",
+   "category": "application",
+   "semester": 2,
+   "id": "AC115-066"
+  },
+  {
+   "title": "116學年度大學申請入學第二階段面試(第2日)之換休日",
+   "start": "2027-07-05",
+   "end": "2027-07-05",
+   "weekday": "一",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-067"
+  },
+  {
+   "title": "116學年度第一學期暑假轉學考考試",
+   "start": "2027-07-08",
+   "end": "2027-07-08",
+   "weekday": "四",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-068"
+  },
+  {
+   "title": "畢業典禮之換休日",
+   "start": "2027-07-12",
+   "end": "2027-07-12",
+   "weekday": "一",
+   "category": "holiday",
+   "semester": 2,
+   "id": "AC115-069"
+  },
+  {
+   "title": "115學年度第二學期碩博士班學位考試截止",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "weekday": "六",
+   "category": "exam",
+   "semester": 2,
+   "id": "AC115-070"
+  },
+  {
+   "title": "115學年度第二學期結束",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "weekday": "六",
+   "category": "term",
+   "semester": 2,
+   "id": "AC115-071"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#174832">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Uni-Bean｜校務管理中心</title>
+  <link rel="icon" href="/images/logo-mascot-trim.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin-assets/admin.css">
+  <link rel="stylesheet" href="/admin-assets/風格優化.css">
+  <script src="/admin-assets/admin.js" defer></script>
+</head>
+<body>
+<div id="loginView" class="login-shell" hidden>
+  <section class="login-card">
+    <img class="login-logo" src="/images/logo-mascot-trim.png" alt="Uni-Bean 吉祥物">
+    <span class="eyebrow">Uni-Bean · BACK OFFICE</span>
+    <h1>歡迎回到管理中心</h1>
+    <p>這裡用來維護官方資料、處理回饋，並檢查問答品質。</p>
+    <form id="loginForm">
+      <label for="loginName">管理員帳號</label><input id="loginName" value="admin" required maxlength="32" autocomplete="username">
+      <label for="loginPassword">密碼</label><input id="loginPassword" type="password" required autocomplete="current-password">
+      <button type="submit" class="btn btn-primary">登入管理後臺 <span aria-hidden="true">→</span></button>
+    </form>
+    <p class="login-error" id="loginError" role="alert"></p>
+    <p class="login-foot">第一次使用？請先執行「11_執行與維護工具/set_admin.ps1」。本系統沒有預設管理密碼。</p>
+    <a href="/" class="back-link">← 返回使用者端</a>
+  </section>
+</div>
+<div id="adminView" class="shell" hidden>
+  <aside class="side" id="adminSidebar">
+    <div class="brand">
+      <img src="/images/logo-mascot-trim.png" alt="">
+      <div><b>Uni-Bean</b><span>校務管理中心</span></div>
+    </div>
+    <div class="side-label">工作區</div>
+    <nav id="adminNav" aria-label="管理導覽">
+      <button data-view="dashboard" class="nav-link active"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg> <span>總覽儀表板</span></button>
+      <button data-view="analytics" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> <span>使用數據分析</span></button>
+      <button data-view="sources" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.4 4 6.3 4 9s-1 5.6-4 9c-3-3.4-4-6.3-4-9s1-5.6 4-9Z"/></svg> <span>校網來源管理</span></button>
+      <button data-view="documents" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg> <span>文件審查</span></button>
+      <button data-view="feedback" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 4.4-3.5 7.5-8.5 7.5-1.5 0-2.8-.3-4-1L3 20l1.4-4.2A8 8 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg> <span>使用者回饋</span></button>
+      <button data-view="audit" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8a2 2 0 0 1 2 2v16H6V5a2 2 0 0 1 2-2Z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg> <span>操作紀錄</span></button>
+    </nav>
+    <div class="side-bottom">
+      <div class="side-information"><span class="dot"></span><div>管理模式<b>僅授權人員可修改</b></div></div>
+      <a class="side-back" href="/developer"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg> 開發者診斷</a>
+      <a class="side-back" href="/"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M19 13v7H4V5h7"/></svg> 前往使用者端</a>
+    </div>
+  </aside>
+  <div class="main-area">
+    <header class="topbar">
+      <button class="hamburger" id="adminMenu" aria-label="開啟管理選單"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="crumb">Uni-Bean <span> / </span> <strong id="viewLabel">總覽儀表板</strong></div>
+      <div class="top-actions"><span class="status-dot"></span><span class="connected">管理端已登入</span><span id="accountName" class="account-name">admin</span><button class="text-button" id="logoutBtn"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17l5-5-5-5M15 12H3M12 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"/></svg> 登出</button></div>
+    </header>
+    <main id="workspace">
+      <div class="page-head"><div><div class="eyebrow">CAMPUS OPERATIONS</div><h1 id="pageTitle">總覽儀表板</h1><p id="pageSubtitle">校務資訊的管理與品質維護，從這裡開始。</p></div><button id="reloadBtn" class="btn btn-subtle"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.6M20 4v7h-7"/></svg> 重新整理</button></div>
+      <div id="viewContent" aria-live="polite"><div class="loading">資料讀取中…</div></div>
+    </main>
+  </div>
+  <div id="sidebarOverlay" class="side-overlay" hidden></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

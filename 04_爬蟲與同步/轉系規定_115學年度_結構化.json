@@ -1,0 +1,157 @@
+{
+  "academic_year": 115,
+  "reference_date": "2026-11-24",
+  "verification_level": "official_document_manually_read_not_live",
+  "note": "依大同大學教務處 115 學年度各學系轉系規定（公開 PDF）整理。這是公開規定摘要，非個人資格或錄取認定；勿將 115 規定用於其他學年度。",
+  "source_url": "https://reg.ttu.edu.tw/var/file/32/1032/attach/53/pta_41419_5082538_02493.pdf",
+  "general_policy_url": "https://reg.ttu.edu.tw/var/file/32/1032/attach/90/pta_2275_5469518_62716.pdf",
+  "departments": [
+    {
+      "id": "bim",
+      "name": "事業與資訊經營學系",
+      "aliases": [
+        "事業與資訊經營學系",
+        "事業與資訊經營系",
+        "事資系",
+        "事資",
+        "BIM"
+      ],
+      "requirements": [
+        "二年級與三年級（原事經系、原資經系）欄位均記載「依大同大學學生轉系辦法之規定」辦理。",
+        "應另核對擬轉入年級、學分抵免與校方當年度申請期限。"
+      ],
+      "type": "general_policy",
+      "grade_variants": [
+        "二年級",
+        "三年級（原事經系）",
+        "三年級（原資經系）"
+      ]
+    },
+    {
+      "id": "cse",
+      "name": "資訊工程學系",
+      "aliases": [
+        "資訊工程學系",
+        "資訊工程系",
+        "資工系",
+        "資工",
+        "CSE"
+      ],
+      "requirements": [
+        "修過該系程式設計（一）及實驗（I1251＋I1261）或程式設計（二）及實驗（I1252＋I1262），且該學期成績及格。",
+        "通過系主任面談。"
+      ],
+      "type": "specific"
+    },
+    {
+      "id": "ee",
+      "name": "電機工程學系",
+      "aliases": [
+        "電機工程學系",
+        "電機工程系",
+        "電機系"
+      ],
+      "requirements": [
+        "未在該系修課：需歷年成績、轉系意願說明單、系主任面談。",
+        "已在該系修課：需該系修業成績、系主任面談。"
+      ],
+      "type": "specific"
+    },
+    {
+      "id": "me",
+      "name": "機械與材料工程學系",
+      "aliases": [
+        "機械與材料工程學系",
+        "機械系"
+      ],
+      "requirements": [
+        "依大同大學學生轉系辦法辦理。"
+      ],
+      "type": "general_policy"
+    },
+    {
+      "id": "ce",
+      "name": "化學工程與生物科技學系",
+      "aliases": [
+        "化學工程與生物科技學系",
+        "化工系"
+      ],
+      "requirements": [
+        "依大同大學學生轉系辦法辦理。"
+      ],
+      "type": "general_policy"
+    },
+    {
+      "id": "id",
+      "name": "工業設計學系",
+      "aliases": [
+        "工業設計學系",
+        "工設系",
+        "工業設計系"
+      ],
+      "requirements": [
+        "前一學期學業平均 75 分以上，或全班排名前 50%。",
+        "需接受面談後依審查結果決定。"
+      ],
+      "type": "specific"
+    },
+    {
+      "id": "dmd",
+      "name": "數位媒體設計學系",
+      "aliases": [
+        "數位媒體設計學系",
+        "數媒系",
+        "數位媒體設計系"
+      ],
+      "requirements": [
+        "前一學期學業平均 75 分以上，或全班排名前 50%。",
+        "需進行面談後依審查結果決定。"
+      ],
+      "type": "specific"
+    },
+    {
+      "id": "fl",
+      "name": "應用外語學系",
+      "aliases": [
+        "應用外語學系",
+        "應外系"
+      ],
+      "requirements": [
+        "未在該系修課：需歷年成績、英文面試、系主任面談。",
+        "在該系修課：需歷年成績及該系修業表現。"
+      ],
+      "type": "specific"
+    },
+    {
+      "id": "mis_old",
+      "name": "資訊經營學系（舊系名）",
+      "aliases": [
+        "資訊經營學系",
+        "資訊經營系",
+        "資經系"
+      ],
+      "requirements": [],
+      "type": "historical_name",
+      "note": "115 學年度轉入請先確認是否要指事業與資訊經營學系；不能直接沿用舊系規定。"
+    },
+    {
+      "id": "mba_old",
+      "name": "事業經營學系（舊系名）",
+      "aliases": [
+        "事業經營學系",
+        "事業經營系",
+        "事經系"
+      ],
+      "requirements": [],
+      "type": "historical_name",
+      "note": "115 學年度轉入請先確認是否要指事業與資訊經營學系；不能直接沿用舊系規定。"
+    }
+  ],
+  "rules": {
+    "evidence_must_match_destination": true,
+    "do_not_infer_private_eligibility": true,
+    "do_not_invent_deadline": true,
+    "different_year_requires_official_source": true,
+    "ambiguous_direction_request_clarification": true
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "說明": "首頁公告由 JavaScript 動態載入（RPage #cmb 分頁）而解析不到時，改抓此處的公告列表頁；資訊頁（規則、須知）直接存為文件。網址皆為大同大學官方網域，2026-12-08 實際抓取確認可解析。",
+  "reviewed_at": "2026-12-10",
+  "list_pages": [
+    {
+      "code": "SEED-03",
+      "name": "課務組最新消息",
+      "url": "https://curri.ttu.edu.tw/p/412-1033-436.php"
+    },
+    {
+      "code": "ADM-04",
+      "name": "學務處最新消息",
+      "url": "https://sa.ttu.edu.tw/p/412-1008-2662.php"
+    },
+    {
+      "code": "SEED-06",
+      "name": "校內獎助學金列表",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-953.php"
+    },
+    {
+      "code": "SEED-06",
+      "name": "校內工讀專區",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-952.php"
+    },
+    {
+      "code": "SEED-06",
+      "name": "各項行政辦理注意事項",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-1538.php"
+    },
+    {
+      "code": "ACA-14",
+      "name": "數媒系招生公告",
+      "url": "https://dmd.ttu.edu.tw/p/412-1064-3531.php"
+    },
+    {
+      "code": "ACA-14",
+      "name": "數媒系系學會公告",
+      "url": "https://dmd.ttu.edu.tw/p/412-1064-2793.php"
+    },
+    {
+      "code": "ADM-07",
+      "name": "出國交換",
+      "url": "https://oia.ttu.edu.tw/p/412-1076-2959.php?Lang=zh-tw"
+    },
+    {
+      "code": "ADM-07",
+      "name": "雙聯學位",
+      "url": "https://oia.ttu.edu.tw/p/412-1076-2961.php?Lang=zh-tw"
+    },
+    {
+      "code": "ACA-09",
+      "name": "事資系大學部修業規定",
+      "url": "https://bim.ttu.edu.tw/p/412-1077-3412.php?Lang=zh-tw"
+    },
+    {
+      "code": "ACA-09",
+      "name": "事資系大學部文件與離校流程",
+      "url": "https://bim.ttu.edu.tw/p/412-1077-3472.php?Lang=zh-tw"
+    }
+  ],
+  "info_pages": [
+    {
+      "code": "SEED-04",
+      "title": "圖書館借閱規則與賠償（借閱冊數與期限）",
+      "url": "https://library.ttu.edu.tw/p/412-1015-1604.php?Lang=zh-tw"
+    },
+    {
+      "code": "SEED-04",
+      "title": "圖書館開館時間暨閱覽須知",
+      "url": "https://library.ttu.edu.tw/p/412-1015-1603.php?Lang=zh-tw"
+    },
+    {
+      "code": "SEED-04",
+      "title": "圖書館館際圖書互借",
+      "url": "https://library.ttu.edu.tw/p/412-1015-1600.php?Lang=zh-tw"
+    },
+    {
+      "code": "SEED-12",
+      "title": "校友資訊系統：成績單及各項申請、畢業生流向調查",
+      "url": "https://ttualumni.ttu.edu.tw/"
+    },
+    {
+      "code": "SEED-08",
+      "title": "大同大學各單位業務聯絡窗口與分機",
+      "url": "https://telmail.ttu.edu.tw/"
+    },
+    {
+      "code": "ACA-09",
+      "title": "事資系大學部文件與離校流程",
+      "url": "https://bim.ttu.edu.tw/p/412-1077-3472.php?Lang=zh-tw"
+    }
+  ],
+  "unsupported": [
+    {
+      "code": "ADM-03",
+      "reason": "研發處網站以 ASP.NET 回傳（__doPostBack）開啟公告，公告沒有獨立網址，無法自動擷取；請至官網查看。"
+    },
+    {
+      "code": "ADM-01",
+      "reason": "校長室首頁沒有公告列表，只有介紹頁與影片。"
+    },
+    {
+      "code": "SEED-04",
+      "reason": "圖書館首頁沒有公告列表（只有服務連結）；借閱規則、開館時間、館際互借改由固定資訊頁擷取。"
+    },
+    {
+      "code": "ADM-05",
+      "reason": "圖資處首頁沒有公告連結（以嵌入影片為主）；圖書服務資訊改由圖書館資訊頁提供。"
+    },
+    {
+      "code": "SEED-08",
+      "reason": "分機查詢系統不是公告網站；以資訊頁收錄各單位業務聯絡窗口。"
+    },
+    {
+      "code": "SEED-12",
+      "reason": "校友資訊系統不是公告網站；以資訊頁收錄成績單申請說明。"
+    },
+    {
+      "code": "SEED-09",
+      "reason": "招生資訊網首頁為選單；招生公告由自動探索的列表頁收錄。"
+    }
+  ]
+}
