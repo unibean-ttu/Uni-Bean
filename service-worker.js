@@ -1,7 +1,13 @@
-/* Network-first: never hold on to obsolete student HTML or JavaScript. */
-const CACHE='uni-bean-v12-1-1-scheme-a';
-self.addEventListener('install',e=>{self.skipWaiting()});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('uni-bean-')&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
-self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET'||req.url.includes('/api/')||!req.url.startsWith(self.registration.scope))return;
- e.respondWith(fetch(req,{cache:'no-store'}).then(res=>{if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy))}return res}).catch(()=>caches.match(req)));
+/* 舊版（v10–v12）Service Worker 的退場檔：
+   以前造訪過舊網站的瀏覽器會更新到這個檔案，清除舊快取並解除註冊，
+   之後改由新版 sw.js 接手，避免一直看到舊畫面。 */
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.map(k => caches.delete(k)));
+    await self.registration.unregister();
+    const clients = await self.clients.matchAll({ type: "window" });
+    clients.forEach(client => client.navigate(client.url));
+  })());
 });

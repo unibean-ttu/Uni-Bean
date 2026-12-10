@@ -1,65 +1,1119 @@
 <!DOCTYPE html>
+<html lang="zh-Hant">
 
-<html lang="zh-Hant"><head>
-<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
-<meta content="#f9faf9" name="theme-color"/><meta content="Uni-Bean 豆有所應｜大同大學智慧校務問答與資訊導覽" name="description"/>
-<title>Uni-Bean 豆有所應｜智慧校務助理</title>
-<link href="./icon-192.png" rel="icon" type="image/png"/><link href="./manifest.webmanifest" rel="manifest"/>
-<link href="./css/clean-ui.css?v=10.1.0-102" rel="stylesheet"/><link href="./css/user-v10.css?v=10.1.0-102" rel="stylesheet"/>
-<script defer="" src="./config.js"></script><script src="./js/reference/main.js?v=12.1.1" type="module"></script>
-<link href="./css/navigation-v10.1.css?v=10.1.0-102" rel="stylesheet"/><link href="./css/v11-complete.css?v=11.0.0" rel="stylesheet"/><link rel="stylesheet" href="./css/experience-v11-1.css?v=11.1.0&amp;nav=11.1.1"/><link href="./css/student-experience-v11-2.css?v=11.2.0" rel="stylesheet"/><link href="./css/v12-integrated.css?v=12.0.0" rel="stylesheet"/><link href="./css/v12-scheme-a.css?v=12.1.0" rel="stylesheet"/></head><body class="clean-student">
-<a class="skip-link" href="#main-content">跳到主要內容</a>
-<div class="clean-app" id="clean-app">
-<aside aria-label="主要功能選單" class="clean-sidebar" id="clean-sidebar">
-<div class="sidebar-brand"><img alt="Uni-Bean 豆子造型介面圖示" class="v10-brandmark" src="./assets/logo-horizontal-original-v11-1.png"/><div class="v10-brandcopy"><strong>Uni-Bean 豆有所應</strong><span>你有需要，豆有回應！</span></div><button aria-label="收合側欄" class="sidebar-hide" id="sidebar-toggle" title="收合側欄" type="button">☰</button></div>
-<button class="start-chat" id="sidebar-new-chat" type="button"><span aria-hidden="true">＋</span><span class="nav-label">開始新對話</span></button>
-<nav aria-label="Uni-Bean 功能" class="sidebar-nav">
-<button class="side-link is-active" data-tab="chat" type="button"><span class="side-symbol"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chat"></use></svg></span><span class="nav-label">智慧問答</span></button>
-<button class="side-link" data-tab="directory" type="button"><span class="side-symbol"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#file"></use></svg></span><span class="nav-label">行政資訊</span></button>
-<button class="side-link" data-tab="map" type="button"><span class="side-symbol"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#map"></use></svg></span><span class="nav-label">校園導航</span></button>
-<button class="side-link" data-tab="architecture" type="button"><span class="side-symbol"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#graduation"></use></svg></span><span class="nav-label">校務資訊</span></button>
-<button class="side-link" data-tab="mine" type="button"><span class="side-symbol"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#user"></use></svg></span><span class="nav-label">我的空間</span></button>
-</nav>
-<div class="sidebar-history v101-history"><div class="sidebar-section-title">對話紀錄</div><div class="sidebar-history-list" id="sidebar-history-list"><span class="muted">尚無紀錄</span></div></div>
-<div class="sidebar-bottom"><div class="v10-sidebar-note v101-sidebar-note"><b>Uni-Bean 小提醒</b><p>重要校務規定請以官方原文為準。</p></div><a class="v10-adminlink" href="./login.html">管理者登入</a></div>
-</aside>
-<div class="sidebar-overlay" hidden="" id="sidebar-overlay"></div>
-<div class="clean-workspace">
-<header class="clean-topbar">
-<div class="topbar-left"><button aria-expanded="false" aria-label="開啟功能選單" class="topbar-menu" id="sidebar-mobile-toggle" type="button">☰</button><span class="topbar-title" id="current-page-title">校務智慧服務  ›  智慧問答</span></div>
-<div class="topbar-right"><span aria-live="polite" class="connection" id="connection"><i></i><span>正在確認連線</span></span><div class="role-picker v11-role-picker"><span id="role-visual" class="v11-role-icon" aria-hidden="true">🎓</span><button id="v11-role-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" class="v11-role-trigger">🎓 在校學生 <span aria-hidden="true">⌄</span></button><div id="v11-role-menu" class="v11-role-menu" role="listbox" aria-label="選擇資訊導覽身分" hidden></div><label class="sr-only" for="role-select">資訊導覽身分</label><select aria-label="切換資訊導覽身分" id="role-select" title="切換六大身分資訊導引"><option value="student">在校學生</option><option value="freshman">新生</option><option value="parent">家長</option><option value="alumni">畢業校友</option><option value="staff">教職員工</option><option value="visitor">訪客</option></select></div><label class="sr-only" for="v11-language">回覆語言</label><select id="v11-language" class="v11-language" title="回覆語言"><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="ja">日本語</option></select><button aria-label="顯示偏好與設定" class="topbar-settings icon-button" id="open-settings" title="顯示偏好與設定" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#settings"></use></svg></button></div>
-</header>
-<main class="clean-content" id="main-content">
-<section aria-labelledby="chat-heading" class="page-view is-active" id="page-chat">
-<div class="chat-stage">
-<div class="chat-maincol">
-<div class="chat-intro" id="chat-intro"><div class="v10-hero-copy"><h1>有問題？<br/>問 Uni-Bean！</h1><p>無論是課程、學籍、獎學金、畢業、行政流程或校園生活的各種問題，<br class="v10-only-wide"/>都可以直接詢問，我會依據校內規章與官方資訊，提供有依據的解答。</p></div><img alt="微笑豆子學士使用筆電的插畫" class="v10-hero-img" src="./assets/v10-hero-character.png"/></div>
-<div class="quick-prompts"><div class="section-line"><strong id="prompt-label">✧  在校學生常見提問</strong><button class="text-button" id="open-guide" type="button">更多提問</button></div><div class="prompt-list" id="prompt-buttons"></div></div><div aria-label="常用校務服務" class="service-shortcuts"><button class="service-shortcut" data-tab="directory" type="button"><span class="shortcut-icon"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#file"></use></svg></span><span><strong>行政服務</strong><small>各項申請流程、表單與服務說明</small></span><span class="shortcut-chev"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chev"></use></svg></span></button><button class="service-shortcut" data-tab="map" type="button"><span class="shortcut-icon"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#map"></use></svg></span><span><strong>校園導航</strong><small>教學大樓、行政單位、重要設施位置</small></span><span class="shortcut-chev"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chev"></use></svg></span></button><button class="service-shortcut" data-tab="architecture" type="button"><span class="shortcut-icon"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#megaphone"></use></svg></span><span><strong>公告與資訊</strong><small>最新公告、重要通知與校園消息</small></span><span class="shortcut-chev"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chev"></use></svg></span></button></div>
-<section aria-labelledby="assistant-heading" class="chat-panel"><p class="ub12-student-notice"><strong>🫘 豆豆能幫你做什麼？</strong> 問交通會開導航、找處室會開行政資訊、查公告或行事曆會帶你到對應功能；規章問題才會根據校務文件回答。</p><div class="chat-panel-title"><h2 class="sr-only" id="assistant-heading">Uni-Bean 校務助理</h2><button class="secondary-btn" id="new-chat" type="button">＋ 新對話</button></div>
-<div aria-live="polite" class="chat-messages" id="chat-messages" role="log"><div class="empty-chat"><span>有問題隨時可以問 Uni-Bean。</span></div></div>
-<form class="composer" id="chat-form"><label class="sr-only" for="chat-input">輸入校務問題</label><textarea id="chat-input" maxlength="500" placeholder="請輸入校務問題，例如：獎學金如何申請？" required="" rows="1"></textarea><div class="composer-footer"><div><button aria-label="附件上傳尚未開放" class="icon-button v10-attachment" disabled="" title="個人附件上傳尚未開放；系統僅檢索已匯入的校務文件" type="button"><svg aria-hidden="true" class="ui-icon"><use href="./assets/clean-icons.svg#paperclip"></use></svg></button><button class="icon-button" id="voice-input" title="語音輸入" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#mic"></use></svg></button><span class="composer-tip">Enter 傳送 · Shift + Enter 換行</span></div><button aria-label="發送提問" class="send-btn" id="send-message" type="submit"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#send"></use></svg></button></div></form>
-</section>
-<p class="disclaimer">本系統提供校務資訊查詢，正式規定請以大同大學官方最新公告為準。</p>
-</div>
-<aside aria-labelledby="evidence-heading" class="evidence-area v10-evidence-drawer"><div class="evidence-panel panel"><div class="section-line"><h2 id="evidence-heading">資料來源</h2><span class="tag" id="rag-mode">待提問</span></div><p class="evidence-intro" id="evidence-intro">提問後會顯示找到的原始文件與連結。</p><div class="source-mini"><div class="section-line"><strong>引用文件</strong><span class="muted" id="source-count">尚未搜尋</span></div><div class="source-mini-list" id="rag-sources"><p class="muted">目前還沒有檢索結果。</p></div></div>
-<details class="technical-details"><summary>查看檢索步驟</summary><div class="pipeline" id="rag-pipeline"><div data-step="search"><span>1</span><div><strong>文件檢索</strong><small>SQLite FTS5 + BM25</small></div><b>待命</b></div><div data-step="review"><span>2</span><div><strong>來源核實</strong><small>待核實與過期資料提示</small></div><b>待命</b></div><div data-step="model"><span>3</span><div><strong>Ollama + Qwen</strong><small>可選用，失敗退回檢索</small></div><b>待命</b></div><div data-step="response"><span>4</span><div><strong>回答</strong><small>引用原文</small></div><b>待命</b></div></div></details></div></aside>
-</div>
-</section>
-<section aria-labelledby="directory-heading" class="page-view" id="page-directory">
-<div class="page-head"><span class="eyebrow">情境式服務引導</span><h1 id="directory-heading">系所與行政處室</h1><p>不必知道承辦單位叫什麼，先選業務或輸入關鍵字，再前往公開官方網站核對。</p></div>
-<div class="panel directory-tools"><div class="search-field"><span aria-hidden="true">⌕</span><label class="sr-only" for="directory-search">搜尋處室</label><input id="directory-search" placeholder="搜尋：獎學金、請假、成績單、註冊…" type="search"/></div><div class="filter-row" id="directory-filters"><button class="filter active" data-filter="all">全部單位</button><button class="filter" data-filter="教務處">教務處</button><button class="filter" data-filter="學務處">學務處</button><button class="filter" data-filter="總務處">總務處</button><button class="filter" data-filter="圖書與資訊">圖書與資訊</button><button class="filter" data-filter="系所">系所</button></div></div>
-<div class="directory-grid" id="directory-results"></div><p class="tiny-note">來源資料中的樓層、分機、營業時間若未核實，暫不顯示，避免誤導。</p>
-</section>
-<section aria-labelledby="map-heading" class="page-view" id="page-map">
-<div class="page-head"><span class="eyebrow">Google Maps 路線規劃</span><h1 id="map-heading">校園地圖與導航</h1><p>輸入你現在的出發地，直接規劃前往大同大學的交通路線。</p></div>
-<div class="map-route panel"><div><h2>前往大同大學</h2><p class="muted">例如：台北車站 → 大同大學</p></div><form class="route-fields" id="route-form"><div><label for="route-origin">出發地</label><input id="route-origin" placeholder="例如：台北車站（請自行輸入出發地）" autocomplete="off" required=""/></div><div aria-hidden="true" class="route-arrow">→</div><div><label for="route-destination">目的地</label><input disabled="" id="route-destination" value="大同大學 · 臺北市中山北路三段40號"/></div><div class="route-footer"><fieldset class="travel-choice"><legend class="sr-only">交通方式</legend><label><input checked="" name="travel" type="radio" value="transit"/> 大眾運輸</label><label><input name="travel" type="radio" value="driving"/> 開車</label><label><input name="travel" type="radio" value="walking"/> 步行</label></fieldset><button class="send-btn" type="submit">開啟 Google Maps 路線 ↗</button></div></form></div>
-<div class="map-grid"><div class="panel map-frame"><div class="section-line"><h2>大同大學位置</h2><a class="text-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8" rel="noopener noreferrer" target="_blank">在 Google Maps 查看 ↗</a></div><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="大同大學在 Google Maps 上的位置"></iframe><p class="tiny-note">地圖由 Google 提供；如無法顯示，請使用上方導航按鈕。</p></div><div class="panel map-tips"><h2>在校園裡找哪裡？</h2><p>可先查詢圖書館、教務處、學務處等公開服務入口。校內個別建築座標與樓層尚待逐一核實。</p><div class="tip-actions"><button class="plain-action" data-query="大同大學圖書館的官方網址與服務資訊在哪裡？">📚 圖書館</button><button class="plain-action" data-query="大同大學教務處在哪裡查註冊相關資訊？">🏫 教務處</button><button class="plain-action" data-query="大同大學學務處的公開服務有哪些？">🧑‍🎓 學務處</button></div></div></div>
-</section>
-<section aria-labelledby="architecture-heading" class="page-view" id="page-architecture"><div class="page-head"><span class="eyebrow">依據已匯入的校務資訊</span><h1 id="architecture-heading">校務資訊與公告</h1><p>公告依目前資料庫提供；資料尚未核實時，請以各處室官方網站為準。</p></div><div aria-label="校務資訊分類" class="v101-campus-tabs" role="tablist"><button aria-selected="true" class="v101-campus-tab is-active" data-campus-tab="announcements" id="campus-tab-announcements" role="tab" type="button">最新公告</button><button aria-selected="false" class="v101-campus-tab" data-campus-tab="calendar" id="campus-tab-calendar" role="tab" type="button">已核實行事曆</button><button aria-selected="false" class="v101-campus-tab" data-campus-tab="offices" id="campus-tab-offices" role="tab" type="button">官方服務入口</button></div><div class="v101-campus-panels"><div class="panel v10-announcements-panel" data-campus-panel="announcements" id="campus-panel-announcements" role="tabpanel"><div class="section-line"><h2>最新公告</h2><button class="text-button" id="refresh-campus-announcements" type="button">重新整理 ↻</button></div><div class="v10-announcement-list" id="v10-announcement-list"><p class="muted">正在向後端讀取公告…</p></div></div><section class="panel v101-campus-panel" data-campus-panel="calendar" hidden="" id="campus-panel-calendar" role="tabpanel"><div class="section-line"><h2>已核實校務行事曆</h2><button class="text-button" id="refresh-campus-calendar" type="button">重新整理 ↻</button></div><p class="muted">只會顯示附官方來源、且經人工核實的校務日期；不會自行推測截止期限。</p><div class="v101-calendar-list" id="v101-calendar-list">正在讀取已核實日程…</div></section><section class="panel v101-campus-panel" data-campus-panel="offices" hidden="" id="campus-panel-offices" role="tabpanel"><h2>官方服務入口</h2><p>查詢辦理窗口、公告及相關規章；不在此頁顯示尚未核實的學年度期限。</p><div class="v101-quick-services"><button class="v101-service-link" data-tab="directory" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#file"></use></svg><span><strong>查詢行政處室</strong><small>找承辦單位及官方網站</small></span></button><button class="v101-service-link" data-tab="chat" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chat"></use></svg><span><strong>校務智慧問答</strong><small>以白話了解正式文件</small></span></button><button class="v101-service-link" data-tab="map" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#map"></use></svg><span><strong>前往大同大學</strong><small>由出發地規劃路線</small></span></button></div></section></div><div class="architecture-grid"><article class="panel"><h2>行政處室與辦理流程</h2><p>不知道要找哪個處室？可使用「行政資訊」搜尋相關單位及官方連結。</p><button class="secondary-btn" data-tab="directory" type="button">查看行政資訊</button></article><article class="panel"><h2>查詢校務規章</h2><p>Uni-Bean 會先檢索已建立索引的文件，資料不足時提示你參考官方原文。</p><button class="secondary-btn" data-tab="chat" type="button">開始提問</button></article></div><details class="panel v10-system-details"><summary>了解 Uni-Bean 系統架構（專題展示）</summary><p>前端：HTML、CSS、JavaScript、RWD／PWA；後端：Python FastAPI；檢索：SQLite FTS5／BM25；可選 Ollama＋Qwen，搭配獨立 Python 智慧爬蟲。</p></details></section>
-<section aria-labelledby="mine-heading" class="page-view" id="page-mine"><div class="page-head"><span class="eyebrow">僅限本裝置的個人空間</span><h1 id="mine-heading">我的空間</h1><p>查詢紀錄與收藏儲存在目前瀏覽器，不需要學生帳號，也不會跨裝置同步。</p></div><div class="mine-grid"><div class="panel"><div class="section-line"><h2>最近提問</h2><div><button class="text-button" id="export-history">匯出 TXT</button><button class="text-button danger-link" id="clear-history">清除</button></div></div><div class="record-list" id="history-list"></div></div><div class="panel"><h2>我的收藏</h2><div class="record-list" id="favorite-list"></div></div></div><section class="panel v101-mine-services"><h2>我的常用服務</h2><p class="muted">常用服務隨時從這裡開啟；不需要註冊或登入學生帳號。</p><div class="v101-quick-services"><button class="v101-service-link" data-tab="chat" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chat"></use></svg><span>校務問答</span></button><button class="v101-service-link" data-tab="architecture" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#calendar"></use></svg><span>最新公告與行事曆</span></button><button class="v101-service-link" data-tab="directory" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#file"></use></svg><span>行政處室</span></button><button class="v101-service-link" data-tab="map" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#map"></use></svg><span>校園導航</span></button></div></section><div class="panel privacy-panel"><h2>身分設定與隱私</h2><p>目前導覽身分：<strong id="mine-role">在校學生</strong>。如需切換，使用頁面右上角的身分下拉選單即可。這不是學生登入，也不會連接校務帳號。請勿在對話中輸入學號、密碼或身分證字號。</p><button class="secondary-btn" id="mine-open-settings" type="button">調整文字大小與偏好</button></div></section>
-</main>
-<nav aria-label="手機主要功能" class="bottom-nav"><button class="is-active" data-tab="chat" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#chat"></use></svg><span>問答</span></button><button data-tab="architecture" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#calendar"></use></svg><span>校務</span></button><button data-tab="map" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#map"></use></svg><span>導航</span></button><button id="open-more" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#menu"></use></svg><span>更多</span></button></nav></div></div>
-<dialog aria-labelledby="guide-title" class="ub-dialog" id="guide-dialog"><div class="dialog-head compact"><button aria-label="關閉" class="icon-button close-dialog" id="close-guide" type="button">×</button><h2 id="guide-title">你現在想處理什麼事？</h2><p>選擇主題，我們會把問題帶入校務問答。</p></div><div class="guide-grid" id="guide-grid"></div></dialog>
-<dialog class="ub-dialog v11-source-dialog" id="v11-detail-dialog" aria-labelledby="v11-detail-title"><div class="v11-dialog-head"><h2 id="v11-detail-title">資訊詳情與相關規章</h2><button type="button" id="v11-close-detail" class="icon-button" aria-label="關閉資訊詳情">×</button></div><div id="v11-detail-body" class="v11-detail-body"></div></dialog>
-<dialog id="report-feedback-dialog" class="ub-dialog ub-report-dialog" aria-labelledby="report-feedback-title"><form id="report-feedback-form" method="dialog"><div class="ub-report-head"><h2 id="report-feedback-title">回報回答問題</h2><button type="button" id="report-feedback-close" aria-label="關閉回報表單">×</button></div><p class="muted">幫我們改善校務問答品質；只有你同意才會附上本次問題和引用來源。</p><label for="report-feedback-reason">問題類型</label><select id="report-feedback-reason" required><option value="outdated">資訊過期</option><option value="incorrect">內容或日期不正確</option><option value="missing_source">缺少原始來源</option><option value="unclear">說明不容易理解</option><option value="other">其他</option></select><label for="report-feedback-comment">希望改善的地方（選填）</label><textarea id="report-feedback-comment" rows="4" maxlength="300" placeholder="例如：附件連結無法開啟、找不到申請表…"></textarea><label class="ub-report-consent"><input type="checkbox" id="report-feedback-share"/> 我同意附上這次的問題、回答摘要與來源網址供管理員查核</label><p class="muted">不會附上身分證、學號或完整聊天紀錄，請不要輸入私人資訊。</p><div class="ub-report-actions"><button type="button" id="report-feedback-cancel">取消</button><button type="submit" class="ub-primary">送出回饋</button></div></form></dialog><div aria-live="polite" class="toast" hidden="" id="toast" role="status"></div>
-<dialog aria-labelledby="settings-title" class="ub-dialog v101-sheet" id="settings-dialog"><div class="v101-dialog-inner"><div class="v101-dialog-head"><h2 id="settings-title">設定與閱讀偏好</h2><button aria-label="關閉設定" class="icon-button" id="close-settings" type="button">×</button></div><div class="v101-preference-row"><label for="font-size-select">文字大小</label><select id="font-size-select"><option value="normal">標準</option><option value="large">較大</option><option value="xl">最大</option></select></div><div class="v101-preference-row"><label for="speech-rate-select">回答朗讀速度</label><select id="speech-rate-select"><option value="0.85">慢速</option><option value="1">一般</option><option value="1.15">快速</option></select></div><p class="muted">朗讀只會在你點選回答下方的「朗讀」後開始；語音支援依瀏覽器而異。</p><a class="v101-subtle-admin" href="./login.html">管理員／開發者登入 ↗</a></div></dialog><dialog aria-labelledby="more-title" class="ub-dialog v101-sheet v101-more-sheet" id="more-dialog"><div class="v101-dialog-inner"><div class="v101-dialog-head"><h2 id="more-title">更多功能</h2><button aria-label="關閉更多選單" class="icon-button" id="close-more" type="button">×</button></div><button class="v101-more-item" data-tab="directory" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#file"></use></svg><span>行政資訊</span></button><button class="v101-more-item" data-tab="mine" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#user"></use></svg><span>我的空間（紀錄／收藏）</span></button><button class="v101-more-item" data-tab="architecture" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#calendar"></use></svg><span>最新公告與行事曆</span></button><button class="v101-more-item" id="more-open-settings" type="button"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#settings"></use></svg>顯示設定</button><a class="v101-more-item" href="./login.html"><svg aria-hidden="true" class="ui-icon" focusable="false"><use href="./assets/clean-icons.svg#logout"></use></svg><span>管理者登入</span></a></div></dialog><script src="./js/reference/experience-v10.1.js?v=10.1.0-102" type="module"></script><script type="module" src="./js/reference/experience-v11.js?v=11.2.0"></script><script type="module" src="./js/reference/locale-v11-1.js?v=11.2.0"></script><script type="module" src="./js/reference/calendar-v11-1.js?v=11.2.0"></script><script type="module" src="./js/reference/feedback-v11-1.js?v=11.2.0"></script></body></html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#153f30">
+  <title>Uni-Bean 豆有所應｜智慧校務資訊平台</title>
+  <link rel="icon" href="images/logo-mascot-trim.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Uni-Bean">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="風格優化.css">
+  <script src="config.js"></script>
+  <script src="校務單位清單.js"></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 共用線條圖示，並非品牌 Logo -->
+  <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="m3 10 9-7 9 7v10H3zM9 21v-7h6v7" />
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M20 11a8 8 0 0 1-8 8c-1.6 0-3-.4-4.1-1.1L3 20l2.1-4A8 8 0 1 1 20 11Z" />
+      <path d="M8 11h.01M12 11h.01M16 11h.01" />
+    </symbol>
+    <symbol id="i-building" viewBox="0 0 24 24">
+      <path d="M4 21V5l8-3 8 3v16M2 21h20M8 8h2m4 0h2M8 12h2m4 0h2M8 16h2m4 0h2M10 21v-4h4v4" />
+    </symbol>
+    <symbol id="i-map" viewBox="0 0 24 24">
+      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2" />
+    </symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24">
+      <path d="M6 3h12v18l-6-4-6 4z" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l4 2" />
+    </symbol>
+    <symbol id="i-feedback" viewBox="0 0 24 24">
+      <path d="M4 4h16v12H8l-4 4V4Z" />
+      <path d="m9 10 2 2 4-4" />
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 11v5M12 8h.01" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16" />
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 0 0-12 0c0 6-3 8-3 10h18c0-2-3-4-3-10M10 21h4" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="4" />
+      <path d="M4 21c0-5 3-8 8-8s8 3 8 8" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m16 16 5 5" />
+    </symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5-10-5ZM6 11v5c4 3 8 3 12 0v-5M22 9v7" />
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M7 2v6m10-6v6M3 10h18" />
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24">
+      <path d="M6 2h9l5 5v15H6zM15 2v6h5M9 13h8M9 17h8" />
+    </symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="6" rx="8" ry="3" />
+      <path d="M4 6v5c0 3 16 3 16 0V6M4 11v5c0 3 16 3 16 0v-5M4 16v3c0 3 16 3 16 0v-3" />
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1" />
+      <rect x="14" y="3" width="7" height="7" rx="1" />
+      <rect x="3" y="14" width="7" height="7" rx="1" />
+      <rect x="14" y="14" width="7" height="7" rx="1" />
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="m22 2-8 20-4-8-8-4 20-8ZM10 14l12-12" />
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 4v16M4 12h16" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M5 5l14 14M19 5 5 19" />
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24">
+      <path d="M3 6h18M8 6V4h8v2M5 6l1 15h12l1-15M10 10v7m4-7v7" />
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24">
+      <path d="M12 21c-3-2-6-2-10-1V4c4-1 7-1 10 1 3-2 6-2 10-1v16c-4-1-7-1-10 1ZM12 5v16" />
+    </symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24">
+      <path d="M4 9h4l5-4v14l-5-4H4V9ZM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2" />
+      <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+    </symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24">
+      <path d="M3 11v4h4l3 5h3l-3-6 10-5V4L10 9H5a2 2 0 0 0-2 2Z" />
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24">
+      <path d="M12 22c5 0 8-4 8-9 0-4-2-6-5-9 .5 4-2 5-3 7-1-2-2-4-3-5-1 4-5 6-5 10 0 4 3 6 8 6Z" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12 5 5L20 6" />
+    </symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24">
+      <path d="m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3L12 2Z" />
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m9 5 7 7-7 7" />
+    </symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24">
+      <rect x="9" y="2.5" width="6" height="11.5" rx="3" />
+      <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" />
+    </symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24">
+      <circle cx="13" cy="4.5" r="1.8" />
+      <path d="m10 21 2.2-6.2L10 12l1-4.5 3.2 2.4 2.8.6M12.2 14.8 15 17l1 4M11 7.5 8 9l-1.2 3.4" />
+    </symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24">
+      <circle cx="6" cy="16" r="3.6" /><circle cx="18" cy="16" r="3.6" />
+      <path d="M6 16 9.5 9h6L18 16M9.5 9 12 16h1.5L15.5 9M8.5 6.5h3" />
+    </symbol>
+    <symbol id="i-car" viewBox="0 0 24 24">
+      <path d="M4 16.5V12l2-5h12l2 5v4.5zM4 12h16M7 19v-2.5M17 19v-2.5" />
+      <circle cx="7.5" cy="14.3" r=".8" /><circle cx="16.5" cy="14.3" r=".8" />
+    </symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24">
+      <rect x="5" y="3" width="14" height="14" rx="2.5" />
+      <path d="M5 10h14M8 17v3M16 17v3M8.5 13.8h.01M15.5 13.8h.01" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5z" />
+      <path d="m8 12 3 3 5-6" />
+    </symbol>
+  </svg>
+
+  <div class="app">
+
+    <!-- 左側森林綠導覽 -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="side-brand">
+        <div class="side-brand-row">
+          <span class="brand-wordmark-crop">
+            <img src="images/logo-wordmark-trim.png" alt="Uni-Bean 豆有所應">
+          </span>
+        </div>
+        <small>大同大學智慧校務資訊平台</small>
+      </div>
+
+      <nav class="side-menu" aria-label="主要導覽">
+        <button data-page="home" class="nav-link active">
+          <svg class="ico">
+            <use href="#i-home" />
+          </svg>
+          首頁
+        </button>
+        <button data-page="chat" class="nav-link">
+          <svg class="ico">
+            <use href="#i-chat" />
+          </svg>
+          AI 校務問答
+        </button>
+        <button data-page="offices" class="nav-link">
+          <svg class="ico">
+            <use href="#i-building" />
+          </svg>
+          行政資訊
+        </button>
+        <button data-page="map" class="nav-link">
+          <svg class="ico">
+            <use href="#i-map" />
+          </svg>
+          校園導航
+        </button>
+
+        <div class="nav-rule"></div>
+
+        <button data-page="space" class="nav-link">
+          <svg class="ico">
+            <use href="#i-bookmark" />
+          </svg>
+          我的空間
+        </button>
+        <button data-page="history" class="nav-link">
+          <svg class="ico">
+            <use href="#i-clock" />
+          </svg>
+          聊天紀錄
+        </button>
+        <button data-page="feedback" class="nav-link">
+          <svg class="ico">
+            <use href="#i-feedback" />
+          </svg>
+          我的回饋
+        </button>
+
+        <div class="nav-rule"></div>
+
+        <button data-page="preferences" class="nav-link">
+          <svg class="ico">
+            <use href="#i-user" />
+          </svg>
+          偏好設定
+        </button>
+        <button data-page="about" class="nav-link">
+          <svg class="ico">
+            <use href="#i-info" />
+          </svg>
+          關於 Uni-Bean
+        </button>
+      </nav>
+
+      <div class="side-footer" aria-hidden="true">
+        <svg viewBox="0 0 250 130" class="side-campus">
+          <g fill="none" stroke="#a8dcc0" stroke-width="2">
+            <path
+              d="M0 126h250M35 126V63h90v63m-81-63V43h72v20m-44-20V26h16v17m-12-17V14m34 112V88H51v38M159 126V83h56v43M170 83V68h34v15M181 126v-26h15v26M5 126V93M237 126V94" />
+            <circle cx="80" cy="57" r="10" />
+            <path d="M80 50v7l4 3M50 77h14v15H50zM96 77h14v15H96zM20 104c-23-22 21-43 24-10m168 10c5-31 33-25 24-6" />
+          </g>
+        </svg>
+        <span>你有需要，豆有回應！</span>
+        <small>v1.0 · 校務資訊平台</small>
+      </div>
+
+    </aside>
+
+    <div id="sidebarShade" class="sidebar-shade" hidden></div>
+
+    <div class="workspace">
+
+      <!-- 頂部品牌與身份 -->
+      <header class="topbar">
+
+        <div class="topbar-brand">
+          <button id="menuToggle" class="icon-btn mobile-only" aria-label="開啟選單">
+            <svg class="ico">
+              <use href="#i-menu" />
+            </svg>
+          </button>
+
+          <span class="header-avatar-crop">
+            <img src="images/logo-mascot-trim.png" alt="Uni-Bean 吉祥物">
+          </span>
+
+          <span class="header-name">
+            <b class="brand-title">Uni-Bean 豆有所應</b>
+            <small class="brand-sub">大同大學智慧校務資訊平台</small>
+            <b class="page-title" id="headerPageTitle">首頁</b>
+            <small class="page-sub" id="headerPageSub">選擇身分，或直接輸入你的校務問題</small>
+          </span>
+        </div>
+
+        <div class="header-controls">
+          <span class="demo-pill" id="liveBadge">正在連線校網…</span>
+
+          <button class="icon-btn notify" id="notify" aria-label="查看校網公告" aria-expanded="false" aria-controls="notificationPanel">
+            <svg class="ico">
+              <use href="#i-bell" />
+            </svg>
+          </button>
+
+          <label class="role-picker">
+            <svg class="ico">
+              <use href="#i-user" />
+            </svg>
+            <select id="roleSelect" aria-label="查詢身分">
+              <option value="student">在校學生</option>
+              <option value="new">新生</option>
+              <option value="alumni">畢業校友</option>
+              <option value="teacher">教職員</option>
+              <option value="parent">家長</option>
+              <option value="visitor">訪客</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <div id="notificationPanel" class="notification-panel" hidden>
+        <div class="notice-pop-title"><strong>校網最新公告</strong><button id="closeNotifications" type="button" class="notice-close" aria-label="關閉公告通知">×</button></div>
+        <div id="notificationItems" class="notice-pop-list" aria-live="polite">尚未取得公告資料</div>
+        <a href="https://www.ttu.edu.tw/" target="_blank" rel="noopener noreferrer" class="notice-pop-foot">開啟大同大學官方網站 ↗</a>
+      </div>
+      <main class="main" id="main">
+
+        <!-- 首頁 -->
+        <section class="page active" id="page-home">
+
+          <div class="home-grid">
+
+            <!-- 校園插畫與搜尋區 -->
+            <section class="hero">
+
+              <svg class="landscape" viewBox="0 0 1000 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+                <defs>
+                  <linearGradient id="sky" x2="0" y2="1">
+                    <stop stop-color="#e8fcfb" />
+                    <stop offset="1" stop-color="#c7ecdc" />
+                  </linearGradient>
+                </defs>
+
+                <rect width="1000" height="230" fill="url(#sky)" />
+
+                <g fill="#fff" opacity=".9">
+                  <path d="M460 44q10-26 33-11 17-23 41 0 24-8 30 15zM720 27q13-21 28-9 19-22 36 2 18-5 23 14z" />
+                </g>
+
+                <path d="M0 157Q110 112 230 147T500 140T760 151T1000 138V230H0" fill="#c4e9cc" />
+                <path d="M0 186Q150 151 320 185T630 183T1000 162V230H0" fill="#a2d8a9" />
+
+                <g transform="translate(665 23)">
+                  <path d="M0 163V49h220v114z" fill="#ffefcd" stroke="#8eb3a3" stroke-width="3" />
+                  <path d="M-14 49L110 0 234 49Z" fill="#afc7ac" stroke="#7c9f8d" stroke-width="4" />
+                  <path d="M91 163V105h39v58" fill="#b3d9d6" stroke="#91ad99" stroke-width="3" />
+                  <circle cx="110" cy="52" r="18" fill="#fffaf0" stroke="#77978d" stroke-width="3" />
+                  <path d="M110 41v12l8 7" fill="none" stroke="#4a8267" stroke-width="3" />
+                  <g fill="#b5ded7" stroke="#91ad99" stroke-width="2">
+                    <rect x="24" y="80" width="27" height="35" />
+                    <rect x="60" y="80" width="22" height="35" />
+                    <rect x="147" y="80" width="22" height="35" />
+                    <rect x="178" y="80" width="24" height="35" />
+                  </g>
+                </g>
+
+                <g fill="#8acb93">
+                  <circle cx="607" cy="142" r="40" />
+                  <circle cx="581" cy="163" r="32" />
+                  <circle cx="632" cy="173" r="28" />
+                  <circle cx="915" cy="110" r="46" />
+                  <circle cx="951" cy="153" r="49" />
+                  <circle cx="18" cy="157" r="50" />
+                </g>
+
+                <g fill="#6eb883">
+                  <circle cx="595" cy="170" r="28" />
+                  <circle cx="929" cy="166" r="33" />
+                  <circle cx="70" cy="173" r="38" />
+                </g>
+
+                <path d="M0 212Q125 188 254 215T550 210T1000 203V230H0" fill="#89ca92" />
+              </svg>
+
+              <div class="hero-copy">
+                <span>歡迎使用 Uni-Bean 豆有所應</span>
+                <h1>今天想查詢什麼<wbr>校務資訊？</h1>
+                <p>
+                  你有需要，豆有回應！
+                  整合校務資訊與 AI 智慧問答。
+                </p>
+
+                <form id="heroForm" class="hero-search">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+
+                  <input id="heroInput" required placeholder="輸入你的校務問題…" aria-label="輸入校務問題">
+
+                  <button type="button" class="mic-btn" id="heroMic" data-mic-target="heroInput"
+                    aria-label="語音輸入（台灣華語）" aria-pressed="false" title="語音輸入（台灣華語）">
+                    <svg class="ico"><use href="#i-mic" /></svg>
+                  </button>
+
+                  <button type="submit">
+                    <svg class="ico">
+                      <use href="#i-send" />
+                    </svg>
+                    <span>搜尋</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="hero-character">
+                <img src="images/logo-mascot-trim.png" alt="Uni-Bean 吉祥物">
+              </div>
+            </section>
+
+            <!-- 依身分推薦問題（右上角身分下拉切換） -->
+            <section class="tile role-tile" aria-labelledby="roleRecommendTitle">
+              <div class="role-tile-head">
+                <h2 id="roleRecommendTitle">
+                  <svg class="ico"><use href="#i-user" /></svg>
+                  依身分推薦問題
+                </h2>
+                <span class="role-tile-hint" id="roleHint"></span>
+              </div>
+              <div class="role-recommend-list" id="roleRecommendList" aria-live="polite"></div>
+              <button type="button" class="role-free-ask" id="roleFreeAsk">以上皆非，我想自行提問 →</button>
+            </section>
+
+            <!-- 常用服務 -->
+            <section class="tile services-tile">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-grid" />
+                  </svg>
+                  常用校務服務
+                </h2>
+                <button class="text-btn" data-page="offices">
+                  查看更多服務 ›
+                </button>
+              </div>
+
+              <div class="services-grid">
+                <button class="service" data-ask="畢業學分與畢業門檻怎麼查？">
+                  <svg class="ico">
+                    <use href="#i-grad" />
+                  </svg>
+                  <span>
+                    <b>畢業與學分</b>
+                    <small>畢業門檻、學分規定</small>
+                  </span>
+                  <svg class="ico arrow">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>
+
+                <button class="service" data-ask="選課時間與加退選流程怎麼查？">
+                  <svg class="ico">
+                    <use href="#i-calendar" />
+                  </svg>
+                  <span>
+                    <b>課程與選課</b>
+                    <small>選課時程、課程資訊</small>
+                  </span>
+                  <svg class="ico arrow">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>
+
+                <button class="service" data-ask="成績單或在學證明要怎麼申請？">
+                  <svg class="ico">
+                    <use href="#i-file" />
+                  </svg>
+                  <span>
+                    <b>證明文件</b>
+                    <small>成績單、在學證明</small>
+                  </span>
+                  <svg class="ico arrow">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>
+
+                <button class="service" data-ask="獎助學金的申請方式有哪些？">
+                  <svg class="ico">
+                    <use href="#i-coins" />
+                  </svg>
+                  <span>
+                    <b>獎助學金</b>
+                    <small>申請資格、補助資訊</small>
+                  </span>
+                  <svg class="ico arrow">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+
+            <!-- 公告 -->
+            <section class="tile notices-tile">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-speaker" />
+                  </svg>
+                  校網公開公告
+                </h2>
+                <a class="text-btn" href="https://www.ttu.edu.tw/" target="_blank" rel="noopener noreferrer">
+                  校方官網 ›
+                </a>
+              </div>
+
+              <div class="notice-list" id="officialNotices" aria-live="polite">
+                <div class="empty">正在讀取大同大學官方公開公告…</div>
+              </div>
+            </section>
+
+            <!-- 校園動態 -->
+            <section class="tile news-tile">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-map" />
+                  </svg>
+                  常用官方入口
+                </h2>
+              </div>
+
+              <div class="news-art" role="img" aria-label="校園插畫示意">
+                <svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice">
+                  <rect width="320" height="160" fill="#daf4ed" />
+                  <path d="M0 116Q66 65 137 121T320 113V160H0" fill="#a6d5ad" />
+                  <rect x="93" y="49" width="145" height="100" fill="#f6e7ce" stroke="#8eb1a0" stroke-width="4" />
+                  <path d="M84 49 165 13l82 36Z" fill="#bbc8b7" />
+                  <rect x="137" y="106" width="36" height="43" fill="#91c6b4" />
+                  <g fill="#addcda">
+                    <rect x="107" y="66" width="21" height="25" />
+                    <rect x="149" y="66" width="21" height="25" />
+                    <rect x="191" y="66" width="21" height="25" />
+                  </g>
+                  <circle cx="166" cy="41" r="10" fill="#fff" stroke="#8eb1a0" />
+                  <g fill="#68b482">
+                    <circle cx="48" cy="92" r="34" />
+                    <circle cx="268" cy="100" r="41" />
+                  </g>
+                  <path d="M0 155Q85 129 158 157T320 147V160H0" fill="#76c188" />
+                </svg>
+                <span>校園資訊入口</span>
+              </div>
+
+              <ul class="quick-links">
+                <li><a href="https://www.ttu.edu.tw/" target="_blank" rel="noopener noreferrer"><b>大同大學官網</b><small>最新消息與校園動態</small><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://reg.ttu.edu.tw/" target="_blank" rel="noopener noreferrer"><b>註冊課務組</b><small>註冊、學籍、證明文件</small><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://curri.ttu.edu.tw/" target="_blank" rel="noopener noreferrer"><b>課務組</b><small>選課與加退選</small><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://olis.ttu.edu.tw/" target="_blank" rel="noopener noreferrer"><b>圖書資訊處</b><small>圖書館與資訊服務</small><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://dorm.ttu.edu.tw/" target="_blank" rel="noopener noreferrer"><b>學生宿舍</b><small>住宿申請與公告</small><span aria-hidden="true">↗</span></a></li>
+              </ul>
+            </section>
+
+            <!-- 熱門問題 -->
+            <section class="tile faq-tile">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-flame" />
+                  </svg>
+                  熱門問題
+                </h2>
+                <button class="text-btn" data-page="chat">
+                  查看更多 ›
+                </button>
+              </div>
+
+              <div class="faq-list">
+                <button data-ask="成績單要怎麼申請？">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+                  成績單要怎麼申請？
+                  <span>›</span>
+                </button>
+                <button data-ask="畢業需要修滿多少學分？">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+                  畢業需要修滿多少學分？
+                  <span>›</span>
+                </button>
+                <button data-ask="選課時間與流程有哪些？">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+                  選課時間與流程有哪些？
+                  <span>›</span>
+                </button>
+                <button data-ask="獎助學金如何申請？">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+                  獎助學金如何申請？
+                  <span>›</span>
+                </button>
+                <button data-ask="我從資工系轉入事資系，115學年度有哪些規定？">
+                  <svg class="ico"><use href="#i-search" /></svg>
+                  我從資工系轉入事資系，要怎麼申請？
+                  <span>›</span>
+                </button>
+                <button data-ask="115學年度轉入資訊工程學系需要什麼條件？">
+                  <svg class="ico"><use href="#i-search" /></svg>
+                  115 學年度資訊工程系轉系條件
+                  <span>›</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- 行事曆 -->
+            <section class="tile events-tile">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-calendar" />
+                  </svg>
+                  月曆與教務資訊
+                </h2>
+                <a class="text-btn" href="https://reg.ttu.edu.tw/p/405-1032-42221,c910.php" target="_blank" rel="noopener noreferrer">官方行事曆 ›</a>
+              </div>
+
+              <div class="event-actions">
+                <button id="prevMonth" aria-label="上個月">‹</button>
+                <b id="monthLabel"></b>
+                <button id="nextMonth" aria-label="下個月">›</button>
+              </div>
+
+              <div class="month-grid" id="monthGrid"></div>
+
+              <div class="event-list" id="calendarEvents" aria-live="polite">
+                <span class="event-dot"></span>
+                正在載入學年度行事曆…
+              </div>
+            </section>
+
+            <!-- 資訊狀態 -->
+            <section class="tile campus-info">
+              <div class="tile-heading">
+                <h2>
+                  <svg class="ico">
+                    <use href="#i-info" />
+                  </svg>
+                  校園資訊
+                </h2>
+              </div>
+
+              <div class="campus-status">
+                <b>資料狀態</b>
+                <span id="campusDataState">尚待校網同步</span>
+              </div>
+              <div class="campus-status">
+                <b>公告來源</b>
+                <span id="campusNoticeState">正在檢查</span>
+              </div>
+              <div class="campus-status">
+                <b>AI 問答</b>
+                <span id="campusAiState">官方檢索模式</span>
+              </div>
+
+              <p class="subtle">
+                公告以校網公開頁面為來源；請開啟原始網址核對。<button type="button" class="text-btn" id="refreshOfficial">更新公開公告</button>
+              </p>
+            </section>
+
+          </div>
+        </section>
+
+        <!-- 三欄式 AI 問答 -->
+        <section class="page chat-page" id="page-chat">
+
+          <div class="chat-layout" id="chatLayout">
+
+            <aside class="history-panel">
+              <div class="history-top">
+                <div class="tile-heading">
+                  <h2>對話紀錄</h2>
+                </div>
+
+                <button id="newChat" class="new-chat">
+                  <svg class="ico">
+                    <use href="#i-plus" />
+                  </svg>
+                  新對話
+                </button>
+
+                <label class="history-search">
+                  <svg class="ico">
+                    <use href="#i-search" />
+                  </svg>
+                  <input id="historySearch" placeholder="搜尋聊天紀錄…">
+                </label>
+              </div>
+
+              <div class="history-list" id="historyList"></div>
+
+              <small class="history-foot">
+                對話保存在此瀏覽器中
+              </small>
+            </aside>
+
+            <div class="chat-center">
+
+              <div class="chat-toolbar">
+                <div class="chat-title">
+                  <button class="icon-btn mobile-only" id="historyToggle" aria-label="開啟聊天紀錄" title="顯示聊天紀錄">
+                    <svg class="ico">
+                      <use href="#i-clock" />
+                    </svg>
+                  </button>
+                  <svg class="ico">
+                    <use href="#i-sparkles" />
+                  </svg>
+                  <b>AI 校務問答</b>
+                  <span class="tiny-pill" id="chatMode">官方檢索模式</span>
+                </div>
+
+                <div class="toolbar-controls">
+                  <button id="toggleSources" class="icon-btn" title="顯示或隱藏官方來源" aria-label="顯示或隱藏官方來源" aria-controls="sourcePanel" aria-expanded="false">
+                    <svg class="ico">
+                      <use href="#i-book" />
+                    </svg>
+                  </button>
+
+                  <span class="toolbar-divider" aria-hidden="true"></span>
+                  <button id="clearChat" class="icon-btn danger-btn" title="清除目前對話" aria-label="清除目前對話">
+                    <svg class="ico">
+                      <use href="#i-trash" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="chat-feed" id="chatFeed" role="log" aria-live="polite"></div>
+
+              <form id="chatForm" class="chat-compose">
+                <div class="composer">
+                  <textarea id="chatInput" rows="1" maxlength="1000" placeholder="繼續輸入你的問題…"
+                    aria-label="輸入問題"></textarea>
+
+                  <button type="button" class="mic-btn" id="chatMic" data-mic-target="chatInput"
+                    aria-label="語音輸入（台灣華語）" aria-pressed="false" title="語音輸入（台灣華語）">
+                    <svg class="ico"><use href="#i-mic" /></svg>
+                  </button>
+
+                  <button type="submit" aria-label="傳送問題">
+                    <svg class="ico">
+                      <use href="#i-send" />
+                    </svg>
+                  </button>
+                </div>
+
+                <small>
+                  依校方公開網站檢索，結果附原始來源；無證據時不猜測。個人資訊須使用正式授權系統。
+                </small>
+              </form>
+            </div>
+
+            <div id="sourceShade" class="source-shade" hidden></div>
+
+            <aside class="source-panel" id="sourcePanel">
+              <div class="source-handle"></div>
+
+              <div class="source-header">
+                <b>
+                  <svg class="ico">
+                    <use href="#i-book" />
+                  </svg>
+                  官方引用來源
+                </b>
+
+                <button class="icon-btn" id="closeSources" title="關閉官方來源" aria-label="關閉官方來源">
+                  <svg class="ico">
+                    <use href="#i-close" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="source-content" id="sourceContent">
+                <p class="source-note">送出問題後，這裡會顯示對應的官方公開網址、單位與網頁摘錄。</p>
+              </div>
+            </aside>
+
+          </div>
+        </section>
+
+        <!-- 行政資訊 -->
+        <section class="page extras-page" id="page-offices">
+          <div class="extras-header">
+            <h1>行政資訊</h1>
+            <p>
+              收錄行政單位 17 筆、學術單位 20 筆、學生服務 13 筆。名錄為歷史整理、尚未逐站重新驗證，官網入口也不代表已擷取全文；請以各單位官網為準。
+            </p>
+          </div>
+
+          <label class="search-field">
+            <svg class="ico">
+              <use href="#i-search" />
+            </svg>
+            <input id="officeSearch" placeholder="搜尋單位與業務…">
+          </label>
+
+          <div class="filters">
+            <button data-filter="all" class="active">全部</button>
+            <button data-filter="admin">行政處室</button>
+            <button data-filter="academic">系所與學院</button>
+            <button data-filter="student_service">學生服務</button>
+          </div>
+
+          <div id="officeGrid" class="office-grid"></div>
+        </section>
+
+        <!-- 前往大同大學：不提供校內建築搜尋 -->
+        <section class="page extras-page route-page" id="page-map">
+          <div class="route-heading">
+            <div><span class="route-eyebrow">CAMPUS NAVIGATION · 校園導航</span>
+              <h1>前往大同大學，從這裡開始。</h1>
+              <p>輸入出發地，Google Maps 就會為你規劃路線。簡單、直覺，不必查找校內建築。</p>
+            </div>
+            <span class="route-heading-chip"><svg class="ico"><use href="#i-map"/></svg> 臺北市中山區</span>
+          </div>
+
+          <div class="route-banner">
+            <div class="route-banner-copy">
+              <span class="route-banner-label">UNI-BEAN TRAVEL GUIDE</span>
+              <h2>校園的路，豆豆陪你找到。</h2>
+              <p>選擇出發地，一鍵交給 Google Maps；步行、開車或大眾運輸都可以自行切換。</p>
+            </div>
+            <img src="images/logo-mascot-trim.png" alt="Uni-Bean 豆豆與校園助理" class="route-banner-mascot">
+            <span class="route-banner-circle" aria-hidden="true"></span>
+          </div>
+
+          <div class="route-cards">
+            <article class="route-card route-form-card">
+              <div class="route-card-top"><span class="route-step">01</span><div><span class="route-card-kicker">YOUR JOURNEY</span><h2>設定你的出發地</h2></div></div>
+              <p class="route-card-desc">請輸入捷運站、車站或地址作為出發地；Uni-Bean 不會自動讀取你的位置。</p>
+              <div class="route-fields">
+                <label for="mapOrigin">從哪裡出發？</label>
+                <div class="route-input-wrap"><span class="route-input-dot" aria-hidden="true"></span>
+                  <input id="mapOrigin" class="route-origin-input" type="text" autocomplete="street-address" placeholder="例如：台北車站、住家地址…" aria-describedby="mapOriginHint"></div>
+                <small class="route-origin-hint" id="mapOriginHint" hidden>請先輸入出發地，再開啟 Google Maps。</small>
+                <div class="route-origin-row"><span>快速填入</span><div class="route-samples">
+                  <button type="button" data-map-origin="台北車站">台北車站</button>
+                  <button type="button" data-map-origin="台北轉運站">台北轉運站</button>
+                  <button type="button" data-map-origin="">清空</button>
+                </div></div>
+              </div>
+              <div class="route-direction-separator"><span class="route-direction-icon">↓</span><span>目的地已設定</span></div>
+              <div class="route-destination-mini"><svg class="ico"><use href="#i-map"/></svg><div><strong>大同大學</strong><small>臺北市中山區中山北路三段 40 號</small></div><span>固定目的地</span></div>
+              <div class="route-modes" role="group" aria-labelledby="routeModeLabel">
+                <span class="route-mode-label" id="routeModeLabel">選擇交通方式</span>
+                <div class="route-mode-grid">
+                  <button type="button" class="route-mode" data-travel-mode="walking" aria-pressed="false"><svg class="ico"><use href="#i-walk"/></svg>步行</button>
+                  <button type="button" class="route-mode" data-travel-mode="bicycling" aria-pressed="false"><svg class="ico"><use href="#i-bike"/></svg>自行車</button>
+                  <button type="button" class="route-mode" data-travel-mode="driving" aria-pressed="false"><svg class="ico"><use href="#i-car"/></svg>開車</button>
+                  <button type="button" class="route-mode active" data-travel-mode="transit" aria-pressed="true"><svg class="ico"><use href="#i-bus"/></svg>大眾運輸</button>
+                </div>
+              </div>
+              <a id="mapNavigate" class="route-cta" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8"><svg class="ico"><use href="#i-map"/></svg> 開啟 Google Maps 導航 <span aria-hidden="true">↗</span></a>
+              <p class="route-privacy"><svg class="ico"><use href="#i-shield"/></svg> 不會在 Uni-Bean 儲存你的出發地或定位資料。</p>
+            </article>
+            <aside class="route-card route-arrival-card">
+              <div class="route-card-top"><span class="route-step">02</span><div><span class="route-card-kicker">DESTINATION</span><h2>目的地 · 大同大學</h2></div></div>
+              <div class="route-university-display">
+                <div class="route-university-mark"><img src="images/logo-mascot-trim.png" alt="Uni-Bean 吉祥物"></div>
+                <span class="route-target-tag">目的地已固定</span>
+                <h3>大同大學</h3><p>Tatung University</p>
+                <div class="route-address"><svg class="ico"><use href="#i-map"/></svg><span>臺北市中山區中山北路三段 40 號</span></div>
+              </div>
+              <div class="route-guide"><div><span class="route-guide-number">1</span><p>輸入或選擇出發地</p></div><div><span class="route-guide-number">2</span><p>選擇步行、自行車、開車或大眾運輸</p></div><div><span class="route-guide-number">3</span><p>開啟 Google Maps 查看路線</p></div></div>
+              <a class="route-secondary-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8" target="_blank" rel="noopener noreferrer">先查看大同大學在地圖上的位置 <span>↗</span></a>
+            </aside>
+          </div>
+          <div class="route-bottom-note"><svg class="ico"><use href="#i-info"/></svg><span>Uni-Bean 不提供校內建築導航，也不自行計算路程時間；路線及交通資訊均以 Google Maps 顯示為準。</span></div>
+        </section>
+
+        <!-- 聊天紀錄：獨立頁面，可搜尋、繼續或刪除對話 -->
+        <section class="page extras-page" id="page-history">
+          <div class="extras-header">
+            <h1>聊天紀錄</h1>
+            <p>對話只保存在這個瀏覽器，不會上傳到伺服器；清除瀏覽器資料後就會消失。</p>
+          </div>
+          <div class="history-page-tools">
+            <label class="search-field">
+              <svg class="ico"><use href="#i-search" /></svg>
+              <input id="historyPageSearch" placeholder="搜尋對話標題或問過的問題…" aria-label="搜尋聊天紀錄">
+            </label>
+            <button type="button" class="history-page-new" id="historyPageNew">
+              <svg class="ico"><use href="#i-plus" /></svg>新對話
+            </button>
+          </div>
+          <div id="historyPageList" class="history-page-list" aria-live="polite"></div>
+          <div class="history-page-foot">
+            <button type="button" class="text-danger" id="historyClearAll">清除全部聊天紀錄</button>
+          </div>
+        </section>
+
+        <!-- 我的空間 -->
+        <section class="page extras-page" id="page-space">
+          <div class="extras-header">
+            <h1>我的空間</h1>
+            <p>
+              收藏的回答與最近的對話，只儲存在這個瀏覽器。身分與字體請到「偏好設定」調整。
+            </p>
+          </div>
+
+          <div class="two-cols">
+            <div class="tile">
+              <h2>
+                <svg class="ico">
+                  <use href="#i-bookmark" />
+                </svg>
+                我的收藏
+              </h2>
+              <div id="favoritesList"></div>
+            </div>
+
+            <div class="tile">
+              <h2>
+                <svg class="ico">
+                  <use href="#i-clock" />
+                </svg>
+                最近對話
+              </h2>
+              <div id="spaceRecent" class="space-recent"></div>
+              <button type="button" class="text-btn space-more" data-page="history">查看全部聊天紀錄 ›</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 偏好設定：真正獨立且可操作 -->
+        <section class="page extras-page" id="page-preferences">
+          <div class="extras-header">
+            <h1>偏好設定</h1>
+            <p>讓文字大小與顯示方式更符合你的閱讀習慣；僅儲存於這台裝置的瀏覽器。</p>
+          </div>
+          <div class="two-cols">
+            <section class="tile settings-card">
+              <h2><svg class="ico"><use href="#i-user" /></svg> 查詢與閱讀</h2>
+              <label class="field-label" for="prefRole">預設查詢身分</label>
+              <select class="field-input" id="prefRole">
+                <option value="student">在校學生</option><option value="new">新生</option>
+                <option value="alumni">畢業校友</option><option value="teacher">教職員</option>
+                <option value="parent">家長</option><option value="visitor">訪客</option>
+              </select>
+              <label class="field-label" for="prefFontSize">閱讀文字大小</label>
+              <select class="field-input" id="prefFontSize">
+                <option value="normal">標準（16px）</option>
+                <option value="medium">中字體（18px）</option>
+                <option value="large">大字體（20px）</option>
+              </select>
+              <label class="setting-toggle" for="prefReducedMotion">
+                <span><strong>減少動畫效果</strong><small>減少卡片位移與滑動動畫</small></span>
+                <input type="checkbox" id="prefReducedMotion">
+              </label>
+              <p class="source-note">身分選擇僅用於回答情境，不能取得個人成績、選課或學分資料。</p>
+            </section>
+            <section class="tile settings-card">
+              <h2><svg class="ico"><use href="#i-shield" /></svg> 本機資料與隱私</h2>
+              <p>聊天紀錄、收藏及偏好設定保存在目前瀏覽器，不會因為切換裝置自動同步。</p>
+              <button class="settings-danger" id="prefClearLocal" type="button">清除本機聊天、收藏及偏好</button>
+              <p class="settings-warning">此操作無法復原，且不會刪除已送交管理端的回饋案件。</p>
+            </section>
+          </div>
+        </section>
+
+        <!-- 回饋 -->
+        <section class="page extras-page" id="page-feedback">
+          <div class="extras-header">
+            <h1>我的回饋</h1>
+            <p>
+              回報回答錯誤與使用建議，並追蹤管理端處理進度。
+            </p>
+          </div>
+
+          <div class="two-cols">
+            <div class="tile">
+              <h2>
+                <svg class="ico">
+                  <use href="#i-feedback" />
+                </svg>
+                新增回饋
+              </h2>
+
+              <form id="feedbackForm">
+                <label class="field-label" for="feedbackType">
+                  類型
+                </label>
+
+                <select id="feedbackType" class="field-input">
+                  <option>回答內容有誤</option>
+                  <option>資料可能過期</option>
+                  <option>找不到資訊</option>
+                  <option>介面使用建議</option>
+                  <option>其他</option>
+                </select>
+
+                <label class="field-label" for="feedbackText">
+                  內容
+                </label>
+
+                <textarea id="feedbackText" class="field-input" maxlength="1000" required
+                  placeholder="描述遇到的問題…"></textarea>
+
+                <button type="submit" class="primary">
+                  提交回饋
+                </button>
+              </form>
+            </div>
+
+            <div class="tile">
+              <h2>
+                <svg class="ico">
+                  <use href="#i-clock" />
+                </svg>
+                我的回饋紀錄
+              </h2>
+
+              <div id="feedbackList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 關於 -->
+        <section class="page extras-page" id="page-about">
+          <div class="extras-header">
+            <h1>關於 Uni-Bean 豆有所應</h1>
+            <p>你有需要，豆有回應！</p>
+          </div>
+
+          <div class="tile about">
+            <img src="images/logo-full-trim.png" alt="Uni-Bean 豆有所應完整 Logo">
+
+            <div>
+              <h2>大同大學智慧校務資訊平台</h2>
+
+              <p>
+                整合校務資訊、常用服務、校園公告
+                與 AI 問答，讓校園資訊更容易取得。
+              </p>
+
+              <p class="source-note">
+                此版本串接校方公開網站，透過 FastAPI 整理校網公告、SQLite FTS5 檢索與官方來源引用；Ollama 為可選本機模型。未經授權不提供個人成績、學分或登入功能。
+              </p>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="tile">
+              <h2>主要功能</h2>
+              <ul class="about-list">
+                <li><b>身分別導覽</b>依在校生、新生、校友等身分推薦常見問題</li>
+                <li><b>智慧校務問答</b>依官方公開資料回答，附引用來源與原文連結</li>
+                <li><b>行政資訊整合</b>處室、系所與學生服務入口，可用關鍵字搜尋</li>
+                <li><b>校園導航</b>輸入出發地，以 Google Maps 規劃四種交通方式</li>
+                <li><b>便捷互動</b>延續提問、語音輸入、朗讀、收藏與字體調整</li>
+                <li><b>雙向意見回饋</b>回報問題並追蹤管理端的處理結果</li>
+              </ul>
+            </div>
+            <div class="tile">
+              <h2>資料與隱私</h2>
+              <ul class="about-list">
+                <li><b>資料來源</b>大同大學各單位公開網站與官方行事曆；回答會標示來源，資料可能更新，請以原始網站為準</li>
+                <li><b>不是校方正式核定</b>整理結果供查詢參考，複雜個案與正式決定仍以承辦單位為準</li>
+                <li><b>個人資料</b>不查詢成績、學分或個人課表；聊天紀錄與收藏只存在你的瀏覽器</li>
+                <li><b>匿名統計</b>只記錄問題主題與次數等聚合數據，不保存問題原文或個人識別資料</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="about-admin-entry"><a href="/admin" target="_blank" rel="noopener noreferrer">校務管理端（限授權管理員）↗</a></p>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- 手機底部導覽 -->
+  <nav class="bottom-nav" aria-label="手機底部分頁">
+    <button data-page="home" class="active">
+      <svg class="ico">
+        <use href="#i-home" />
+      </svg>
+      首頁
+    </button>
+    <button data-page="chat">
+      <svg class="ico">
+        <use href="#i-chat" />
+      </svg>
+      AI 問答
+    </button>
+    <button data-page="offices">
+      <svg class="ico">
+        <use href="#i-grid" />
+      </svg>
+      行政資訊
+    </button>
+    <button data-page="space">
+      <svg class="ico">
+        <use href="#i-user" />
+      </svg>
+      我的空間
+    </button>
+  </nav>
+
+  <!-- 每次進入：必須先點選使用身分（六大身分卡）；之後可隨時在右上角切換 -->
+  <div class="role-onboard" id="roleOnboard" hidden>
+    <section class="role-onboard-panel" role="dialog" aria-modal="true" aria-labelledby="roleOnboardTitle" aria-describedby="roleOnboardDesc">
+      <header class="role-onboard-head">
+        <img src="images/logo-mascot-trim.png" alt="" aria-hidden="true">
+        <div>
+          <p class="role-onboard-eyebrow">歡迎使用 Uni-Bean 豆有所應</p>
+          <h2 id="roleOnboardTitle">請選擇您的使用身分</h2>
+        </div>
+      </header>
+      <p class="role-onboard-desc" id="roleOnboardDesc">依身分優先推薦相關校務服務，您仍可查詢其他身分適用的公開資訊。</p>
+      <div class="role-onboard-grid" role="radiogroup" aria-label="使用身分">
+        <button type="button" role="radio" data-onboard-role="student"><span class="role-emoji" aria-hidden="true">🎓</span><strong>在校學生</strong><small>選課・獎學金・畢業</small></button>
+        <button type="button" role="radio" data-onboard-role="new"><span class="role-emoji" aria-hidden="true">🌱</span><strong>新生</strong><small>註冊・入學・住宿</small></button>
+        <button type="button" role="radio" data-onboard-role="parent"><span class="role-emoji" aria-hidden="true">🏠</span><strong>家長</strong><small>學費・交通・聯繫</small></button>
+        <button type="button" role="radio" data-onboard-role="alumni"><span class="role-emoji" aria-hidden="true">⭐</span><strong>畢業校友</strong><small>成績單・證明文件</small></button>
+        <button type="button" role="radio" data-onboard-role="teacher"><span class="role-emoji" aria-hidden="true">📚</span><strong>教職員</strong><small>校內行政・公開規定</small></button>
+        <button type="button" role="radio" data-onboard-role="visitor"><span class="role-emoji" aria-hidden="true">🧭</span><strong>訪客</strong><small>交通・校園資訊</small></button>
+      </div>
+      <p class="role-onboard-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.5"/></svg><span><strong>身分只影響資訊推薦，不限制提問範圍。</strong><br>隨時可在右上角切換，也不會因此取得私人校務資料。</span></p>
+      <button type="button" class="role-onboard-start" id="roleOnboardStart" disabled>請先點選上方的身分</button>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>
