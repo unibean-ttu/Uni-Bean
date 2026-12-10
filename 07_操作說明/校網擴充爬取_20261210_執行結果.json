@@ -1,0 +1,119 @@
+{
+  "status": "updated",
+  "count": 1473,
+  "received": 270,
+  "detail": {
+    "attempted": 15,
+    "limit": 120,
+    "got_body": 16,
+    "changed": 3,
+    "paused_no_text": 25,
+    "info_pages": 1,
+    "info_pages_ok": 1,
+    "pdf_tried": 5,
+    "pdf_ok": 5,
+    "total_notices": 1473,
+    "with_body": 1370
+  },
+  "errors": [],
+  "sites": [
+    {
+      "code": "SEED-02",
+      "name": "註冊課務組（註冊）",
+      "url": "https://reg.ttu.edu.tw/",
+      "status": "ok",
+      "received": 53,
+      "reason": null
+    },
+    {
+      "code": "SEED-03",
+      "name": "註冊課務組（課務）",
+      "url": "https://curri.ttu.edu.tw/",
+      "status": "ok",
+      "received": 20,
+      "reason": null
+    },
+    {
+      "code": "SEED-05",
+      "name": "學生宿舍",
+      "url": "https://dorm.ttu.edu.tw/",
+      "status": "ok",
+      "received": 28,
+      "reason": null
+    },
+    {
+      "code": "SEED-06",
+      "name": "學務活動與獎助學金",
+      "url": "https://activity.ttu.edu.tw/",
+      "status": "ok",
+      "received": 26,
+      "reason": null
+    },
+    {
+      "code": "SEED-09",
+      "name": "招生資訊網",
+      "url": "https://recruit.ttu.edu.tw/",
+      "status": "unsupported",
+      "received": 0,
+      "reason": "招生資訊網首頁為選單；招生公告由自動探索的列表頁收錄。"
+    },
+    {
+      "code": "SEED-11",
+      "name": "資源教室",
+      "url": "https://rc.ttu.edu.tw/",
+      "status": "ok",
+      "received": 16,
+      "reason": null
+    },
+    {
+      "code": "ADM-06",
+      "name": "總務處",
+      "url": "https://gg.ttu.edu.tw/",
+      "status": "ok",
+      "received": 10,
+      "reason": null
+    },
+    {
+      "code": "ADM-07",
+      "name": "國際暨兩岸事務處",
+      "url": "https://oia.ttu.edu.tw/",
+      "status": "ok",
+      "received": 47,
+      "reason": null
+    },
+    {
+      "code": "ADM-13",
+      "name": "會計室",
+      "url": "https://account.ttu.edu.tw/",
+      "status": "ok",
+      "received": 13,
+      "reason": null
+    },
+    {
+      "code": "ACA-06",
+      "name": "資訊工程學系（所）",
+      "url": "https://cse.ttu.edu.tw/",
+      "status": "ok",
+      "received": 17,
+      "reason": null
+    },
+    {
+      "code": "ACA-09",
+      "name": "事業與資訊經營學系（所）",
+      "url": "https://bim.ttu.edu.tw/",
+      "status": "ok",
+      "received": 13,
+      "reason": null
+    },
+    {
+      "code": "ACA-14",
+      "name": "數位媒體設計學系（所）",
+      "url": "https://dmd.ttu.edu.tw/",
+      "status": "ok",
+      "received": 27,
+      "reason": null
+    }
+  ],
+  "message": "本次嘗試 12 個已啟用的官方站點；詳見逐站結果。",
+  "last_success": "2026-12-10T07:50:19.529391+00:00"
+}

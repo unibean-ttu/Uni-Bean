@@ -37,7 +37,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DB_FILE = Path(os.getenv("UNIBEAN_DB", str(ROOT / "03_校務資料庫" / "校網資料.sqlite3")))
 CACHE_SECONDS = max(300, int(os.getenv("UNIBEAN_CACHE_SECONDS", "2400")))
 MAX_HTML_BYTES = 1_500_000
-MAX_ITEMS_PER_SITE = 12
+MAX_ITEMS_PER_SITE = min(60, max(12, int(os.getenv('UNIBEAN_ITEMS_PER_PAGE', '12') or 12)))
 # 含自動探索列表頁時，每個單位最多收錄的公告／說明文章數（UNIBEAN_SITE_ITEM_CAP，24–200，預設 80）。
 SITE_ITEM_CAP = min(200, max(24, int(os.getenv("UNIBEAN_SITE_ITEM_CAP", "80") or 80)))
 USER_AGENT = "UniBeanAcademicProject/1.0 (public university news reader; contact site administrator for opt-out)"

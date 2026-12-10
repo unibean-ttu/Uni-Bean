@@ -25,6 +25,7 @@ def main():
     parser.add_argument('--once',action='store_true',help='只同步一次')
     parser.add_argument('--interval-minutes',type=int,default=180,help='每次同步間隔（最小 60 分鐘）')
     parser.add_argument('--site',default=None,help='只同步指定來源代碼（可選）')
+    parser.add_argument('--items-per-page',type=int,default=12,choices=range(12,61),metavar='12-60',help='每個列表頁最多收錄幾篇（預設 12）')
     parser.add_argument('--detail-limit',type=int,default=None,help='每次最多補抓幾篇內文（1–120，預設 28）')
     parser.add_argument('--pdf-limit',type=int,default=None,help='每次最多讀取幾份 PDF 附件（0–30，預設 8；0 表示不讀 PDF）')
     parser.add_argument('--rounds',type=int,default=1,help='搭配 --once：連續同步幾輪以補齊內文（1–10，每輪間隔 20 秒）')
@@ -46,6 +47,7 @@ def main():
     if not 1 <= args.rounds <= 10:
         parser.error('--rounds 需介於 1 到 10。')
     # 環境變數需在載入主程式前設定
+    os.environ['UNIBEAN_ITEMS_PER_PAGE']=str(args.items_per_page)
     m=import_module('02_後端服務.main')
     print(f'資料庫：{m.DB_FILE}',flush=True)
     rs=import_module('02_後端服務.rule_sync')

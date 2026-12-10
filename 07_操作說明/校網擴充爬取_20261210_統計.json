@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-10",
+  "before_documents": 1402,
+  "after_documents": 1473,
+  "added_documents": 71,
+  "before_with_body": 1306,
+  "after_with_body": 1370,
+  "configured_list_pages": 222,
+  "new_discovered_list_pages": 39,
+  "added_by_source": {
+    "校務法規系統（資訊工程學系）": 1,
+    "推廣教育中心": 17,
+    "註冊課務組（註冊）": 19,
+    "數位媒體設計學系（所）": 9,
+    "資訊工程學系（所）": 5,
+    "學務活動與獎助學金": 4,
+    "人事室": 4,
+    "註冊課務組（課務）": 2,
+    "國際暨兩岸事務處": 10
+  },
+  "new_documents": [
+    {
+      "id": "e3a5700f94a4db14bb",
+      "title": "大同大學資訊工程學系課程委員會設置辦法",
+      "url": "https://tturule.ttu.edu.tw/rulelist/showcontent.php?rid=355",
+      "source": "校務法規系統（資訊工程學系）"
+    },
+    {
+      "id": "bd57d8455b9b9d90c5",
+      "title": "【熱烈招生中】ESG 產經傳播第二專長培訓班01",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-44960,c3594.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "83f106670254ceb083",
+      "title": "大同大學增設及調整院系所學位學程作業要點",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4718,c915.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "c37ca0e67f7438bf69",
+      "title": "數位媒體設計學系（所）｜畢業專刊",
+      "url": "https://dmd.ttu.edu.tw/p/412-1064-214.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "6fd770d808f011c615",
+      "title": "資訊工程學系（所）｜修業規定",
+      "url": "https://cse.ttu.edu.tw/p/412-1058-2027.php",
+      "source": "資訊工程學系（所）"
+    },
+    {
+      "id": "79dded93b6ebfb1ec8",
+      "title": "學務活動與獎助學金｜教育部學產低收助學金",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-941.php",
+      "source": "學務活動與獎助學金"
+    },
+    {
+      "id": "c50dc0620d2979597f",
+      "title": "旅遊補助措施經費申請單",
+      "url": "https://personnel.ttu.edu.tw/p/405-1012-4011,c852.php",
+      "source": "人事室"
+    },
+    {
+      "id": "777e2230feaf7f37d0",
+      "title": "註冊課務組（課務）｜大同大學課程地圖",
+      "url": "https://curri.ttu.edu.tw/p/412-1033-1193.php",
+      "source": "註冊課務組（課務）"
+    },
+    {
+      "id": "c5244f73ead78f59fa",
+      "title": "【 報名截止 】不只是碳盤查 2027 跨國供應鏈下的「ESG 產經傳播」課程說明會。",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-44937,c3594.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "c0b603ac4b868d8566",
+      "title": "大同大學申請增設調整院系所學位學程申請作業及流程",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4717,c915.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "a496cdcd8aacea4928",
+      "title": "數位媒體設計學系（所）｜姊妹校交換",
+      "url": "https://dmd.ttu.edu.tw/p/412-1064-2846.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "fa5a326fdaf6ec92fa",
+      "title": "資訊工程學系（所）｜檔案下載",
+      "url": "https://cse.ttu.edu.tw/p/412-1058-2023.php",
+      "source": "資訊工程學系（所）"
+    },
+    {
+      "id": "8b29de64524c51b36f",
+      "title": "學務活動與獎助學金｜教育部高教深耕助學金",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-617.php",
+      "source": "學務活動與獎助學金"
+    },
+    {
+      "id": "90335e8f35c86d5ad0",
+      "title": "大同大學補助申請單",
+      "url": "https://personnel.ttu.edu.tw/p/405-1012-4010,c852.php",
+      "source": "人事室"
+    },
+    {
+      "id": "72dc3755741c2e66f6",
+      "title": "註冊課務組（課務）｜就學服役彈性修業專區",
+      "url": "https://curri.ttu.edu.tw/p/412-1033-3056.php",
+      "source": "註冊課務組（課務）"
+    },
+    {
+      "id": "622e779d7e70c93b90",
+      "title": "【課程結束】( 週一 ) 07 / 27 ➤ 京劇生行基本功課程(暑期) - 成為京劇演員的第一步!",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-44172,c3501.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "6cd19c953ddc432c88",
+      "title": "大同大學休退學＿家長同意書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-2768,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "6349a9bab993eb77d6",
+      "title": "日本京都工纖維大學-呂沛錡",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-20876,r708.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "aae224fb7855a74d2c",
+      "title": "資訊工程學系（所）｜修業規定",
+      "url": "https://cse.ttu.edu.tw/p/412-1058-2028.php",
+      "source": "資訊工程學系（所）"
+    },
+    {
+      "id": "894123e9c419755f8a",
+      "title": "學務活動與獎助學金｜行政院減免學雜費",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-3402.php",
+      "source": "學務活動與獎助學金"
+    },
+    {
+      "id": "86b7770aa8fb7b7d06",
+      "title": "大同大學育嬰留職停薪申請書",
+      "url": "https://personnel.ttu.edu.tw/p/405-1012-4017,c857.php",
+      "source": "人事室"
+    },
+    {
+      "id": "b72e7048131b56a6c0",
+      "title": "【課程結束】( 週三 ) 07 / 15 ➤ 古箏琴韻(暑期) ( 團體課程x個別教學 )- 沒有音樂基礎也OK！從零開始學箏趣",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-43647,c3501.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "d8185876bcbd4a81b1",
+      "title": "學生離校會簽單_新生專用休學單",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-32611,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "d7d76e2b639e504684",
+      "title": "【實習】飛豬影業 Piggy Flight Films 2026 暑期實習招募",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-43465,r498.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "4a2c73d5165e1d3807",
+      "title": "資訊工程學系（所）｜檔案下載",
+      "url": "https://cse.ttu.edu.tw/p/412-1058-2024.php",
+      "source": "資訊工程學系（所）"
+    },
+    {
+      "id": "d6e0e6771583c3b630",
+      "title": "學務活動與獎助學金｜教育部精進校務經營獎學金",
+      "url": "https://activity.ttu.edu.tw/p/412-1036-3548.php",
+      "source": "學務活動與獎助學金"
+    },
+    {
+      "id": "b27f46abceb7c23665",
+      "title": "大同大學職工進修申請表",
+      "url": "https://personnel.ttu.edu.tw/p/405-1012-4020,c860.php",
+      "source": "人事室"
+    },
+    {
+      "id": "c5ba411db05dc2bdf9",
+      "title": "【課程結束】( 週五 / 週六 ) 07 / 17 . 07 / 25 ➤ 7月限定 • 魔幻玻璃花球",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-43646,c3501.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "04dcf1e9d258aff20a",
+      "title": "研究所科目學分證明",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-39713,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "d924743f5ae6f1e6f1",
+      "title": "【實習】2026均一平台教育基金會實習職缺開放中｜視覺設計實習生",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-42471,r498.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "2e6ccc944cc6fc821f",
+      "title": "系所畢業生流向調查成果統計",
+      "url": "https://cse.ttu.edu.tw/p/405-1058-2992,c182.php",
+      "source": "資訊工程學系（所）"
+    },
+    {
+      "id": "2cc5510a3689792a29",
+      "title": "【課程結束】( 週一 ) 06 / 22 ➤ 療癒壓克力顏料繪畫課程 - 一起來畫壓克力畫~",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-43371,c3501.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "4bd13470ac4090afaf",
+      "title": "大同大學延畢生申請畢業離校申請書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-17774,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "d7d981a7a60199302c",
+      "title": "【實習】社群小編 - 數字廣告股份有限公司",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-42217,r498.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "7e8675b7c7ff16714b",
+      "title": "【課程結束】( 週五 ) 06 / 05 ➤ 美學饗宴 ● 藝術欣賞導聆 - 帶你走近世界名畫認識知名藝術家！",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-42530,c3501.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "59b79779ba971f8890",
+      "title": "學生離校會簽單_休學",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-2759,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "159c2318cdd6ada2ec",
+      "title": "【實習】檢送TaiwanPlus國際影音串流平台「112年暑假實習計畫」【活動日期詳見內文】",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-24640,r498.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "90a780089b30111e92",
+      "title": "【已開課】( 週一 ) 03 / 23 ➤ 京劇生行基本功課程 - 成為京劇演員的第一步!",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41939,c3465.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "288536845e4ef6f44b",
+      "title": "大同大學學生休學_續休申請",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-2808,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "5d46fa5a3356f4788a",
+      "title": "【實習】2023 大同暑期實習計畫",
+      "url": "https://dmd.ttu.edu.tw/p/406-1064-24001,r498.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "9163509c2a4b1978bb",
+      "title": "【課程結束】( 週三 ) 03 / 18 ➤ 歌仔戲戲曲武功班 - 經典歌仔戲之七(今朝阮肇天台情)- 戲曲武功，以戲帶功，讓你蛻變成功!",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41716,c3465.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "91bac7b015f932db79",
+      "title": "學生離校會簽單_退學",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-2760,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "5eca2b7b5b4473f4bf",
+      "title": "數位媒體設計學系（所）｜相關表單",
+      "url": "https://dmd.ttu.edu.tw/p/412-1064-2755.php",
+      "source": "數位媒體設計學系（所）"
+    },
+    {
+      "id": "48ad53891617c61be8",
+      "title": "【課程結束】( 週一 ) 03 / 23 ➤ 療癒壓克力顏料繪畫課程 - 一起來畫壓克力畫~",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41639,c3465.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "303c67921f7854bc3c",
+      "title": "大同大學休、退、轉學輔導紀錄表",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-2765,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "688d8429edcbee7b82",
+      "title": "【課程結束】( 週五 ) 03 / 06 ➤ 美學饗宴 ● 藝術欣賞導聆 - 帶你走近世界名畫認識知名藝術家！",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41387,c3465.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "f793f5d7bcfbfef64e",
+      "title": "大同大學學位證明書遺失補發切結書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4655,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "745be730bbc3214ac4",
+      "title": "【課程結束】( 週三 ) 03 / 04 ➤ 戲說崑曲 ─《玉簪記 • 偷詩》－拍曲.唱腔全面解析！帶你重現中國戲曲名劇 ！",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41386,c3465.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "fdcace067bbdbf82b7",
+      "title": "大同大學教務各項證明文件申請表(通訊申請專用)",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4654,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "0be90de884ac9b2bfd",
+      "title": "《 截止 》114學年度先修學分班勤學獎助學金 & 碩士學分班補助申請資訊 (3/9起-4/2止)",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-41899,c887.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "518e96515651256dcf",
+      "title": "畢業審核必修學科替代申請書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4660,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "3dc3bf30d3ba2ead15",
+      "title": "《 截止 》113學年度先修學分班勤學獎助學金 & 碩士學分班補助申請資訊 (3/3起-3/28止)",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-35536,c887.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "b3976a79102f4fbc0b",
+      "title": "大同大學成績優異學生提前畢業申請書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-15121,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "8685037fd165cfb121",
+      "title": "《 截止 》112學年度先修學分班勤學獎助學金 & 碩士學分班補助申請資訊 (3/11起~4/10止)",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-29848,c887.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "217a5bdb8624c69365",
+      "title": "學分班退費申請辦法",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-4607,c887.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "3498636eb12fc6d33c",
+      "title": "非學分班退費申請辦法",
+      "url": "https://ex.ttu.edu.tw/p/405-1017-4604,c887.php",
+      "source": "推廣教育中心"
+    },
+    {
+      "id": "5983f77fc28d066aed",
+      "title": "✈️2027大同出國交換雙聯留學說明會-12/11",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45809,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "d91b355b90f8f605fd",
+      "title": "大同大學學生學期成績複查申請表",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4651,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "3e5266b1b91f6246af",
+      "title": "【轉知】「青年百億海外圓夢基金計畫」116年第1梯次報名簡章及計畫簡介",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45705,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "02c58138f990f0119c",
+      "title": "大同大學學生學期成績更正申請書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4652,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "8f184ff536a1f2eae7",
+      "title": "【轉知】南投縣補助公私立大專院校及高級中等以下學校學生出國學習獎助學金作業要點",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45706,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "64e10e0b146c7f7146",
+      "title": "優久大學聯盟跨校修讀雙輔申請表",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4625,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "7b36efc6c6dc4ff111",
+      "title": "【轉知】「國立高雄科技大學海外頂尖大學申請指南講座」及「2027 高科大 WINNING 新加坡頂尖大學短期參訪團」",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45704,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "af57fb1f331429278f",
+      "title": "學生提高編級申請書",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-4657,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "3a5b94a887f1077856",
+      "title": "【轉知】2027年度日本國際交流基金會經費資助計畫",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45703,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "299120878c1a10dfb5",
+      "title": "大同大學學士班雙主修/輔系申請書(校內)",
+      "url": "https://reg.ttu.edu.tw/p/405-1032-9821,c921.php",
+      "source": "註冊課務組（註冊）"
+    },
+    {
+      "id": "1b201ca0e732a531c8",
+      "title": "【轉知】國立臺北教育大學116學年度「東南亞區域管理碩士學位學程」",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45531,r11.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "9f3c386b40525ed018",
+      "title": "【轉知】捷克經濟文化辦事處辦理線上留學說明會",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45925,r771.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "8cf8eb7cc88b23041a",
+      "title": "✈️2027大同出國交換雙聯留學說明會-12/11",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45809,r771.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "cbb896fc20f5c2751f",
+      "title": "【轉知】海外人才經驗分享及鼓勵出國留遊學線上宣導說明會",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-45262,r771.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    },
+    {
+      "id": "acc245592374672f5d",
+      "title": "【轉知】115年「青年百億海外圓夢基金計畫」新北場及雲嘉場分區成果展活動資訊",
+      "url": "https://oia.ttu.edu.tw/p/406-1076-44740,r771.php?Lang=zh-tw",
+      "source": "國際暨兩岸事務處"
+    }
+  ],
+  "tests_passed": 28,
+  "note": "正文長度至少90字為技術擷取指標，不等於人工核實或校方認證。保留待審狀態；圖片公告不宣稱完成全文。"
+}

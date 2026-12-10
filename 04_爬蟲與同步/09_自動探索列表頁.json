@@ -59,6 +59,20 @@
    "enabled": true
   },
   {
+   "code": "SEED-02",
+   "site": "註冊課務組（註冊）",
+   "name": "增設調整院、系所、學位學程專區",
+   "url": "https://reg.ttu.edu.tw/p/412-1032-915.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-02",
+   "site": "註冊課務組（註冊）",
+   "name": "檔案下載",
+   "url": "https://reg.ttu.edu.tw/p/412-1032-921.php",
+   "enabled": true
+  },
+  {
    "code": "SEED-03",
    "site": "註冊課務組（課務）",
    "name": "最新消息",
@@ -112,6 +126,41 @@
    "site": "註冊課務組（課務）",
    "name": "檔案下載",
    "url": "https://curri.ttu.edu.tw/p/412-1033-1187.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-03",
+   "site": "註冊課務組（課務）",
+   "name": "暑修須知",
+   "url": "https://curri.ttu.edu.tw/p/412-1033-1192.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-03",
+   "site": "註冊課務組（課務）",
+   "name": "暑期先修課程",
+   "url": "https://curri.ttu.edu.tw/p/412-1033-3271.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-03",
+   "site": "註冊課務組（課務）",
+   "name": "大同大學課程地圖",
+   "url": "https://curri.ttu.edu.tw/p/412-1033-1193.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-03",
+   "site": "註冊課務組（課務）",
+   "name": "就學服役彈性修業專區",
+   "url": "https://curri.ttu.edu.tw/p/412-1033-3056.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-03",
+   "site": "註冊課務組（課務）",
+   "name": "校外實習流程",
+   "url": "https://curri.ttu.edu.tw/p/412-1033-3410.php",
    "enabled": true
   },
   {
@@ -217,6 +266,69 @@
    "site": "學務活動與獎助學金",
    "name": "學雜費分期付款",
    "url": "https://activity.ttu.edu.tw/p/412-1036-943.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "獎助學金專區",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-443.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "獲獎及撥款公告",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-1015.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "教育部學產低收助學金",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-941.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "教育部高教深耕助學金",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-617.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "校內獎助學金列表",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-953.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "校外獎助學金列表",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-957.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "校內工讀專區",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-952.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "行政院減免學雜費",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-3402.php",
+   "enabled": true
+  },
+  {
+   "code": "SEED-06",
+   "site": "學務活動與獎助學金",
+   "name": "教育部精進校務經營獎學金",
+   "url": "https://activity.ttu.edu.tw/p/412-1036-3548.php",
    "enabled": true
   },
   {
@@ -507,6 +619,34 @@
    "enabled": true
   },
   {
+   "code": "ADM-10",
+   "site": "人事室",
+   "name": "福利申請表格",
+   "url": "https://personnel.ttu.edu.tw/p/412-1012-852.php?Lang=zh-tw",
+   "enabled": true
+  },
+  {
+   "code": "ADM-10",
+   "site": "人事室",
+   "name": "育嬰留職停薪申請書",
+   "url": "https://personnel.ttu.edu.tw/p/412-1012-857.php?Lang=zh-tw",
+   "enabled": true
+  },
+  {
+   "code": "ADM-10",
+   "site": "人事室",
+   "name": "進修申請表",
+   "url": "https://personnel.ttu.edu.tw/p/412-1012-860.php?Lang=zh-tw",
+   "enabled": true
+  },
+  {
+   "code": "ADM-10",
+   "site": "人事室",
+   "name": "兼職兼課申請表格",
+   "url": "https://personnel.ttu.edu.tw/p/412-1012-1211.php?Lang=zh-tw",
+   "enabled": true
+  },
+  {
    "code": "ADM-11",
    "site": "軍訓室",
    "name": "申請兵役緩徵（儘後召集）",
@@ -568,6 +708,34 @@
    "name": "藝文 / 音樂 / 手作 / 生活美學",
    "url": "https://ex.ttu.edu.tw/p/412-1017-3579.php",
    "enabled": false
+  },
+  {
+   "code": "ADM-12",
+   "site": "推廣教育中心",
+   "name": "ESG相關課程",
+   "url": "https://ex.ttu.edu.tw/p/412-1017-3594.php",
+   "enabled": true
+  },
+  {
+   "code": "ADM-12",
+   "site": "推廣教育中心",
+   "name": "藝文 / 音樂 / 手作 / 生活美學",
+   "url": "https://ex.ttu.edu.tw/p/412-1017-3501.php",
+   "enabled": true
+  },
+  {
+   "code": "ADM-12",
+   "site": "推廣教育中心",
+   "name": "藝文 / 音樂 / 手作 / 生活美學",
+   "url": "https://ex.ttu.edu.tw/p/412-1017-3465.php",
+   "enabled": true
+  },
+  {
+   "code": "ADM-12",
+   "site": "推廣教育中心",
+   "name": "獎助學金申請 與 退費公告",
+   "url": "https://ex.ttu.edu.tw/p/412-1017-887.php",
+   "enabled": true
   },
   {
    "code": "ADM-13",
@@ -878,6 +1046,41 @@
    "enabled": true
   },
   {
+   "code": "ACA-06",
+   "site": "資訊工程學系（所）",
+   "name": "修業規定",
+   "url": "https://cse.ttu.edu.tw/p/412-1058-2027.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-06",
+   "site": "資訊工程學系（所）",
+   "name": "檔案下載",
+   "url": "https://cse.ttu.edu.tw/p/412-1058-2023.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-06",
+   "site": "資訊工程學系（所）",
+   "name": "修業規定",
+   "url": "https://cse.ttu.edu.tw/p/412-1058-2028.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-06",
+   "site": "資訊工程學系（所）",
+   "name": "檔案下載",
+   "url": "https://cse.ttu.edu.tw/p/412-1058-2024.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-06",
+   "site": "資訊工程學系（所）",
+   "name": "畢業生流向調查",
+   "url": "https://cse.ttu.edu.tw/p/412-1058-182.php?Lang=zh-tw",
+   "enabled": true
+  },
+  {
    "code": "ACA-08",
    "site": "經營學院",
    "name": "表單下載",
@@ -925,90 +1128,6 @@
    "name": "特色課程：大師講座",
    "url": "https://bim.ttu.edu.tw/p/412-1077-3542.php?Lang=zh-tw",
    "enabled": true
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "系務規章",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-3026.php",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "最新消息",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-1400.php",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "113年申請入學準備指引",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-2930.php",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "大學部招生",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-364.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "碩士班招生",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-365.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "碩士在職班招生",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-366.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "博士班招生",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-367.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-10",
-   "site": "事業經營學系（所）",
-   "name": "畢業生流向調查",
-   "url": "https://mba.ttu.edu.tw/p/412-1060-356.php",
-   "enabled": false
-  },
-  {
-   "code": "ACA-11",
-   "site": "資訊經營學系（所）",
-   "name": "法規及文件下載",
-   "url": "https://mis.ttu.edu.tw/p/412-1061-328.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-11",
-   "site": "資訊經營學系（所）",
-   "name": "課程規劃",
-   "url": "https://mis.ttu.edu.tw/p/412-1061-331.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-11",
-   "site": "資訊經營學系（所）",
-   "name": "修業規定",
-   "url": "https://mis.ttu.edu.tw/p/412-1061-332.php?Lang=zh-tw",
-   "enabled": false
-  },
-  {
-   "code": "ACA-11",
-   "site": "資訊經營學系（所）",
-   "name": "校外實習",
-   "url": "https://mis.ttu.edu.tw/p/412-1061-346.php?Lang=zh-tw",
-   "enabled": false
   },
   {
    "code": "ACA-12",
@@ -1151,6 +1270,55 @@
    "enabled": true
   },
   {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "課程規劃",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-3155.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "畢業專刊",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-214.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "姊妹校交換",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-2846.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "國際交換生",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-2730.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "實習資訊",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-2726.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "相關表單",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-2755.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-14",
+   "site": "數位媒體設計學系（所）",
+   "name": "系學會公告",
+   "url": "https://dmd.ttu.edu.tw/p/412-1064-2793.php",
+   "enabled": true
+  },
+  {
    "code": "ACA-15",
    "site": "設計科學研究所",
    "name": "系所規章及辦法",
@@ -1256,6 +1424,27 @@
    "enabled": true
   },
   {
+   "code": "ACA-17",
+   "site": "應用外語學系",
+   "name": "法規相關",
+   "url": "https://afl.ttu.edu.tw/p/412-1062-1521.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-17",
+   "site": "應用外語學系",
+   "name": "表單下載",
+   "url": "https://afl.ttu.edu.tw/p/412-1062-1520.php",
+   "enabled": true
+  },
+  {
+   "code": "ACA-17",
+   "site": "應用外語學系",
+   "name": "跨領域學程",
+   "url": "https://afl.ttu.edu.tw/p/412-1062-2016.php",
+   "enabled": true
+  },
+  {
    "code": "ACA-18",
    "site": "通識教育中心",
    "name": "課程列表",
@@ -1282,6 +1471,90 @@
    "name": "辦法規章",
    "url": "https://gec.ttu.edu.tw/p/412-1019-1773.php",
    "enabled": true
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "系務規章",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-3026.php",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "最新消息",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-1400.php",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "113年申請入學準備指引",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-2930.php",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "大學部招生",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-364.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "碩士班招生",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-365.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "碩士在職班招生",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-366.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "博士班招生",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-367.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-10",
+   "site": "事業經營學系（所）",
+   "name": "畢業生流向調查",
+   "url": "https://mba.ttu.edu.tw/p/412-1060-356.php",
+   "enabled": false
+  },
+  {
+   "code": "ACA-11",
+   "site": "資訊經營學系（所）",
+   "name": "法規及文件下載",
+   "url": "https://mis.ttu.edu.tw/p/412-1061-328.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-11",
+   "site": "資訊經營學系（所）",
+   "name": "課程規劃",
+   "url": "https://mis.ttu.edu.tw/p/412-1061-331.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-11",
+   "site": "資訊經營學系（所）",
+   "name": "修業規定",
+   "url": "https://mis.ttu.edu.tw/p/412-1061-332.php?Lang=zh-tw",
+   "enabled": false
+  },
+  {
+   "code": "ACA-11",
+   "site": "資訊經營學系（所）",
+   "name": "校外實習",
+   "url": "https://mis.ttu.edu.tw/p/412-1061-346.php?Lang=zh-tw",
+   "enabled": false
   }
  ]
 }

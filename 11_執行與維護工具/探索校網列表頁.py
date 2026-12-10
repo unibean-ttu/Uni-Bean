@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import argparse
 import re
 import sys
 import time
@@ -31,6 +32,9 @@ PER_SITE = 8
 
 
 def main():
+    parser = argparse.ArgumentParser(description='探索官方網站的學生服務列表頁')
+    parser.add_argument('--per-site', type=int, default=PER_SITE, choices=range(1, 25), metavar='1-24')
+    args = parser.parse_args()
     m = import_module('02_後端服務.main')
     from bs4 import BeautifulSoup
     out, total = [], 0
@@ -40,6 +44,7 @@ def main():
         old = json.loads(path.read_text(encoding='utf-8-sig')).get('list_pages', [])
         disabled = {r['url'] for r in old if not r.get('enabled', True)}
     except (OSError, ValueError):
+        old = []
         disabled = set()
     for site in m.SOURCES:
         time.sleep(1.0)
@@ -64,11 +69,18 @@ def main():
             seen.add(key)
             picked.append({'code': site.code, 'site': site.name, 'name': name, 'url': url,
                            'enabled': url not in disabled})
-            if len(picked) >= PER_SITE:
+            if len(picked) >= args.per_site:
                 break
         total += len(picked)
         print(f'{site.code} {site.name}：{len(picked)} 頁 ' + '、'.join(p['name'] for p in picked), flush=True)
         out.extend(picked)
+    # 首頁選單調整或暫時連線失敗時，保留先前已設定的來源。
+    known_urls = {row['url'] for row in out}
+    for row in old:
+        if row['url'] not in known_urls:
+            out.append(row)
+            known_urls.add(row['url'])
+    total = len(out)
     path.write_text(json.dumps({
         '說明': '由「11_執行與維護工具/探索校網列表頁.py」從各單位首頁選單自動找出的列表頁；只含同主機官方網址。'
                 '可把 enabled 改為 false 停用某頁，或直接刪除。同步時會抓取這些頁面列出的公告與說明文章。',

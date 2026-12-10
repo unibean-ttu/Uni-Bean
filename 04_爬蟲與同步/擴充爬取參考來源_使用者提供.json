@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "project": "Uni-Bean",
+  "source_count": 54,
+  "sources": [
+    {
+      "name": "工程學院",
+      "url": "https://coe.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "工程學院｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "機械與材料工程學系(所)",
+      "url": "https://mme.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "機械與材料工程學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "化學工程與生物科技學系(所)",
+      "url": "https://cebt.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "化學工程與生物科技學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "工程學院學士班(大一不分系)",
+      "url": "https://ecf.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "工程學院學士班(大一不分系)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "電機工程學系(所)",
+      "url": "https://ee.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "電機工程學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "資訊工程學系(所)",
+      "url": "https://cse.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "資訊工程學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "通訊工程研究所(併入電機工程研究所招生)",
+      "url": "https://www.ttu.edu.tw/p/412-1000-99.php",
+      "categories": [
+        "academic",
+        "student_service"
+      ],
+      "topics": [
+        "通訊工程研究所(併入電機工程研究所招生)｜官方單位資訊",
+        "大同大學學術單位完整目錄｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "經營學院",
+      "url": "https://mgtc.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "經營學院｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "事業與資訊經營學系(所)",
+      "url": "https://bim.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "事業與資訊經營學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "事業經營學系(所)",
+      "url": "https://mba.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "事業經營學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "資訊經營學系(所)",
+      "url": "https://mis.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "資訊經營學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "設計學院",
+      "url": "https://dc.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "設計學院｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "工業設計學系(所)",
+      "url": "https://id.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "工業設計學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "數位媒體設計學系(所)",
+      "url": "https://dmd.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "數位媒體設計學系(所)｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "設計科學研究所",
+      "url": "https://ds.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "設計科學研究所｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "國際學院",
+      "url": "https://ic.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "國際學院｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "應用外語學系",
+      "url": "https://afl.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "應用外語學系｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "通識教育中心",
+      "url": "https://gec.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "通識教育中心｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "造物教育實踐中心",
+      "url": "https://creator.ttu.edu.tw/",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "造物教育實踐中心｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "學程教育",
+      "url": "https://dean.ttu.edu.tw/",
+      "categories": [
+        "academic",
+        "administrative"
+      ],
+      "topics": [
+        "學程教育｜官方單位資訊",
+        "教務處｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "校長室",
+      "url": "https://president.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "校長室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "研究發展處",
+      "url": "https://rd1.ttu.edu.tw/TTURD/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "研究發展處｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "學生事務處",
+      "url": "https://sa.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "學生事務處｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "圖書資訊處",
+      "url": "https://olis.ttu.edu.tw/",
+      "categories": [
+        "administrative",
+        "student_service"
+      ],
+      "topics": [
+        "圖書資訊處｜官方單位資訊",
+        "圖書服務與資訊系統｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "總務處",
+      "url": "https://gg.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "總務處｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "國際暨兩岸事務處",
+      "url": "https://oia.ttu.edu.tw/",
+      "categories": [
+        "administrative",
+        "student_service"
+      ],
+      "topics": [
+        "國際暨兩岸事務處｜官方單位資訊",
+        "短期交流｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "秘書室/公關中心",
+      "url": "https://sec.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "秘書室/公關中心｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "體育室",
+      "url": "https://pettu.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "體育室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "人事室",
+      "url": "https://personnel.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "人事室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "軍訓室",
+      "url": "https://military.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "軍訓室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "推廣教育中心",
+      "url": "https://ex.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "推廣教育中心｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "會計室",
+      "url": "https://account.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "會計室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "環安衛中心",
+      "url": "https://ehs.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "環安衛中心｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "校務研究辦公室",
+      "url": "https://ir.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "校務研究辦公室｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "性別平等教育委員會",
+      "url": "https://gender.ttu.edu.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "性別平等教育委員會｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "大同校友會",
+      "url": "https://www.ttualumni.org.tw/",
+      "categories": [
+        "administrative"
+      ],
+      "topics": [
+        "大同校友會｜官方單位資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "出國交換與交換學生",
+      "url": "https://oia.ttu.edu.tw/p/412-1076-2959.php?Lang=zh-tw",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "出國交換與交換學生｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "雙聯學位",
+      "url": "https://oia.ttu.edu.tw/p/412-1076-2961.php?Lang=zh-tw",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "雙聯學位｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "大學部修業規定入口",
+      "url": "https://bim.ttu.edu.tw/p/412-1077-3412.php?Lang=zh-tw",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "大學部修業規定入口｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "大學部文件與離校流程入口",
+      "url": "https://bim.ttu.edu.tw/p/412-1077-3472.php?Lang=zh-tw",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "大學部文件與離校流程入口｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "休退復學與註冊業務",
+      "url": "https://reg.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "休退復學與註冊業務｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "選課與加退選相關業務",
+      "url": "https://curri.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "選課與加退選相關業務｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "學生宿舍與住宿相關業務",
+      "url": "https://dorm.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "學生宿舍與住宿相關業務｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "校務法規與會議紀錄",
+      "url": "https://tturule.ttu.edu.tw/rulelist/index.php",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "校務法規與會議紀錄｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "行政單位與學術單位聯絡窗口",
+      "url": "https://telmail.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "行政單位與學術單位聯絡窗口｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "大同大學行政單位完整目錄",
+      "url": "https://www.ttu.edu.tw/p/412-1000-98.php",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "大同大學行政單位完整目錄｜官方辦理窗口及資料入口"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "大同大學官方網站",
+      "url": "https://www.ttu.edu.tw/",
+      "categories": [
+        "university"
+      ],
+      "topics": [
+        "大同大學官方網站"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "MBA 子頁面",
+      "url": "https://mba.ttu.edu.tw/p/412-1060-3026.php",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "MBA 子頁面"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "MIS 子頁面",
+      "url": "https://mis.ttu.edu.tw/p/412-1061-328.php?Lang=zh-tw",
+      "categories": [
+        "academic"
+      ],
+      "topics": [
+        "MIS 子頁面"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "招生資訊",
+      "url": "https://recruit.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "招生資訊"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "圖書館",
+      "url": "https://library.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "圖書館"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "英文網站",
+      "url": "https://ao.ttu.edu.tw/",
+      "categories": [
+        "university"
+      ],
+      "topics": [
+        "英文網站"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "畢業生流向調查",
+      "url": "https://ttualumni.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "畢業生流向調查"
+      ],
+      "verification_status": "not_live_checked"
+    },
+    {
+      "name": "無障礙校園地圖",
+      "url": "https://rc.ttu.edu.tw/",
+      "categories": [
+        "student_service"
+      ],
+      "topics": [
+        "無障礙校園地圖"
+      ],
+      "verification_status": "not_live_checked"
+    }
+  ],
+  "note": "使用者提供的來源盤點參考；verification_status 保留原值，列入本檔不代表已連線或取得全文。"
+}
