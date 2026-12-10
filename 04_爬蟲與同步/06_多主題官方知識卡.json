@@ -28,7 +28,12 @@
         "課程名額滿了怎麼加簽？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "先查看官方「選課 Q&A」的選課流程附件，再依當學期公告辦理。"
+        }
+      ]
     },
     {
       "id": "course_waitlist",
@@ -57,7 +62,15 @@
         "加退選有沒有截止日期？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "在網路初選或加退選期間，列印加簽單，請任課教師簽名後送交承辦單位。",
+          "points": [
+            "加簽單：學生資訊系統 → 選課 → 已選課程 → 課程加簽單。"
+          ]
+        }
+      ]
     },
     {
       "id": "course_calendar",
@@ -86,7 +99,12 @@
         "加簽要去哪裡辦？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "你要查哪個學期的選課時間？請告訴我學年度及上、下學期。"
+        }
+      ]
     },
     {
       "id": "registration_115",
@@ -113,7 +131,13 @@
         "在學證明如何申請？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "先查看當學期註冊須知，依你的學制、年級與入學身分完成規定事項。",
+          "notice": "目前這份來源為115學年度上學期，其他學期須另查公告。"
+        }
+      ]
     },
     {
       "id": "graduation_regs",
@@ -142,7 +166,16 @@
         "英文畢業門檻怎麼查？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "畢業門檻需依系所與入學年度確認。",
+          "points": [
+            "請提供：學制、系所、入學學年度。"
+          ],
+          "notice": "個人已修學分須由校務系統或系辦確認。"
+        }
+      ]
     },
     {
       "id": "scholarship_info",
@@ -170,7 +203,12 @@
         "申請獎學金需要什麼文件？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "你想申請哪一項獎助學金？告訴我名稱，才能確認資格、文件與期限。"
+        }
+      ]
     },
     {
       "id": "tuition_info",
@@ -197,7 +235,13 @@
         "註冊要準備什麼？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "請提供學年度、學期與學制，才能核對適用的繳費公告。",
+          "notice": "個人帳單金額與繳費紀錄須登入校方系統確認。"
+        }
+      ]
     },
     {
       "id": "documents_reg",
@@ -224,7 +268,12 @@
         "在學證明向哪個單位申請？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "你要申請哪種證明？也請告訴我是「在校生」還是「校友」，申請管道會不同。"
+        }
+      ]
     },
     {
       "id": "student_dorm",
@@ -249,7 +298,13 @@
         "宿舍費用在哪查？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "先查看宿舍官網的當學期申請公告，確認身分與期限後辦理。",
+          "notice": "目前僅確認官方入口，床位、費用與受理時間尚未核實。"
+        }
+      ]
     },
     {
       "id": "student_life",
@@ -277,7 +332,12 @@
         "校內社團怎麼找？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "你需要宿舍、社團或生活輔導服務？告訴我項目，我幫你找對應單位。"
+        }
+      ]
     },
     {
       "id": "admin_directory",
@@ -305,7 +365,12 @@
         "總務處負責什麼？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "可從「行政資訊」找承辦單位。告訴我想辦理的事情，我幫你找入口。"
+        }
+      ]
     },
     {
       "id": "campus_nav",
@@ -331,7 +396,12 @@
         "我從台北車站怎麼去大同大學？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "local_app_behavior"
+      "verification": "local_app_behavior",
+      "brief_answers": [
+        {
+          "summary": "開啟「校園導航」，輸入出發地，再選交通方式即可查看前往大同大學的路線。"
+        }
+      ]
     },
     {
       "id": "library_service",
@@ -359,7 +429,13 @@
         "圖書資訊處有什麼服務？"
       ],
       "reviewed_at": "2026-11-24",
-      "verification": "official_directory"
+      "verification": "official_directory",
+      "brief_answers": [
+        {
+          "summary": "借閱規則與館藏可從圖書資訊處的「圖書服務」查詢。",
+          "notice": "個人借閱紀錄須使用學校授權服務。"
+        }
+      ]
     },
     {
       "id": "documents_student",
@@ -394,7 +470,23 @@
         "委託他人代辦證明文件需要什麼？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "可用悠遊卡、現金或行動支付繳費。",
+          "when": "繳費|付款|支付",
+          "points": [
+            "現金：列印繳費單後到出納組付款。"
+          ]
+        },
+        {
+          "summary": "申請時須出示學生證或足以證明身分的文件。",
+          "when": "文件|準備|證件|帶什麼"
+        },
+        {
+          "summary": "在校生可到「校園資訊系統」→「教務」→「教務相關證明申請」辦理。"
+        }
+      ]
     },
     {
       "id": "documents_alumni",
@@ -424,7 +516,16 @@
         "在校生如何申請在學證明？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "可以委託他人，代辦時須附委託書。",
+          "when": "代辦|委託"
+        },
+        {
+          "summary": "校友可到「校友資訊系統」→「成績單及各項申請」線上辦理。"
+        }
+      ]
     },
     {
       "id": "registration_leave",
@@ -454,7 +555,25 @@
         "休學後學雜費可以退多少？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "填寫復學申請書後，繳至註冊組辦理。",
+          "when": "復學"
+        },
+        {
+          "summary": "先備妥休學申請書、輔導紀錄表及學生證。",
+          "when": "文件|準備|資料|證件",
+          "notice": "原頁另列年齡相關附件條件，請核對最新表單。"
+        },
+        {
+          "summary": "每次可申請休學一學期至二學年，累計以二學年為原則。",
+          "when": "多久|幾年|幾學期|最長"
+        },
+        {
+          "summary": "填寫休學申請書，完成離校會簽後繳回註冊組，並經教務長核定。"
+        }
+      ]
     },
     {
       "id": "about_history",
@@ -486,7 +605,20 @@
         "怎麼到大同大學？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "官網列有工程、經營、設計與國際四個學院（114學年度資料）。",
+          "when": "學院"
+        },
+        {
+          "summary": "大同大學由林尚志創辦，前身為民國45年創立的大同工業專科學校；民國88年改名為大同大學。",
+          "when": "歷史|創校|創辦|校史"
+        },
+        {
+          "summary": "大同的學院涵蓋工程、經營、設計與國際領域。你想了解課程、校園環境，還是學校歷史？"
+        }
+      ]
     },
     {
       "id": "campus_transport",
@@ -518,7 +650,23 @@
         "大同大學有哪些特色？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "可搭公車到「大同大學站」下車。",
+          "when": "公車",
+          "points": [
+            "臺北車站出發：218、260、310、247、中山幹線或內湖幹線。"
+          ]
+        },
+        {
+          "summary": "可搭捷運到民權西路站或圓山站，下車後步行約10分鐘。",
+          "points": [
+            "民權西路站：9或10號出口。",
+            "圓山站：1號出口。"
+          ]
+        }
+      ]
     },
     {
       "id": "library_borrow",
@@ -551,7 +699,44 @@
         "圖書館可以館際借書嗎？"
       ],
       "reviewed_at": "2026-12-08",
-      "verification": "web_review_summary"
+      "verification": "web_review_summary",
+      "brief_answers": [
+        {
+          "summary": "逾期有3天寬限期；之後每冊每天罰2元，累計上限1,000元。",
+          "when": "逾期|罰款",
+          "notice": "逾期資料歸還前不得再借。"
+        },
+        {
+          "summary": "非書資料各類學生可借4件、期限14天。",
+          "when": "非書"
+        },
+        {
+          "summary": "研究生可借20冊、期限二個月。",
+          "when": "研究生|碩士|博士"
+        },
+        {
+          "summary": "大學生可借10冊、期限一個月，借書時須出示學生證。",
+          "when": "大學生|學士"
+        },
+        {
+          "summary": "教員與職員可借40冊、期限三個月。",
+          "roles": [
+            "teacher"
+          ]
+        },
+        {
+          "summary": "校友可借3冊、期限一個月。",
+          "points": [
+            "須提供證件並填寫校友借書申請表。"
+          ],
+          "roles": [
+            "alumni"
+          ]
+        },
+        {
+          "summary": "大學生可借10冊、期限一個月，借書時須出示學生證。"
+        }
+      ]
     }
   ]
 }

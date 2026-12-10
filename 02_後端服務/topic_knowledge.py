@@ -73,7 +73,12 @@ def topic_answer(question: str, topic: str, role: str='student') -> dict | None:
         tip += ' 系統不會自行計算個人剩餘學分。'
     summary = (concise_summary(question, chosen['summary']) if len(chosen['summary']) > 140 else chosen['summary'])
     summary = summary or '已找到相關辦理資訊，請查看官方來源，或補充你想確認的項目。'
+    brief = next((item for item in chosen.get('brief_answers', [])
+                  if (not item.get('when') or re.search(item['when'], question))
+                  and (not item.get('roles') or role in item['roles'])), {})
     return {'answer':summary,'summary':summary,
+            'brief_summary':brief.get('summary'), 'brief_points':brief.get('points', []),
+            'brief_notice':brief.get('notice', ''),
             'steps':chosen.get('steps',[])[:5], 'next':chosen.get('next',[])[:3],
             'sources':[source], 'tip':tip, 'status':'official_guidance',
             'evidence_status':evidence,'verified_by_school':False, 'topic':topic,

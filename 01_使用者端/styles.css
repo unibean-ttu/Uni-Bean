@@ -1121,6 +1121,9 @@ body.chat-active .main { overflow: hidden; }
 .reply-details > summary { cursor: pointer; display: list-item; }
 .reply-details > summary::marker { color: #1c8847; }
 .reply-details[open] > summary { margin-bottom: 10px; }
+.reply-key-points { margin: 4px 0 12px; padding-left: 1.4em; font-size: 15px; line-height: 1.7; }
+.reply-key-points li { margin: 5px 0; }
+.reply-full-text { font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
 
 .steps {
   background: linear-gradient(

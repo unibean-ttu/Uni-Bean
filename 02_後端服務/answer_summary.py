@@ -37,7 +37,8 @@ def _hours_summary(question: str, text: str) -> str | None:
     return '；'.join(parts) + '。'
 
 
-def concise_summary(question: str, text: str, title: str = '', limit: int = 220) -> str | None:
+def concise_summary(question: str, text: str, title: str = '', limit: int = 220,
+                    max_sentences: int = 3) -> str | None:
     """選出最多三個完整且相關的句子，不刪除句內否定、例外、日期或資格限制。"""
     body = _HISTORY.sub(' ', text or '')
     body = re.sub(r'【附件\s*PDF[^】]*】', ' ', body)
@@ -78,7 +79,7 @@ def concise_summary(question: str, text: str, title: str = '', limit: int = 220)
     ranked = sorted(enumerate(sentences), key=score, reverse=True)
     best_score = score(ranked[0])[0]
     for index, sentence in ranked:
-        if len(chosen) >= 3:
+        if len(chosen) >= max_sentences:
             break
         if len(sentence) > limit or used + len(sentence) > limit:
             continue
@@ -89,3 +90,46 @@ def concise_summary(question: str, text: str, title: str = '', limit: int = 220)
     if not chosen:
         return None
     return ''.join(s.rstrip('。') + '。' for _, s in sorted(chosen))
+
+
+def present_reply(question: str, response: dict) -> dict:
+    """聊天先呈現直接結論；完整答案保留供展開與既有 API 使用。"""
+    result = dict(response)
+    original = str(result.get('answer') or result.get('summary') or '')
+    lead = result.pop('brief_summary', None)
+    points = list(result.pop('brief_points', []))
+    notice = result.pop('brief_notice', '')
+    if not lead and result.get('evidence_status') == 'body_list':
+        lead = '目前收錄的相關項目有：'
+        points = [s['title'] for s in result.get('sources', [])[:3]]
+        notice = '以上為已收錄項目，並非全校完整清單。'
+    if not lead and result.get('status') == 'no_evidence':
+        unit = (result.get('sources') or [{}])[0].get('unit')
+        lead = (f'目前還無足夠資料確認，建議先洽「{unit}」。' if unit else
+                '目前還無足夠資料確認。請補充具體事項或適用學年度，我再幫你查。')
+    if not lead and re.search(r'開館時間|開放時間|幾點', question):
+        # 正文已整理的開館表改列短重點，不把三個區域擠在同一段。
+        rows = re.findall(r'([\u3400-\u9fff]{2,8})：週一至週五 ([^；。]+)', original)
+        if rows:
+            points = [f'{name}：平日 {times}' for name, times in rows[:3]]
+            specific = [p for p in points if p.split('：')[0] in question]
+            if specific:
+                lead, points = specific[0] + '。', []
+            else:
+                lead = '圖書館各區開放時間不同：'
+            if '寒暑假' in original:
+                notice = '寒暑假與連假時段請查官方公告。'
+    if not lead:
+        # 來源名稱已在來源面板，不再佔用主回答第一行。
+        text = re.sub(r'^依[《「].*?[》」](?:官方網頁)?[：:]?', '', original).strip()
+        lead = (concise_summary(question, text, limit=110, max_sentences=1)
+                or concise_summary(question, text, limit=170, max_sentences=1)
+                or (text if len(text) <= 170 else None))
+    if not lead:
+        lead = '這份資料包含多項條件。你想先確認資格、準備文件，還是辦理期限？'
+    result['summary'] = lead
+    result['key_points'] = points
+    result['notice'] = notice
+    result['details'] = original if original != lead else ''
+    result['presentation_version'] = 2
+    return result

@@ -290,7 +290,33 @@ def answer_transfer(q: str, role='student'):
         status='needs_clarification'
     if any(t in q for t in ('我可以','我符合','一定會過','保證','我能不能')):
         tip='僅能說明公開規定，無法核實個人成績、排名或保證錄取。'+tip
+    brief, points, notice = None, [], ''
+    if status == 'needs_clarification':
+        if year is not None and year != rules['academic_year']:
+            brief = f'目前只有115學年度的轉入條件，不能直接用於{year}學年度。請查對應年度公告。'
+        elif dest and dest['type'] == 'historical_name':
+            brief = f'「{dest["name"]}」是舊系名，請先確認目前想轉入的學系。'
+        else:
+            brief = '請告訴我想轉入哪個學系，例如「從資工系轉入事資系」。'
+    elif _needs_deadline(q):
+        brief = '目前無法確認是否仍在受理，請核對當年度轉系公告的申請期限。'
+    elif any(t in q for t in ('申請書','表單','下載','準備什麼','繳交','文件')):
+        if re.search(r'哪裡|下載|表單', q) and not re.search(r'準備|文件|繳交', q):
+            brief = '轉系申請書可從下方官方來源下載。'
+        else:
+            brief = '通常須準備轉系申請書、歷年成績單及擬轉入學系要求的附件。'
+        notice = '原表單為先前版本，請核對最新版及當年度期限。'
+    elif dest:
+        if dest['type'] == 'general_policy':
+            brief = f'115學年度轉入{dest["name"]}，依《大同大學學生轉系辦法》辦理。'
+        else:
+            brief = f'115學年度轉入{dest["name"]}，需符合以下條件：'
+            points = dest['requirements']
+    else:
+        brief = '確認轉入學系條件後，備妥資料，依公告期限向註冊課務組提出申請。'
+        notice = '原則上須修業滿一年；休學期間不得申請。'
     return {'answer':summary,'summary':summary,'steps':steps,'next':next_questions,
+            'brief_summary':brief, 'brief_points':points, 'brief_notice':notice,
             'tip':tip,'status':status,'evidence_status':'reviewed_snapshot_not_live',
             'verified_by_school':False,'role':role,'sources':sources,
             'transfer_direction':direction,'academic_year':year or rules['academic_year'],

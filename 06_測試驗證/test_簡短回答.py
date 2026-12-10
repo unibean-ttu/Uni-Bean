@@ -100,7 +100,8 @@ def test_api_preserves_summary_and_sources(monkeypatch):
     text = ('須備妥申請書及學生證影本，繳至註冊組辦理。' * 12)
     monkeypatch.setattr(m, '_search_unknown', lambda question, role: m.answer_from_sources(question, [document(text)], role))
     result = TestClient(m.app).post('/api/chat', json={'question': '測試文件內容重點'}).json()
-    assert result['answer'] == result['summary']
+    assert result['summary'] == '須備妥申請書及學生證影本，繳至註冊組辦理。'
+    assert result['details'] == result['answer']
     assert len(result['answer']) <= 220 and result['sources']
 
 
@@ -126,3 +127,74 @@ def test_excerpt_belongs_to_the_document_that_supports_the_answer():
     result = m.answer_from_sources('申請需要哪些文件', [title_only, body])
     assert result['sources'][0]['url'] == body['url']
     assert '申請書' in result['sources'][0]['excerpt']
+
+
+def ask_brief(question, role='student', context=None):
+    result = TestClient(m.app).post('/api/chat', json={'question': question, 'role': role, 'context': context or []})
+    assert result.status_code == 200
+    return result.json()
+
+
+@pytest.mark.parametrize('question,role,expected', [
+    ('如何申請休學', 'student', '完成離校會簽'),
+    ('成績單怎麼申請', 'student', '校園資訊系統'),
+    ('成績單怎麼申請', 'alumni', '校友資訊系統'),
+    ('圖書館借閱期限是幾天', 'student', '期限一個月'),
+    ('我從資工系轉入事資系，需要準備什麼文件？', 'student', '歷年成績單'),
+])
+def test_common_questions_lead_with_a_short_direct_answer(question, role, expected):
+    result = ask_brief(question, role)
+    assert expected in result['summary']
+    assert len(result['summary']) <= 70
+    assert '依註冊課務組' not in result['summary'] and '依《' not in result['summary']
+    assert result['sources'] and result['details']
+
+
+def test_leave_process_does_not_stack_duration_deadline_and_reinstatement():
+    result = ask_brief('休學怎麼辦理')
+    assert all(word not in result['summary'] for word in ['期末考', '二學年', '復學', '20歲'])
+    assert result['steps'] and result['tip']  # 完整步驟和版本提醒仍可展開查看
+
+
+def test_qualification_points_keep_all_course_alternatives_and_interview():
+    result = ask_brief('115學年度轉入資訊工程學系需要什麼條件？')
+    assert len(result['summary']) < 50
+    points = ' '.join(result['key_points'])
+    assert all(word in points for word in ['I1251', 'I1261', 'I1252', 'I1262', '及格', '面談'])
+
+
+def test_deadline_focuses_on_current_semester_and_retains_other_dates_in_details(monkeypatch):
+    import datetime as dt
+    monkeypatch.setattr(m.academic_calendar, '_today', lambda: dt.date(2026, 12, 10))
+    result = ask_brief('休學申請截止日是哪天？')
+    assert '115/12/18' in result['summary'] and '116/6/4' not in result['summary']
+    assert '上學期' in result['summary'] and len(result['summary']) < 100
+    assert '116/6/4' in result['details']
+
+
+def test_semester_followup_reuses_course_question(monkeypatch):
+    import datetime as dt
+    monkeypatch.setattr(m.academic_calendar, '_today', lambda: dt.date(2026, 12, 10))
+    result = ask_brief('下學期', context=[{'question': '選課時間怎麼查？', 'topic': 'course'}])
+    assert result['evidence_status'] == 'official_calendar'
+    assert result['inherited_context'] is True
+    assert '下學期' in result['summary']
+    assert any('116/1/19' in p for p in result['key_points'])
+    assert all('115/8/6' not in p for p in result['key_points'])
+
+
+def test_course_dates_do_not_mix_next_semester_initial_selection(monkeypatch):
+    import datetime as dt
+    monkeypatch.setattr(m.academic_calendar, '_today', lambda: dt.date(2026, 12, 10))
+    result = ask_brief('選課時間怎麼查？')
+    assert result['summary'] == '115學年度上學期的選課時段已結束。'
+    assert result['key_points'] == []
+    assert '下學期選課' in result['next'][0]
+
+
+def test_all_semesters_remain_available_when_requested(monkeypatch):
+    import datetime as dt
+    monkeypatch.setattr(m.academic_calendar, '_today', lambda: dt.date(2026, 12, 10))
+    result = ask_brief('全年休學截止日')
+    visible = result['summary'] + ' '.join(result['key_points'])
+    assert '115/12/18' in visible and '116/6/4' in visible

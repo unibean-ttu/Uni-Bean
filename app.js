@@ -272,6 +272,11 @@
     };
   }
 
+  function briefAnswerText(result) {
+    return [result.summary, ...(result.keyPoints || []).map(point => `• ${point}`), result.notice || ""]
+      .filter(Boolean).join("\n");
+  }
+
   async function requestAnswer(chat, index, question) {
     try {
       const data = await api("/api/chat", {
@@ -286,6 +291,10 @@
       const sources = (Array.isArray(data.sources) ? data.sources : []).filter(s => officialUrl(s.url));
       const result = {
         summary: String(data.summary || data.answer || "無可顯示的回答").slice(0, 2500),
+        keyPoints: Array.isArray(data.key_points) ? data.key_points : [],
+        details: String(data.details || ""),
+        notice: String(data.notice || ""),
+        presentationVersion: Number(data.presentation_version || 1),
         steps: Array.isArray(data.steps) ? data.steps.slice(0, 6) : [],
         next: Array.isArray(data.next) ? data.next.slice(0, 3) : [],
         tip: String(data.tip || "請以原始官方公告為準。"),
@@ -631,6 +640,8 @@
 
         const result = currentAnswer(index);
         const saved = state.favorites.includes(question);
+        const legacy = Number(result.presentationVersion || 1) < 2 && !["pending", "offline"].includes(result.status);
+        const fullText = result.details || (legacy ? result.summary : "");
 
         return `
           <div class="user-line">
@@ -655,16 +666,20 @@
             </div>
 
             <p class="reply-summary">
-              ${escapeHTML(result.summary)}
+              ${legacy ? "這是先前版本的回答；點「重新查詢」可取得新版重點。" : escapeHTML(result.summary)}
             </p>
 
-            ${result.steps?.length ? `<details class="reply-details">
+            ${result.keyPoints?.length ? `<ul class="reply-key-points">${result.keyPoints.map(point => `<li>${escapeHTML(point)}</li>`).join("")}</ul>` : ""}
+            ${result.notice ? `<p class="reply-note">${svg("info")}<span>${escapeHTML(result.notice)}</span></p>` : ""}
+
+            ${fullText || result.steps?.length || result.tip ? `<details class="reply-details">
             <summary class="reply-subtitle">
               ${svg("grid")}
-              查看辦理步驟
+              查看完整說明${result.steps?.length ? "與步驟" : ""}
             </summary>
 
-            <ol class="steps">
+            ${fullText ? `<p class="reply-full-text">${escapeHTML(fullText)}</p>` : ""}
+            ${result.steps?.length ? `<ol class="steps">
               ${
                 result.steps.map(
                   (step, n) => `
@@ -680,7 +695,9 @@
                   `
                 ).join("")
               }
-            </ol></details>` : ""}
+            </ol>` : ""}
+            ${result.tip ? `<p class="reply-note">${svg("info")}<span>${escapeHTML(result.tip)}</span></p>` : ""}
+            </details>` : ""}
 
 
             <button class="source-preview"
@@ -689,17 +706,11 @@
               ${svg("book")}
 
               <span>
-                <b>官方引用來源（${result.sources?.length || 0}）</b>
-                <br>
-                <small>
-                  ${result.sources?.length ? "點擊查閱校方原始網址" : "目前沒有可核對的官方來源"}
-                </small>
+                <b>${result.sources?.length ? `官方來源（${result.sources.length}）` : "目前無可引用的官方來源"}</b>
               </span>
 
               ${svg("chevron")}
             </button>
-
-            ${result.tip ? `<p class="reply-note">${svg("info")}<span>${escapeHTML(result.tip)}</span></p>` : ""}
 
             <div class="reply-actions">
 
@@ -1352,7 +1363,7 @@
         ];
 
       if (question) {
-        speak(currentAnswer(Number(speakButton.dataset.speak)).summary, Number(speakButton.dataset.speak));
+        speak(briefAnswerText(currentAnswer(Number(speakButton.dataset.speak))), Number(speakButton.dataset.speak));
       }
 
       return;
@@ -1373,10 +1384,7 @@
 
         const text = [
           question,
-          result.summary,
-          ...(result.steps || []).map(
-            (step, i) => `${i + 1}. ${step}`
-          ),
+          briefAnswerText(result),
           "校務資訊請以引用官方原文為準"
         ].join("\n");
 

@@ -54,7 +54,9 @@ def run(base, source, output, timeout):
                     'question': question, 'role': row.get('身分') or 'student', 'lang':'zh-TW', 'context': []})
                 r.raise_for_status()
                 data = r.json()
-                row['系統回答'] = data.get('answer','')
+                # 人工評測應檢查使用者實際看到的重點版，不以隱藏的完整說明代替。
+                row['系統回答'] = '\n'.join(filter(None, [data.get('summary') or data.get('answer',''),
+                    *[f'• {point}' for point in data.get('key_points', [])], data.get('notice','')]))
                 row['回答狀態'] = data.get('status','')
                 row['引用網址'] = ' | '.join(s.get('url','') for s in data.get('sources', []))
             except (httpx.HTTPError, ValueError) as exc:

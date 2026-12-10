@@ -29,7 +29,7 @@ from .quality import (assess_evidence, safe_fallback, public_sources, role_of)
 from . import transfer_demo
 from .intent_router import resolve_intent, topic_of_document, TOPIC_LABELS, small_talk
 from .topic_knowledge import topic_answer
-from .answer_summary import concise_summary
+from .answer_summary import concise_summary, present_reply
 from .directory_lookup import directory_answer, unit_names_in, unit_hint, named_unit, ALIASES
 from . import usage_analytics
 from . import academic_calendar
@@ -1124,6 +1124,7 @@ def _answer(req: ChatRequest) -> dict[str, Any]:
     # documents are never reused for an unrelated question such as 選課.
     intent = resolve_intent(question, req.context)
     topic = intent['topic']
+    effective_question = (intent['previous_question'] + '。' + question) if intent['inherited'] else question
     # 「事資系官網在哪裡？」：直接回答官方入口（轉系問題除外）。
     if topic != 'transfer':
         hours = hours_answer(question, role)
@@ -1139,11 +1140,13 @@ def _answer(req: ChatRequest) -> dict[str, Any]:
     # 日期類問題（選課、期中考、放假、休學截止…）：直接以官方學年度行事曆回答。
     # 轉系題只有明確問「什麼時候／截止」才走行事曆，問文件與資格仍走轉系規定。
     if topic != 'transfer' or re.search(r'什麼時候|甚麼時候|何時|日期|幾號|期間|截止', question):
-        dated = academic_calendar.calendar_answer(question, role)
+        dated = academic_calendar.calendar_answer(effective_question, role)
         if dated:
             label_topic = topic if topic not in ('unknown', 'small_talk') else 'student_life'
             dated.update({'topic': label_topic, 'topic_label': TOPIC_LABELS[label_topic],
-                          'inherited_context': False})
+                          'inherited_context': intent['inherited']})
+            if label_topic == 'course':
+                dated['next'] = ['下學期選課時間怎麼查？', '課程額滿怎麼加簽？']
             # 同時問「流程／怎麼辦」：日期用行事曆，另附該主題的辦理流程來源
             if re.search(r'流程|怎麼|如何|步驟', question) and label_topic not in ('student_life', 'transfer'):
                 card = topic_answer(re.sub(r'時間|日期|時程|加退選|什麼時候|何時', '', question), label_topic, role)
@@ -1163,9 +1166,6 @@ def _answer(req: ChatRequest) -> dict[str, Any]:
                          'next':['選課時間怎麼查？','獎助學金怎麼申請？','轉系需要準備哪些文件？']})
         return fallback
     # Continue a short follow-up only if there is no explicit NEW topic.
-    effective_question = question
-    if intent['inherited']:
-        effective_question = intent['previous_question'] + '。' + question
     if topic == 'transfer':
         response = transfer_demo.answer_transfer(effective_question, role)
         response.update({'topic':'transfer','topic_label':TOPIC_LABELS['transfer'],
@@ -1237,7 +1237,9 @@ def chat(req: ChatRequest):
     _, role_note = _question_role(question, role)
     if role_note and response.get('status') not in ('restricted',):
         response['tip'] = role_note + ' ' + str(response.get('tip') or '')
+        response['brief_notice'] = role_note + ' ' + str(response.get('brief_notice') or '')
         response['answered_role'] = _question_role(question, role)[0]
+    response = present_reply(question, response)
     # 匿名聚合統計：只記錄身分、主題、結果與處理時間，不保存問題原文。
     usage_analytics.record('chat', role=role, topic=response.get('topic') or 'unknown',
                            outcome=response.get('status') or 'ok',

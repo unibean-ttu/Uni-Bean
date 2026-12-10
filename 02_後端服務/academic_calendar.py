@@ -145,8 +145,8 @@ def _when(e: dict[str, Any]) -> str:
 
 
 def _today() -> dt.date:
-    """本機日期（測試可替換）。"""
-    return dt.date.today()
+    """台灣日期（測試可替換）。"""
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
 
 
 _RELATIVE = re.compile(r'今天|今日|明天|明日|後天|這週|這周|本週|本周|這禮拜|下週|下周|下禮拜|這個?週末|這個?周末')
@@ -205,11 +205,53 @@ def relative_answer(question: str, role: str) -> dict[str, Any] | None:
         head = f'{label}是 {span}。{ay} 學年度行事曆在這段期間沒有記載{what}項目' + ('，依行事曆為正常上課日。' if asks_off and start.weekday() < 5 and start == end else '。')
     src = source()
     tip = '日期以本機系統日期換算。颱風、天災等臨時停班停課不在行事曆內，請以政府及學校即時公告為準。'
+    brief = (f'{label}（{span}）行事曆沒有記載{"放假" if asks_off else "活動"}。' if not hits
+             else f'{label}（{span}）：' + '；'.join(lines[:2]) + '。')
     return {'answer': head, 'summary': head, 'steps': lines,
+            'brief_summary': brief,
+            'brief_notice': '颱風等臨時停課，以政府及學校即時公告為準。' if asks_off else '',
             'next': ['期末考是什麼時候？', '寒假什麼時候開始？', '下週有什麼活動？'],
             'sources': [src], 'status': 'official_retrieval', 'evidence_status': 'official_calendar',
             'tip': tip, 'verified_by_school': False, 'role': role,
             'calendar_events': [e['id'] for e in hits], 'date_range': [start.isoformat(), end.isoformat()]}
+
+
+def _event_semester(event: dict[str, Any]) -> int:
+    # 下學期初選可在一月開始，不能只用活動日期推定它屬於上學期。
+    if re.search(r'第二學期|下學期', event['title']):
+        return 2
+    if re.search(r'第一學期|上學期', event['title']):
+        return 1
+    return event['semester']
+
+
+def _brief_dates(question: str, hits: list[dict[str, Any]]) -> dict[str, Any]:
+    """先回答指定／目前學期；全年資料仍留在完整說明，不混成一長段。"""
+    ay = CALENDAR.get('academic_year', 115)
+    today = _today()
+    periods = re.findall(r'第一學期|第二學期|上學期|下學期|本學期|這學期', question)
+    current = 1 if dt.date(ay + 1911, 8, 1) <= today < dt.date(ay + 1912, 2, 1) else (
+        2 if dt.date(ay + 1912, 2, 1) <= today <= dt.date(ay + 1912, 7, 31) else None)
+    wanted = (1 if periods[-1] in ('第一學期', '上學期') else 2) if periods and periods[-1] not in ('本學期', '這學期') else current
+    all_year = bool(re.search(r'全年|整學年|兩學期|上下學期|所有學期', question))
+    selected = [e for e in hits if _event_semester(e) == wanted] if wanted and not all_year else hits
+    selected = selected or hits
+    if re.search(r'下次|下一次|接下來', question):
+        upcoming = [e for e in hits if e['end'] >= today.isoformat()]
+        selected = upcoming[:1] or selected
+    same_semester = len({_event_semester(e) for e in selected}) == 1
+    scope = f'{ay}學年度{"上" if _event_semester(selected[0]) == 1 else "下"}學期' if same_semester else f'{ay}學年度'
+    if (not periods and not all_year and re.search(r'選課|初選|加退選', question)
+            and current and all(e['end'] < today.isoformat() for e in selected)):
+        return {'brief_summary': f'{scope}的選課時段已結束。', 'brief_points': []}
+    lines = []
+    for e in selected[:3]:
+        name = re.sub(r'^(?:\d{3}學年度)?第[一二]學期', '', e['title'])
+        name = name.replace('(學士班、碩士班、博士班及碩士在職專班)', '')
+        lines.append(f'{name}：{_when(e)}')
+    if len(lines) == 1:
+        return {'brief_summary': f'{scope}，{lines[0]}。', 'brief_points': []}
+    return {'brief_summary': f'{scope}的相關時程：', 'brief_points': lines}
 
 
 def calendar_answer(question: str, role: str, topic: str | None = None) -> dict[str, Any] | None:
@@ -247,10 +289,11 @@ def calendar_answer(question: str, role: str, topic: str | None = None) -> dict[
         if word in q:
             hits.sort(key=lambda e: word not in e['title'])
             break
-    if re.search(r'第一學期|上學期', q):
-        hits = [e for e in hits if e['semester'] == 1]
-    elif re.search(r'第二學期|下學期', q):
-        hits = [e for e in hits if e['semester'] == 2]
+    periods = re.findall(r'第一學期|第二學期|上學期|下學期', q)
+    if periods and periods[-1] in ('第一學期', '上學期'):
+        hits = [e for e in hits if _event_semester(e) == 1]
+    elif periods:
+        hits = [e for e in hits if _event_semester(e) == 2]
     if not hits:
         return None
     hits = hits[:10]
@@ -262,6 +305,7 @@ def calendar_answer(question: str, role: str, topic: str | None = None) -> dict[
     if any('轉系' in e['title'] for e in hits):
         tip += '各學系的轉系審查與附件期程，以註冊課務組當年度轉系公告為準。'
     return {'answer': summary, 'summary': summary,
+            **_brief_dates(q, hits),
             'steps': lines,
             'next': ['期中考是什麼時候？', '寒假什麼時候開始？', '休學申請截止日是哪天？'],
             'sources': [src], 'status': 'official_retrieval', 'evidence_status': 'official_calendar',

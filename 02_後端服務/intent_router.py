@@ -53,7 +53,8 @@ def resolve_intent(question: str, context: list | None = None) -> dict:
     topic = explicit_topic(question)
     inherited = False
     previous_question = ''
-    if not topic and _SHORT_FOLLOWUP.search(str(question).strip()) and context:
+    period_followup = re.fullmatch(r'(?:那|我要查|我想查)?\s*(?:(?:11\d)\s*學年度)?\s*(?:上學期|下學期|本學期|這學期|第[一二12]學期)[？?。\s]*', str(question).strip())
+    if not topic and (_SHORT_FOLLOWUP.search(str(question).strip()) or period_followup) and context:
         for turn in reversed(context[-6:]):
             if not isinstance(turn, dict):
                 continue
