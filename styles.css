@@ -1117,6 +1117,11 @@ body.chat-active .main { overflow: hidden; }
   color: #1c8847;
 }
 
+.reply-details { margin: 12px 0; }
+.reply-details > summary { cursor: pointer; display: list-item; }
+.reply-details > summary::marker { color: #1c8847; }
+.reply-details[open] > summary { margin-bottom: 10px; }
+
 .steps {
   background: linear-gradient(
     180deg, #f2faf4, #e9f6ec

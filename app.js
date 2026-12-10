@@ -658,12 +658,11 @@
               ${escapeHTML(result.summary)}
             </p>
 
-            ${result.steps?.length ? `<hr class="reply-hr">
-
-            <h3 class="reply-subtitle">
+            ${result.steps?.length ? `<details class="reply-details">
+            <summary class="reply-subtitle">
               ${svg("grid")}
-              辦理步驟
-            </h3>
+              查看辦理步驟
+            </summary>
 
             <ol class="steps">
               ${
@@ -681,7 +680,7 @@
                   `
                 ).join("")
               }
-            </ol>` : ""}
+            </ol></details>` : ""}
 
 
             <button class="source-preview"

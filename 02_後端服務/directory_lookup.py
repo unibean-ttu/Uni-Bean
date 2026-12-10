@@ -138,6 +138,12 @@ def match_unit(question: str, offices: list[dict]):
     q = re.sub(r'\s+', '', str(question))
     if not (_STRONG_WORDS.search(q) or (_WEAK_WORDS.search(q) and not _PROCESS_WORDS.search(q))):
         return None
+    return named_unit(question, offices)
+
+
+def named_unit(question: str, offices: list[dict]):
+    """辨識問題中的單位名稱，供檢索範圍使用，不限定問題必須詢問官網。"""
+    q = re.sub(r'\s+', '', str(question))
     by_code = {o['code']: o for o in offices}
     choices = []
     for code, names in ALIASES.items():

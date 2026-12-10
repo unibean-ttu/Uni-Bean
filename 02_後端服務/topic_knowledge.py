@@ -3,6 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 import json
 from .intent_router import TOPIC_LABELS
+from .answer_summary import concise_summary
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -65,12 +66,14 @@ def topic_answer(question: str, topic: str, role: str='student') -> dict | None:
               'date': None, 'excerpt':chosen['summary'][:240]}
     evidence = chosen.get('verification','official_directory')
     reviewed = chosen.get('reviewed_at') or '先前'
-    tip = f'這是 {reviewed} 參考公開官方頁面整理的指引，非本次即時爬取，且未經校方逐項核定。期限、資格及細節請查最新公告。'
+    tip = f'依 {reviewed} 公開資料整理；期限與資格請以最新官方公告為準。'
     if evidence == 'official_directory':
         tip = '目前核實的是官方網站入口，沒有足夠的全文可確認具體時程、費用或個人資格；請開啟官方頁面核對。'
     if topic == 'graduation':
         tip += ' 系統不會自行計算個人剩餘學分。'
-    return {'answer':chosen['summary'],'summary':chosen['summary'],
+    summary = (concise_summary(question, chosen['summary']) if len(chosen['summary']) > 140 else chosen['summary'])
+    summary = summary or '已找到相關辦理資訊，請查看官方來源，或補充你想確認的項目。'
+    return {'answer':summary,'summary':summary,
             'steps':chosen.get('steps',[])[:5], 'next':chosen.get('next',[])[:3],
             'sources':[source], 'tip':tip, 'status':'official_guidance',
             'evidence_status':evidence,'verified_by_school':False, 'topic':topic,

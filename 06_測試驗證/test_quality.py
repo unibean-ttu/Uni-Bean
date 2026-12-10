@@ -45,12 +45,13 @@ def test_explicit_conflicting_role_denied():
     assert r['status'] == 'needs_clarification'
 
 
-def test_complete_body_used_only_as_excerpt():
+def test_complete_body_is_summarized_with_source():
     body = '依公告內容辦理相關申請，適用條件須參照該公告完整規定。'*7
     r = m.answer_from_sources('我要申請證明文件', [record('證明文件申請公告',body)], 'student')
-    assert r['evidence_status'] == 'body_excerpt'
+    assert r['evidence_status'] == 'body_summary'
     assert r['verified_by_school'] is False
-    assert '摘錄' in r['answer']
+    assert len(r['answer']) < len(body)
+    assert r['sources'][0]['excerpt']
 
 
 def test_title_only_does_not_invent_steps():
