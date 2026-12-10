@@ -675,3 +675,5 @@ html[data-font-size="medium"] .field-label, html[data-font-size="medium"] .empty
 /* 身分卡圖示：沿用線上舊版（v11）的表情符號 */
 .role-onboard-grid .role-emoji {display:block;font-size:30px;line-height:1;margin-bottom:6px;
   font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;}
+
+.role-onboard-panel:focus {outline:none;}

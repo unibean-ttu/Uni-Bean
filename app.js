@@ -1693,8 +1693,8 @@
     pickOnboardRole(null); // 不預先勾選，每次都由使用者自己點選
     onboard.hidden = false;
     document.body.classList.add("onboard-open");
-    const first = $("[data-onboard-role]");
-    if (first) first.focus();
+    const panel = $(".role-onboard-panel"); // 焦點放在對話框本身，避免第一張卡看起來像已被選取
+    if (panel) panel.focus({ preventScroll: true });
   }
 
   function closeOnboard() {
